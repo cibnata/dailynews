@@ -1,0 +1,48 @@
+name: Align English audio to sentences
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/align-audio.yml'
+permissions:
+  contents: write
+concurrency:
+  group: dailynews-alignment
+  cancel-in-progress: false
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare local alignment after Whisper API retirement
+        run: |
+          if [[ "$(TZ=Asia/Taipei date +%F)" > "2027-02-25" ]]; then
+            python -m pip install faster-whisper==1.2.1
+          fi
+      - name: Align current article then archive
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for scope in today all; do
+            git pull --rebase origin main
+            SCOPE="$scope" node scripts/align-audio.mjs
+            git add audio/ daily/
+            if git diff --cached --quiet; then continue; fi
+            git commit -m "Publish $scope sentence timing marks"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then break; fi
+              if [[ "$attempt" == 3 ]]; then exit 1; fi
+              sleep 5
+            done
+          done
