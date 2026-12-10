@@ -26,7 +26,7 @@ jobs:
           if [[ "$(TZ=Asia/Taipei date +%F)" > "2027-02-25" ]]; then
             python -m pip install faster-whisper==1.2.1
           fi
-      - name: Align current article then archive
+      - name: Align word and sentence audio for current article then archive
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
@@ -38,7 +38,7 @@ jobs:
             SCOPE="$scope" node scripts/align-audio.mjs
             git add audio/ daily/
             if git diff --cached --quiet; then continue; fi
-            git commit -m "Publish $scope sentence timing marks"
+            git commit -m "Publish $scope word and sentence timing marks"
             for attempt in 1 2 3; do
               git pull --rebase origin main
               if git push origin HEAD:main; then break; fi
