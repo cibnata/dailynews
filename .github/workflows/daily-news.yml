@@ -32,6 +32,11 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
         run: node scripts/generate-daily-news.mjs
+      - name: Generate A1, A2 and expanded vocabulary
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
+        run: LESSON_DIR="daily/$(TZ=Asia/Taipei date +%F)" node scripts/generate-levels.mjs
       - name: Align today’s recording to sentences
         if: ${{ always() && !cancelled() }}
         env:
