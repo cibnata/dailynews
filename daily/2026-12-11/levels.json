@@ -1,0 +1,354 @@
+{
+  "a1": {
+    "article": [
+      "Shield AI says it signed an agreement with a Dutch office. The news is about the agreement.",
+      "The agreement covers two plans in the Netherlands. One plan is to buy aircraft parts. The other plan is to test software called Hivemind.",
+      "The news does not say that the parts arrived. It does not report a new aircraft order.",
+      "Shield names TNO and NLR as its test partners. But the news does not give any test results. A plan is not a result.",
+      "The news page shows December 8, 2026. The line with Amsterdam says December 9, 2026."
+    ],
+    "takeaways": [
+      "Shield says it signed an agreement.",
+      "The news does not say that the parts arrived.",
+      "The news names two test partners but gives no test results."
+    ],
+    "terms": [
+      {
+        "en": "agreement",
+        "ipa": "/əˈɡrimənt/",
+        "pos": "noun",
+        "zh": "協議",
+        "coll": "sign an agreement",
+        "example": "Shield says it signed an agreement.",
+        "exampleZh": "Shield 表示已簽署一項協議。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "plan",
+        "ipa": "/plæn/",
+        "pos": "noun",
+        "zh": "計畫",
+        "coll": "a plan to test software",
+        "example": "The agreement includes a plan to test software.",
+        "exampleZh": "這項協議包含測試軟體的計畫。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "aircraft parts",
+        "ipa": "/ˈɛrˌkræft pɑrts/",
+        "pos": "noun phrase",
+        "zh": "飛機零件",
+        "coll": "buy aircraft parts",
+        "example": "One plan is to buy aircraft parts.",
+        "exampleZh": "其中一項計畫是購買飛機零件。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "software",
+        "ipa": "/ˈsɔftˌwɛr/",
+        "pos": "noun",
+        "zh": "軟體",
+        "coll": "test software",
+        "example": "The software is called Hivemind.",
+        "exampleZh": "這套軟體叫做 Hivemind。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "order",
+        "ipa": "/ˈɔrdɚ/",
+        "pos": "noun",
+        "zh": "訂單",
+        "coll": "a new aircraft order",
+        "example": "The news does not report a new order.",
+        "exampleZh": "這則消息沒有提到新訂單。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "test results",
+        "ipa": "/tɛst rɪˈzʌlts/",
+        "pos": "noun phrase",
+        "zh": "測試結果",
+        "coll": "give test results",
+        "example": "The news does not give any test results.",
+        "exampleZh": "這則消息沒有提供任何測試結果。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "Shield signed an agreement.",
+      "The agreement covers two plans.",
+      "One plan is to buy parts.",
+      "The other plan is to test software.",
+      "The news names two test partners.",
+      "A plan is not a result."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "line": "What can I put in our update?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "Shield says it signed an agreement."
+      },
+      {
+        "speaker": "Maya",
+        "line": "Does the news say the parts arrived?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "No. It only talks about a plan to buy parts."
+      },
+      {
+        "speaker": "Maya",
+        "line": "What about the software?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "The news names two test partners: TNO and NLR."
+      },
+      {
+        "speaker": "Maya",
+        "line": "Are there any test results?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "No, not in this news story."
+      }
+    ],
+    "interview": "How do you tell a coworker that a story gives a plan but no results?"
+  },
+  "a2": {
+    "article": [
+      "Shield AI says it signed its first formal agreement with the Dutch Commissariat for Military Production. The agreement covers two kinds of planned work in the Netherlands: finding suppliers for V-BAT aircraft components and testing Hivemind software.",
+      "The agreement is about parts, not whole aircraft. Finding suppliers is part of the plan, but the announcement does not report any deliveries. It does not announce a new aircraft order either.",
+      "Shield names TNO and NLR as testing partners, but it does not report any completed tests. The names tell us who will help with testing. They do not tell us how well the software worked.",
+      "The article and the news list both show December 8, 2026, as the publication date. The Amsterdam dateline shows December 9, 2026. A dateline is a line that gives a place and a date.",
+      "In a work update, you can report the signing first and list the plans separately. If a coworker asks about deliveries or test results, say that the announcement does not report them. That does not mean the work never happened."
+    ],
+    "takeaways": [
+      "Shield reports a signing and two plans, not deliveries or a new aircraft order.",
+      "The announcement names the testing partners but does not report any completed tests.",
+      "Use December 8 as the publication date. December 9 is in the Amsterdam dateline."
+    ],
+    "terms": [
+      {
+        "en": "formal agreement",
+        "ipa": "/ˈfɔrməl əˈɡrimənt/",
+        "pos": "noun phrase",
+        "zh": "正式協議",
+        "coll": "sign a formal agreement",
+        "example": "Shield says it signed a formal agreement with the Dutch office.",
+        "exampleZh": "Shield 表示已與荷蘭的該機構簽署正式協議。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "components",
+        "ipa": "/kəmˈpoʊnənts/",
+        "pos": "plural noun",
+        "zh": "零組件",
+        "coll": "aircraft components",
+        "example": "The plan is to find suppliers for aircraft components in the Netherlands.",
+        "exampleZh": "這項計畫是在荷蘭尋找飛機零組件的供應商。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "suppliers",
+        "ipa": "/səˈplaɪɚz/",
+        "pos": "plural noun",
+        "zh": "供應商",
+        "coll": "find suppliers",
+        "example": "Finding suppliers is part of the plan.",
+        "exampleZh": "尋找供應商是計畫的一部分。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "announcement",
+        "ipa": "/əˈnaʊnsmənt/",
+        "pos": "noun",
+        "zh": "公告；發布的消息",
+        "coll": "read the announcement",
+        "example": "The announcement does not report any deliveries.",
+        "exampleZh": "這份公告沒有提到任何交貨情況。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "deliveries",
+        "ipa": "/dɪˈlɪvəriz/",
+        "pos": "plural noun",
+        "zh": "交貨；交付",
+        "coll": "report deliveries",
+        "example": "The agreement does not tell us whether any deliveries took place.",
+        "exampleZh": "這項協議沒有告訴我們是否有交貨。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "testing partners",
+        "ipa": "/ˈtɛstɪŋ ˈpɑrtnɚz/",
+        "pos": "noun phrase",
+        "zh": "測試合作夥伴",
+        "coll": "name two testing partners",
+        "example": "Shield names TNO and NLR as testing partners.",
+        "exampleZh": "Shield 指出 TNO 和 NLR 是測試合作夥伴。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "publication date",
+        "ipa": "/ˌpʌbləˈkeɪʃən deɪt/",
+        "pos": "noun phrase",
+        "zh": "發布日期",
+        "coll": "check the publication date",
+        "example": "The article shows December 8 as the publication date.",
+        "exampleZh": "文章顯示的發布日期是 12 月 8 日。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "dateline",
+        "ipa": "/ˈdeɪtˌlaɪn/",
+        "pos": "noun",
+        "zh": "新聞稿中標明發稿地點與日期的一行文字",
+        "coll": "an Amsterdam dateline",
+        "example": "The Amsterdam dateline shows December 9.",
+        "exampleZh": "新聞稿標示「阿姆斯特丹」的那一行寫的是 12 月 9 日。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "Shield reports that it signed an agreement.",
+      "The agreement covers parts, not whole aircraft.",
+      "The announcement does not report any deliveries.",
+      "Shield names two testing partners.",
+      "The release gives no test results.",
+      "Use December eighth as the publication date."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "line": "I’m writing a short update. What should I put first?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "Start with the signing. That’s what Shield reports."
+      },
+      {
+        "speaker": "Maya",
+        "line": "Can I say the parts have arrived?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "No. The announcement talks about finding suppliers, but it doesn’t report any deliveries."
+      },
+      {
+        "speaker": "Maya",
+        "line": "And can we say how well the software worked?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "Not from this release. It names TNO and NLR, but it doesn’t give test results."
+      },
+      {
+        "speaker": "Maya",
+        "line": "Which date should I use for the article?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "Use December eighth. December ninth is in the Amsterdam dateline."
+      }
+    ],
+    "interview": "How would you explain the difference between what Shield signed and what it plans to do in a short work update?"
+  },
+  "business": {
+    "terms": [
+      {
+        "en": "component",
+        "ipa": "/kəmˈpoʊnənt/",
+        "pos": "noun",
+        "zh": "零組件",
+        "coll": "aircraft components",
+        "example": "The agreement covers sourcing aircraft components in the Netherlands.",
+        "exampleZh": "這項協議涵蓋在荷蘭採購飛機零組件。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "scope",
+        "ipa": "/skoʊp/",
+        "pos": "noun",
+        "zh": "範圍",
+        "coll": "the scope of the agreement",
+        "example": "The scope of the agreement includes sourcing parts and testing software.",
+        "exampleZh": "這項協議的範圍包括採購零件和測試軟體。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "dateline",
+        "ipa": "/ˈdeɪtˌlaɪn/",
+        "pos": "noun",
+        "zh": "新聞稿中標明發稿地點與日期的一行文字",
+        "coll": "an Amsterdam dateline",
+        "example": "The release has an Amsterdam dateline dated December 9.",
+        "exampleZh": "這份新聞稿標示發稿地點為阿姆斯特丹，日期為 12 月 9 日。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "source parts",
+        "ipa": "/sɔrs pɑrts/",
+        "pos": "verb phrase",
+        "zh": "採購零件",
+        "coll": "source parts locally",
+        "example": "The agreement covers plans to source parts in the Netherlands.",
+        "exampleZh": "這項協議涵蓋在荷蘭採購零件的計畫。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "place an order",
+        "ipa": "/pleɪs ən ˈɔrdɚ/",
+        "pos": "verb phrase",
+        "zh": "下訂單",
+        "coll": "place an order for an aircraft",
+        "example": "The release does not say whether anyone decided to place an order for an aircraft.",
+        "exampleZh": "新聞稿沒有說明是否有人決定下單購買飛機。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "meet a standard",
+        "ipa": "/mit ə ˈstændɚd/",
+        "pos": "verb phrase",
+        "zh": "達到標準",
+        "coll": "meet a performance standard",
+        "example": "Finishing a test does not prove that the software can meet a performance standard.",
+        "exampleZh": "完成測試並不能證明軟體能達到效能標準。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "under the agreement",
+        "ipa": "/ˈʌndɚ ði əˈɡrimənt/",
+        "pos": "prepositional phrase",
+        "zh": "依據該協議",
+        "coll": "work planned under the agreement",
+        "example": "Work planned under the agreement includes software testing.",
+        "exampleZh": "依據該協議規劃的工作包括軟體測試。",
+        "kind": "Prepositional phrase"
+      },
+      {
+        "en": "according to",
+        "ipa": "/əˈkɔrdɪŋ tə/",
+        "pos": "compound preposition",
+        "zh": "根據",
+        "coll": "according to the release",
+        "example": "According to the release, TNO and NLR are testing partners.",
+        "exampleZh": "根據新聞稿，TNO 和 NLR 是測試合作夥伴。",
+        "kind": "Prepositional phrase"
+      },
+      {
+        "en": "by itself",
+        "ipa": "/baɪ ɪtˈsɛlf/",
+        "pos": "prepositional phrase",
+        "zh": "單憑其本身",
+        "coll": "insufficient by itself",
+        "example": "The agreement, by itself, does not show that any parts arrived.",
+        "exampleZh": "單憑這項協議，無法證明有任何零件送達。",
+        "kind": "Prepositional phrase"
+      }
+    ]
+  }
+}
