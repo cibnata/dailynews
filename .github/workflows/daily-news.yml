@@ -32,6 +32,16 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
         run: node scripts/generate-daily-news.mjs
+      - name: Align today’s recording to sentences
+        if: ${{ always() && !cancelled() }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SCOPE: today
+        run: |
+          if [[ "$(TZ=Asia/Taipei date +%F)" > "2027-02-25" ]]; then
+            python -m pip install faster-whisper==1.2.1
+          fi
+          node scripts/align-audio.mjs
       - name: Publish lesson and available audio
         if: ${{ always() && !cancelled() }}
         shell: bash
