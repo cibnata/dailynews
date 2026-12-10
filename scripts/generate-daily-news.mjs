@@ -9,7 +9,8 @@ fs.mkdirSync(folder,{recursive:true});
 const read=(f,fallback)=>fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):fallback;
 const write=(f,d)=>fs.writeFileSync(f,JSON.stringify(d,null,2)+'\n');
 let archive=read(archiveFile,[]);
-const model=process.env.NEWS_MODEL||'gpt-6.2-astra';
+const model=process.env.NEWS_MODEL||'gpt-6.2-sol';
+console.log('Daily news text model: '+model);
 async function call(endpoint,body){
  const response=await fetch('https://api.openai.com/v1/'+endpoint,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(300000)});
  if(!response.ok)throw Error(endpoint+' HTTP '+response.status);
