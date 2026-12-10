@@ -48,6 +48,7 @@ if(!d){
   const permission=d.rightsType==='public_domain'?/public domain/i.test(page):d.rightsType==='cc0'?/CC0|Creative Commons Zero/i.test(page):/CC BY(?:\s|$|[-4.0])|Creative Commons Attribution/i.test(page)&&!/CC BY-NC|CC BY-ND|Creative Commons Attribution-NonCommercial|Creative Commons Attribution-NoDerivatives/i.test(page);
   if(!exact||!permission){console.log('Original-text verification failed; no unverified original published.');process.exit(0)}
  }
+ if(!original&&!page.includes(normalize(d.article.join(' ')))&&!normalize(text).includes(normalize(d.article.join(' ')))){console.log('Short quotation could not be verified; no article published.');process.exit(0)}
  const contentOK=original?(rightsOK&&words>=30&&words<=580):(d.articleMode==='source_excerpt'&&d.rightsType==='excerpt_only'&&words>=1&&words<=25);
  if(!cites.some(x=>x.url===d.url)||!Number.isFinite(age)||age<0||age>14||archive.some(x=>cleanURL(x.url)===d.url)||!contentOK||d.shadow.length!==6||d.dialogue.length!==8||d.terms.length<5||d.terms.length>10||!d.terms.every(t=>t.en&&t.ipa&&t.pos&&t.zh&&t.example&&t.exampleZh)||!d.sourceLevel)throw Error('Lesson validation failed; nothing published');
  d.title=d.sourceHeadline;d.date=today;d.level=level;d.sources=[...new Map(cites.map(x=>[x.url,x])).values()].slice(0,10);d.audioReady=false;write(dataFile,d);
