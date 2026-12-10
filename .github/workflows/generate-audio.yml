@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: 'Course day (1–30)'
+        description: 'Enter all for Day 2–30, or a single day (1–30)'
         required: true
-        default: '1'
+        default: 'all'
         type: string
   push:
     branches: [main]
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,18 +27,36 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Generate course MP3s
+      - name: Generate and publish course MP3s
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          DAY: ${{ inputs.day || '1' }}
-        run: node scripts/generate-audio.mjs
-      - name: Publish generated audio
+          SELECTION: ${{ inputs.day || 'all' }}
+        shell: bash
         run: |
+          set -euo pipefail
+          if [[ "$SELECTION" == "all" ]]; then
+            days=$(seq 2 30)
+          elif [[ "$SELECTION" =~ ^([1-9]|[12][0-9]|30)$ ]]; then
+            days="$SELECTION"
+          else
+            echo "Invalid day selection"; exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio/
-          if ! git diff --cached --quiet; then
-            git commit -m "Generate natural AI teacher MP3s"
+          for day in $days; do
+            echo "::group::Day $day"
             git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            result=0
+            DAY="$day" node scripts/generate-audio.mjs || result=$?
+            git add audio/
+            if ! git diff --cached --quiet; then
+              git commit -m "Publish natural English audio for Day $day"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+            echo "::endgroup::"
+            if [[ "$result" != "0" ]]; then
+              echo "Generation paused at Day $day; rerun all to resume without regenerating completed recordings."
+              exit "$result"
+            fi
+          done
