@@ -75,7 +75,17 @@ updateShadow();updateProgress();
 }
 let activeAudio=null, audioEpoch=0, practiceTimer=null;
 function stopSpeech(){audioEpoch++;clearInterval(practiceTimer);if(activeAudio){activeAudio.pause();activeAudio=null}if("speechSynthesis" in window)speechSynthesis.cancel();speaking=false;document.querySelectorAll(".speaking").forEach(p=>p.classList.remove("speaking"))}
-function playRecording(name,onEnd){stopSpeech();const ticket=audioEpoch;const file="audio/day-"+String(current).padStart(2,"0")+"/"+name+".mp3";const audio=new Audio(file);activeAudio=audio;audio.preload="auto";$("audioStatus").textContent="正在載入 AI 老師語音…";let usedRaw=false;const fail=()=>{if(ticket!==audioEpoch)return;if(!usedRaw){usedRaw=true;audio.src="https://raw.githubusercontent.com/cibnata/dailynews/main/"+file;audio.play().catch(fail);return}stopSpeech();$("audioStatus").textContent="這段自然語音尚未上線或載入失敗；不使用機械音替代。";$("shadowStatus").textContent="語音尚未就緒，稍後再試。"};audio.onerror=fail;audio.onplaying=()=>{if(ticket===audioEpoch)$("audioStatus").textContent="AI 老師朗讀中…"};audio.onended=()=>{if(ticket!==audioEpoch)return;activeAudio=null;$("audioStatus").textContent="朗讀完成。";onEnd?.()};audio.play().catch(fail)}
+function playRecording(name,onEnd){
+ stopSpeech();const ticket=audioEpoch;const file="audio/day-"+String(current).padStart(2,"0")+"/"+name+".mp3";
+ $("audioStatus").textContent="正在載入 AI 老師語音…";
+ const sources=[file,"https://raw.githubusercontent.com/cibnata/dailynews/main/"+file];
+ function attempt(i){if(ticket!==audioEpoch)return;const audio=new Audio(sources[i]);activeAudio=audio;audio.preload="auto";let failed=false;
+  const fail=()=>{if(failed||ticket!==audioEpoch||activeAudio!==audio)return;failed=true;audio.pause();if(i+1<sources.length){attempt(i+1);return}stopSpeech();$("audioStatus").textContent="這段自然語音尚未上線或載入失敗；不使用機械音替代。";$("shadowStatus").textContent="語音尚未就緒，稍後再試。"};
+  audio.onerror=fail;audio.onplaying=()=>{if(ticket===audioEpoch&&activeAudio===audio)$("audioStatus").textContent="AI 老師朗讀中…"};
+  audio.onended=()=>{if(ticket!==audioEpoch||activeAudio!==audio)return;activeAudio=null;$("audioStatus").textContent="朗讀完成。";onEnd?.()};
+  audio.play().catch(fail);
+ }attempt(0);
+}
 function updateShadow(){const ss=sentences(getLesson());$("sentenceCounter").textContent="Sentence "+(sentenceIndex+1)+" / "+ss.length;$("shadowSentence").textContent=ss[sentenceIndex];$("shadowStatus").textContent="準備好後，按「領讀本句」。";$("audioStatus").textContent="選擇自然語音朗讀模式。"}
 $("read").onclick=()=>playRecording($("rate").value==="natural"?"article-natural":"article-slow");
 $("stop").onclick=()=>{stopSpeech();$("audioStatus").textContent="朗讀已停止。";$("shadowStatus").textContent="朗讀已停止。"};
