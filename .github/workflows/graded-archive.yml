@@ -1,0 +1,58 @@
+name: Generate graded English archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/graded-archive.yml'
+permissions:
+  contents: write
+concurrency:
+  group: daily-news-generation
+  cancel-in-progress: false
+jobs:
+  graded-archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare speech tools
+        run: |
+          npm install --no-save --package-lock=false ws@8.18.3
+          command -v ffmpeg || { sudo apt-get update && sudo apt-get install -y ffmpeg; }
+          if [[ "$(TZ=Asia/Taipei date +%F)" > "2027-02-25" ]]; then python -m pip install faster-whisper==1.2.1; fi
+      - name: Generate and publish each lesson
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          mapfile -t dirs < <(node -e "const fs=require('fs'); if(fs.existsSync('daily/index.json')) for(const d of JSON.parse(fs.readFileSync('daily/index.json'))) console.log('daily/'+d.date);for(let i=1;i<=30;i++)console.log('audio/day-'+String(i).padStart(2,'0'))")
+          failed=0
+          for dir in "${dirs[@]}"; do
+            echo "::group::$dir"
+            git pull --rebase origin main
+            if ! LESSON_DIR="$dir" node scripts/generate-levels.mjs; then failed=1; echo "Partial generation: $dir"; fi
+            LESSON_DIR="$dir" node scripts/align-audio.mjs || true
+            git add "$dir"
+            if ! git diff --cached --quiet; then
+              git commit -m "Publish graded English lessons for $dir"
+              for attempt in 1 2 3; do
+                git pull --rebase origin main
+                if git push origin HEAD:main; then break; fi
+                if [[ "$attempt" == 3 ]]; then exit 1; fi
+                sleep 5
+              done
+            fi
+            echo "::endgroup::"
+          done
+          exit "$failed"
