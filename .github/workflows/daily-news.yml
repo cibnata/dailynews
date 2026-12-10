@@ -30,6 +30,7 @@ jobs:
       - name: Search, create and narrate today's lesson
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
         run: node scripts/generate-daily-news.mjs
       - name: Publish lesson and available audio
         if: ${{ always() && !cancelled() }}
