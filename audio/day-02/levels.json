@@ -1,0 +1,352 @@
+{
+  "a1": {
+    "article": [
+      "A news report is about Shield and the Netherlands. Shield announced a new agreement. The goal is to help Shield and the defense industry in the Netherlands work together.",
+      "An announcement can tell us about a plan. It does not tell us if the plan worked. A short show can tell us what a system can do in one test.",
+      "Teams need to test a system more than once. They also need to check if it is safe.",
+      "In a meeting, say where you got the news. Then explain what you know and what you still want to check."
+    ],
+    "takeaways": [
+      "Shield 公布了一項協議，希望加強與荷蘭國防產業的合作。",
+      "有計畫不代表計畫已經成功。",
+      "在會議上，先說明消息來源，再說哪些事還要確認。"
+    ],
+    "terms": [
+      {
+        "en": "report",
+        "ipa": "/rɪˈpɔrt/",
+        "pos": "noun",
+        "zh": "報導",
+        "coll": "a news report",
+        "example": "The report is about Shield.",
+        "exampleZh": "這篇報導是關於 Shield 的。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "agreement",
+        "ipa": "/əˈɡrimənt/",
+        "pos": "noun",
+        "zh": "協議",
+        "coll": "announce an agreement",
+        "example": "Shield announced a new agreement.",
+        "exampleZh": "Shield 公布了一項新協議。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "work together",
+        "ipa": "/wɝk təˈɡɛðɚ/",
+        "pos": "verb phrase",
+        "zh": "一起工作；合作",
+        "coll": "work together on a project",
+        "example": "The agreement helps people work together.",
+        "exampleZh": "這項協議有助於大家合作。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "plan",
+        "ipa": "/plæn/",
+        "pos": "noun",
+        "zh": "計畫",
+        "coll": "explain a plan",
+        "example": "Can you explain the plan?",
+        "exampleZh": "你可以說明這項計畫嗎？",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "test",
+        "ipa": "/tɛst/",
+        "pos": "verb",
+        "zh": "測試",
+        "coll": "test a system",
+        "example": "We need to test the system again.",
+        "exampleZh": "我們需要再測試一次這套系統。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "safe",
+        "ipa": "/seɪf/",
+        "pos": "adjective",
+        "zh": "安全的",
+        "coll": "safe to use",
+        "example": "Is the system safe to use?",
+        "exampleZh": "使用這套系統安全嗎？",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "I read a news report.",
+      "Shield announced an agreement.",
+      "The goal is to work together.",
+      "A plan is not a result.",
+      "One test is not enough.",
+      "Where did you get the news?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mia",
+        "line": "Did you see the news about Shield?"
+      },
+      {
+        "speaker": "Ben",
+        "line": "No. What did Shield announce?"
+      },
+      {
+        "speaker": "Mia",
+        "line": "It announced a new agreement."
+      },
+      {
+        "speaker": "Ben",
+        "line": "What's the goal?"
+      },
+      {
+        "speaker": "Mia",
+        "line": "The goal is to work more with the defense industry in the Netherlands."
+      },
+      {
+        "speaker": "Ben",
+        "line": "Do we know if the plan worked?"
+      },
+      {
+        "speaker": "Mia",
+        "line": "No. The report is about the agreement."
+      },
+      {
+        "speaker": "Ben",
+        "line": "OK. Let's make that clear in the meeting."
+      }
+    ],
+    "interview": "What do you want to know when you read about a new project at work?"
+  },
+  "a2": {
+    "article": [
+      "A public news report describes an agreement announced by Shield. The aim is to strengthen cooperation with the Netherlands’ defense technology industry. The announcement tells us what Shield wants to do, but it does not show that the plan has worked.",
+      "A demonstration can show what a system can do in one situation, but it is only one step. Teams need to test the system more than once and check its safety. They also need to explain what the tests show and what is still uncertain.",
+      "Engineers may compare results in different conditions, and managers need to ask other questions. Does the system meet the business goal? Is the cost reasonable? Can the team keep the system working over time?",
+      "Local teams may need training and clear records of how the system works. In a meeting, name the source of the news and give its date. Then explain the opportunity and one risk, and say what evidence you would like to see."
+    ],
+    "takeaways": [
+      "公布合作協議，不等於已經證實計畫有效。",
+      "一次展示只能說明系統在某種情況下的表現，仍需要多次測試。",
+      "在會議上，說明消息來源與日期，並指出你想看到哪些證據。"
+    ],
+    "terms": [
+      {
+        "en": "strengthen cooperation",
+        "ipa": "/ˈstrɛŋθən koʊˌɑpəˈreɪʃən/",
+        "pos": "verb phrase",
+        "zh": "加強合作",
+        "coll": "strengthen cooperation with partners",
+        "example": "The agreement aims to strengthen cooperation.",
+        "exampleZh": "這項協議旨在加強合作。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "announcement",
+        "ipa": "/əˈnaʊnsmənt/",
+        "pos": "noun",
+        "zh": "公告；宣布的消息",
+        "coll": "make an announcement",
+        "example": "The announcement explains the goal.",
+        "exampleZh": "這則公告說明了目標。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "demonstration",
+        "ipa": "/ˌdɛmənˈstreɪʃən/",
+        "pos": "noun",
+        "zh": "展示；示範",
+        "coll": "give a demonstration",
+        "example": "A demonstration shows what the system can do in one situation.",
+        "exampleZh": "展示能讓人看到系統在某種情況下可以做什麼。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "uncertain",
+        "ipa": "/ʌnˈsɝtən/",
+        "pos": "adjective",
+        "zh": "不確定的",
+        "coll": "still uncertain",
+        "example": "We are still uncertain about the cost.",
+        "exampleZh": "我們仍不確定成本是多少。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "compare results",
+        "ipa": "/kəmˈpɛr rɪˈzʌlts/",
+        "pos": "verb phrase",
+        "zh": "比較結果",
+        "coll": "compare results from different tests",
+        "example": "The engineers need to compare results from two tests.",
+        "exampleZh": "工程師需要比較兩次測試的結果。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "reasonable",
+        "ipa": "/ˈrizənəbəl/",
+        "pos": "adjective",
+        "zh": "合理的",
+        "coll": "a reasonable cost",
+        "example": "Do you think the cost is reasonable?",
+        "exampleZh": "你覺得這個成本合理嗎？",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "source",
+        "ipa": "/sɔrs/",
+        "pos": "noun",
+        "zh": "來源",
+        "coll": "name the source",
+        "example": "Please name the source of the news.",
+        "exampleZh": "請說明這則消息的來源。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "evidence",
+        "ipa": "/ˈɛvədəns/",
+        "pos": "noun",
+        "zh": "證據",
+        "coll": "look for evidence",
+        "example": "We need more evidence that the system works.",
+        "exampleZh": "我們需要更多證據，才能確認這套系統有效。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "The agreement aims to strengthen cooperation.",
+      "The announcement is not a test result.",
+      "A demonstration is only one step.",
+      "Engineers may compare results.",
+      "Is the cost reasonable?",
+      "What evidence would you like to see?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Jess",
+        "line": "How should we start the meeting?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "Let's name the source of the news and give its date."
+      },
+      {
+        "speaker": "Jess",
+        "line": "Then I can explain what Shield announced."
+      },
+      {
+        "speaker": "Sam",
+        "line": "Right. It's an agreement to strengthen cooperation."
+      },
+      {
+        "speaker": "Jess",
+        "line": "Does the announcement tell us if the plan worked?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "No. It tells us what Shield wants to do."
+      },
+      {
+        "speaker": "Jess",
+        "line": "What evidence would you like to see?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "I'd like to see results from more than one test."
+      }
+    ],
+    "interview": "At work, what evidence would you ask for before deciding whether a new system meets your team's needs?"
+  },
+  "business": {
+    "terms": [
+      {
+        "en": "industrial base",
+        "ipa": "/ɪnˈdʌstriəl beɪs/",
+        "pos": "noun phrase",
+        "zh": "產業基礎",
+        "coll": "domestic industrial base",
+        "example": "The company wants to work more closely with the domestic industrial base.",
+        "exampleZh": "這家公司希望與本國產業界建立更緊密的合作。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "strengthen cooperation",
+        "ipa": "/ˈstrɛŋθən koʊˌɑpəˈreɪʃən/",
+        "pos": "verb phrase",
+        "zh": "加強合作",
+        "coll": "strengthen cooperation with partners",
+        "example": "The agreement aims to strengthen cooperation with local partners.",
+        "exampleZh": "這項協議旨在加強與當地合作夥伴的合作。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "in partnership with",
+        "ipa": "/ɪn ˈpɑrtnɚˌʃɪp wɪð/",
+        "pos": "prepositional phrase",
+        "zh": "與…合作",
+        "coll": "in partnership with industry",
+        "example": "The team developed the training materials in partnership with industry.",
+        "exampleZh": "團隊與業界合作編寫了這些訓練教材。",
+        "kind": "Prepositional phrase"
+      },
+      {
+        "en": "reliable",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adjective",
+        "zh": "可靠的",
+        "coll": "reliable performance",
+        "example": "We need reliable performance under different conditions.",
+        "exampleZh": "我們需要系統在不同條件下都能有可靠的表現。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "deployment",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "pos": "noun",
+        "zh": "部署",
+        "coll": "deployment environment",
+        "example": "The team checks the deployment environment before releasing the software.",
+        "exampleZh": "團隊在發布軟體前會檢查部署環境。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "evaluate",
+        "ipa": "/ɪˈvæljuˌeɪt/",
+        "pos": "verb",
+        "zh": "評估",
+        "coll": "evaluate performance",
+        "example": "The team will evaluate performance before recommending the software.",
+        "exampleZh": "團隊會先評估效能，再決定是否推薦這套軟體。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "traceability",
+        "ipa": "/ˌtreɪsəˈbɪləti/",
+        "pos": "noun",
+        "zh": "可追溯性",
+        "coll": "ensure traceability",
+        "example": "We record who approved each change to ensure traceability.",
+        "exampleZh": "我們記錄每項變更的核准人員，以確保可追溯性。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "collaborate",
+        "ipa": "/kəˈlæbəˌreɪt/",
+        "pos": "verb",
+        "zh": "合作",
+        "coll": "collaborate with engineers",
+        "example": "Project managers collaborate with engineers to review test results.",
+        "exampleZh": "專案經理與工程師合作檢視測試結果。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "requirements",
+        "ipa": "/rɪˈkwaɪɚmənts/",
+        "pos": "plural noun",
+        "zh": "需求及要求",
+        "coll": "meet requirements",
+        "example": "Does the software meet the team's requirements?",
+        "exampleZh": "這套軟體符合團隊的需求及要求嗎？",
+        "kind": "Vocabulary"
+      }
+    ]
+  }
+}
