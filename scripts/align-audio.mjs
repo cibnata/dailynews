@@ -22,10 +22,19 @@ function aligned(parts,words){
 }
 async function wordsFor(file){
  if(today<'2027-02-26'&&key){const form=new FormData();form.append('file',new Blob([fs.readFileSync(file)],{type:'audio/mpeg'}),path.basename(file));form.append('model','whisper-1');form.append('language','en');form.append('response_format','verbose_json');form.append('timestamp_granularities[]','word');const r=await fetch('https://api.openai.com/v1/audio/transcriptions',{method:'POST',headers:{Authorization:'Bearer '+key},body:form,signal:AbortSignal.timeout(240000)});if(!r.ok)throw Error('Transcription HTTP '+r.status);return (await r.json()).words}
- const py=spawnSync('python',['-c','import json,sys; from faster_whisper import WhisperModel; model=WhisperModel("small.en",device="cpu",compute_type="int8"); segs,_=model.transcribe(sys.argv[1],language="en",word_timestamps=True); print(json.dumps([{"word":w.word,"start":w.start} for s in segs for w in s.words]))',file],{encoding:'utf8',timeout:900000,maxBuffer:10*1024*1024});if(py.status!==0)throw Error('Local alignment failed');return JSON.parse(py.stdout)
+ const py=spawnSync('python',['-c','import json,sys; from faster_whisper import WhisperModel; model=WhisperModel("small.en",device="cpu",compute_type="int8"); segs,_=model.transcribe(sys.argv[1],language="en",word_timestamps=True); print(json.dumps([{"word":w.word,"start":w.start,"end":w.end} for s in segs for w in s.words]))',file],{encoding:'utf8',timeout:900000,maxBuffer:10*1024*1024});if(py.status!==0)throw Error('Local alignment failed');return JSON.parse(py.stdout)
 }
 const jobs=[];
 if(fs.existsSync('daily/index.json'))for(const d of JSON.parse(fs.readFileSync('daily/index.json','utf8'))){if(process.env.SCOPE==='today'&&d.date!==today)continue;const p='daily/'+d.date;const file=p+'/lesson.json';if(fs.existsSync(file))jobs.push([p,JSON.parse(fs.readFileSync(file,'utf8')).article])}
 if(process.env.SCOPE!=='today')for(const d of lessons)jobs.push(['audio/day-'+String(d.day).padStart(2,'0'),articleParts(d)]);
 const expanded=[];for(const [dir,parts] of jobs){if(process.env.LESSON_DIR&&dir!==process.env.LESSON_DIR)continue;expanded.push([dir,parts]);const f=dir+'/levels.json';if(fs.existsSync(f)){const x=JSON.parse(fs.readFileSync(f,'utf8'));for(const l of ['a1','a2'])if(x[l]?.article)expanded.push([dir+'/'+l,x[l].article])}}
-for(const [dir,parts] of expanded)for(const name of ['article-slow','article-natural']){const file=dir+'/'+name+'.mp3',out=dir+'/'+name+'.timing.json';if(!fs.existsSync(file)||fs.existsSync(out))continue;try{const words=await wordsFor(file);if(!Array.isArray(words)||!words.length)throw Error('Missing word timestamps');const result=aligned(parts,words);fs.writeFileSync(out,JSON.stringify(result)+'\n');console.log('Aligned '+file+' ('+Math.round(result.match*100)+'%)')}catch(e){console.warn('Skipped '+file+': '+e.message)}}
+for(const [dir,parts] of expanded)for(const name of ['article-slow','article-natural']){
+ const file=dir+'/'+name+'.mp3',out=dir+'/'+name+'.timing.json',wordOut=dir+'/'+name+'.words.json';
+ const needTiming=!fs.existsSync(out),needWords=name==='article-slow'&&!fs.existsSync(wordOut);
+ if(!fs.existsSync(file)||(!needTiming&&!needWords))continue;
+ try{const words=await wordsFor(file);if(!Array.isArray(words)||!words.length)throw Error('Missing word timestamps');const result=aligned(parts,words);
+ if(needTiming)fs.writeFileSync(out,JSON.stringify(result)+'\n');
+ if(needWords){const clips=words.filter(w=>typeof w.word==='string'&&Number.isFinite(w.start)&&Number.isFinite(w.end)&&w.end>w.start).map(w=>({word:w.word.trim(),start:Math.round(w.start*100)/100,end:Math.round(w.end*100)/100}));if(clips.length)fs.writeFileSync(wordOut,JSON.stringify({words:clips})+'\n')}
+ console.log('Aligned '+file+' ('+Math.round(result.match*100)+'%)');
+ }catch(e){console.warn('Skipped '+file+': '+e.message)}
+}
