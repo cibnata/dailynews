@@ -1,0 +1,332 @@
+{
+  "a1": {
+    "article": [
+      "Shield reported a test of Hivemind. In the test, several aircraft worked together. Shield shared what happened in the test.",
+      "A test can show what a system can do. But one test does not show that the system works well everywhere. A plan is not a result, either.",
+      "Teams test the system again. They check if it is safe. They decide when people need to check its work. They keep records of important decisions.",
+      "In a meeting, say who shared the news. Then say what the test showed. Ask what the team still needs to check."
+    ],
+    "takeaways": [
+      "先說明消息來自哪裡。",
+      "一次測試無法證明系統在所有地方都能正常運作。",
+      "計畫不等於結果。"
+    ],
+    "terms": [
+      {
+        "en": "test",
+        "ipa": "/tɛst/",
+        "pos": "noun",
+        "zh": "測試",
+        "coll": "run a test",
+        "example": "The team ran a test yesterday.",
+        "exampleZh": "團隊昨天做了一次測試。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "work together",
+        "ipa": "/wɝk təˈɡɛðɚ/",
+        "pos": "verb phrase",
+        "zh": "協同運作；一起工作",
+        "coll": "work together on a project",
+        "example": "We work together on this project.",
+        "exampleZh": "我們一起做這個專案。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "result",
+        "ipa": "/rɪˈzʌlt/",
+        "pos": "noun",
+        "zh": "結果",
+        "coll": "test result",
+        "example": "We have the test result.",
+        "exampleZh": "我們拿到測試結果了。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "check",
+        "ipa": "/tʃɛk/",
+        "pos": "verb",
+        "zh": "檢查；確認",
+        "coll": "check the report",
+        "example": "Can you check the report?",
+        "exampleZh": "你可以檢查一下這份報告嗎？",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "keep records",
+        "ipa": "/kip ˈrɛkɚdz/",
+        "pos": "verb phrase",
+        "zh": "保留紀錄",
+        "coll": "keep records of decisions",
+        "example": "We keep records of our decisions.",
+        "exampleZh": "我們會保留決策紀錄。",
+        "kind": "Verb phrase"
+      }
+    ],
+    "shadow": [
+      "Shield reported a test.",
+      "Several aircraft worked together.",
+      "A plan is not a result.",
+      "One test does not show everything.",
+      "The team keeps records.",
+      "What do we still need to check?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mei",
+        "line": "Did you see the news about Hivemind?"
+      },
+      {
+        "speaker": "Alex",
+        "line": "No. Who shared the news?"
+      },
+      {
+        "speaker": "Mei",
+        "line": "Shield reported a test."
+      },
+      {
+        "speaker": "Alex",
+        "line": "What happened in the test?"
+      },
+      {
+        "speaker": "Mei",
+        "line": "Several aircraft worked together."
+      },
+      {
+        "speaker": "Alex",
+        "line": "Does that mean the system works everywhere?"
+      },
+      {
+        "speaker": "Mei",
+        "line": "No. One test does not show that."
+      },
+      {
+        "speaker": "Alex",
+        "line": "OK. Let's ask what the team still needs to check."
+      }
+    ],
+    "interview": "In a work meeting, what do you say about the Hivemind test?"
+  },
+  "a2": {
+    "article": [
+      "Shield reported a demonstration of Hivemind, and several aircraft worked together in it. When you share this news at work, name the source first. Then explain what the demonstration showed, and keep that separate from future plans and results that others have checked.",
+      "A demonstration is one step in a project, but it does not show that a system works well everywhere. Teams need to test it more than once and check its safety. They can make changes after they get feedback.",
+      "Engineers can compare how the system works in different conditions, and they should explain what the test results do not tell us. Managers ask different questions: Does the system help the company reach its goals? Is the cost reasonable? Can the team keep the system working over time?",
+      "Teams also need to define what the system can do on its own and when a person must approve an action. They should keep records of important decisions. In a meeting, you can explain one benefit and one risk, and then ask what evidence the team still needs."
+    ],
+    "takeaways": [
+      "說明消息來源，並區分展示內容、未來計畫和經查證的結果。",
+      "工程師看測試結果及其限制；管理者也要考量目標、成本和長期維護。",
+      "團隊應訂出哪些情況需要人員核准，並保留重要決策的紀錄。"
+    ],
+    "terms": [
+      {
+        "en": "demonstration",
+        "ipa": "/ˌdɛmənˈstreɪʃən/",
+        "pos": "noun",
+        "zh": "展示；示範",
+        "coll": "a product demonstration",
+        "example": "What did the demonstration show?",
+        "exampleZh": "這次展示說明了什麼？",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "source",
+        "ipa": "/sɔrs/",
+        "pos": "noun",
+        "zh": "來源",
+        "coll": "name the source",
+        "example": "Please name the source in your presentation.",
+        "exampleZh": "請在簡報中說明資料來源。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "feedback",
+        "ipa": "/ˈfidˌbæk/",
+        "pos": "noun",
+        "zh": "回饋意見",
+        "coll": "get feedback",
+        "example": "We got feedback after the meeting.",
+        "exampleZh": "我們在會後收到了回饋意見。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "conditions",
+        "ipa": "/kənˈdɪʃənz/",
+        "pos": "plural noun",
+        "zh": "條件；環境狀況",
+        "coll": "under different conditions",
+        "example": "We tested the system under different conditions.",
+        "exampleZh": "我們在不同條件下測試了這套系統。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "reasonable",
+        "ipa": "/ˈrizənəbəl/",
+        "pos": "adjective",
+        "zh": "合理的",
+        "coll": "a reasonable cost",
+        "example": "The cost looks reasonable to me.",
+        "exampleZh": "我覺得這個成本看起來合理。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "approve an action",
+        "ipa": "/əˈpruv ən ˈækʃən/",
+        "pos": "verb phrase",
+        "zh": "核准一項行動",
+        "coll": "review and approve an action",
+        "example": "A manager must approve an action before the system can take it.",
+        "exampleZh": "系統必須先取得主管核准，才能執行該項行動。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "evidence",
+        "ipa": "/ˈɛvədəns/",
+        "pos": "noun",
+        "zh": "證據；佐證資料",
+        "coll": "review the evidence",
+        "example": "Let's review the evidence before we decide.",
+        "exampleZh": "我們先檢視佐證資料，再做決定。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "Name the source first.",
+      "What did the demonstration show?",
+      "One test is not enough.",
+      "We can make changes after we get feedback.",
+      "When must a person approve an action?",
+      "What evidence do we still need?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ivy",
+        "line": "I'm putting together a short update on Hivemind. How should I start?"
+      },
+      {
+        "speaker": "Daniel",
+        "line": "Start with the source. Say that Shield reported the demonstration."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "Then I'll say that several aircraft worked together in the demonstration."
+      },
+      {
+        "speaker": "Daniel",
+        "line": "Right. Just don't say that the system is ready for every situation."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "Good point. What evidence should we ask for?"
+      },
+      {
+        "speaker": "Daniel",
+        "line": "I'd like to see results from more tests under different conditions."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "Should we also ask when a person needs to approve an action?"
+      },
+      {
+        "speaker": "Daniel",
+        "line": "Yes, that's a good question to end with."
+      }
+    ],
+    "interview": "If a manager asks whether the system is ready to use, what evidence would you ask for before you answer?"
+  },
+  "business": {
+    "terms": [
+      {
+        "en": "coordinated",
+        "ipa": "/koʊˈɔrdəˌneɪtɪd/",
+        "pos": "adjective",
+        "zh": "協同的",
+        "coll": "coordinated team",
+        "example": "A well-coordinated team can resolve issues before they delay the project.",
+        "exampleZh": "協調良好的團隊能在問題拖延專案之前先加以解決。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "work together",
+        "ipa": "/wɝk təˈɡɛðɚ/",
+        "pos": "verb phrase",
+        "zh": "協同運作",
+        "coll": "work together reliably",
+        "example": "The two systems need to work together reliably before we launch the service.",
+        "exampleZh": "這兩套系統必須能穩定地協同運作，我們才能推出服務。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "under supervision",
+        "ipa": "/ˈʌndɚ ˌsupɚˈvɪʒən/",
+        "pos": "prepositional phrase",
+        "zh": "在監督下",
+        "coll": "under human supervision",
+        "example": "During the trial, the software runs only under human supervision.",
+        "exampleZh": "在試用期間，軟體只會在人工監督下運作。",
+        "kind": "Prepositional phrase"
+      },
+      {
+        "en": "reliable",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adjective",
+        "zh": "可靠的",
+        "coll": "reliable performance",
+        "example": "Customers expect reliable performance even during busy periods.",
+        "exampleZh": "即使在尖峰時段，客戶也期待系統能穩定運作。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "deployment",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "pos": "noun",
+        "zh": "部署",
+        "coll": "deployment environment",
+        "example": "We checked the deployment environment before installing the update.",
+        "exampleZh": "我們在安裝更新之前先檢查了部署環境。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "evaluate",
+        "ipa": "/ɪˈvæljuˌeɪt/",
+        "pos": "verb",
+        "zh": "評估",
+        "coll": "evaluate performance",
+        "example": "We use the test results to evaluate performance.",
+        "exampleZh": "我們用測試結果來評估效能。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "traceability",
+        "ipa": "/ˌtreɪsəˈbɪləti/",
+        "pos": "noun",
+        "zh": "可追溯性",
+        "coll": "ensure traceability",
+        "example": "To ensure traceability, we record who approved each change.",
+        "exampleZh": "為確保可追溯性，我們會記錄每項變更的核准人員。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "collaborate",
+        "ipa": "/kəˈlæbəˌreɪt/",
+        "pos": "verb",
+        "zh": "合作",
+        "coll": "collaborate with engineers",
+        "example": "Product managers collaborate with engineers to plan the next release.",
+        "exampleZh": "產品經理與工程師合作規劃下一個版本。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "requirements",
+        "ipa": "/rɪˈkwaɪɚmənts/",
+        "pos": "plural noun",
+        "zh": "需求及要求",
+        "coll": "meet requirements",
+        "example": "The software must meet our security requirements before we can use it.",
+        "exampleZh": "這套軟體必須符合我們的資安要求，我們才能使用。",
+        "kind": "Vocabulary"
+      }
+    ]
+  }
+}
