@@ -1,0 +1,352 @@
+{
+  "a1": {
+    "article": [
+      "A December interview talked about a plan from Shield AI. The company wants to help South Korean companies make their own AI pilots.",
+      "Eugene Choi said Shield AI makes AI software. He said it is not just a company that makes drones.",
+      "A plan tells us what a company wants to do. It does not tell us if the work is done. A demo shows what a system can do in one test.",
+      "In a meeting, say where the news comes from. Then talk about the plan and ask what the test results show."
+    ],
+    "takeaways": [
+      "Shield AI wants to help South Korean companies make their own AI pilots.",
+      "A plan does not mean the work is done.",
+      "Say where the news comes from and ask about test results."
+    ],
+    "terms": [
+      {
+        "en": "interview",
+        "ipa": "/ˈɪntɚˌvju/",
+        "pos": "noun",
+        "zh": "訪談",
+        "coll": "a December interview",
+        "example": "I read the interview before the meeting.",
+        "exampleZh": "我在開會前讀了那篇訪談。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "plan",
+        "ipa": "/plæn/",
+        "pos": "noun",
+        "zh": "計畫",
+        "coll": "talk about a plan",
+        "example": "We talked about the plan at work.",
+        "exampleZh": "我們在工作時談了那項計畫。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "company",
+        "ipa": "/ˈkʌmpəni/",
+        "pos": "noun",
+        "zh": "公司",
+        "coll": "a software company",
+        "example": "I work for a software company.",
+        "exampleZh": "我在一家軟體公司上班。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "software",
+        "ipa": "/ˈsɔftˌwɛr/",
+        "pos": "noun",
+        "zh": "軟體",
+        "coll": "make software",
+        "example": "Our team makes software.",
+        "exampleZh": "我們的團隊開發軟體。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "demo",
+        "ipa": "/ˈdɛmoʊ/",
+        "pos": "noun",
+        "zh": "示範",
+        "coll": "see a demo",
+        "example": "We saw a short demo at the meeting.",
+        "exampleZh": "我們在會議上看了一段簡短的示範。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "test",
+        "ipa": "/tɛst/",
+        "pos": "noun",
+        "zh": "測試",
+        "coll": "a software test",
+        "example": "The team did a test on Monday.",
+        "exampleZh": "團隊在星期一做了一次測試。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "I read a December interview.",
+      "Shield AI wants to help.",
+      "The company makes AI software.",
+      "A plan is not a result.",
+      "A demo shows what a system can do.",
+      "What do the test results show?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mei",
+        "line": "Did you read the interview?"
+      },
+      {
+        "speaker": "Dan",
+        "line": "Yes, the one from December."
+      },
+      {
+        "speaker": "Mei",
+        "line": "What is Shield AI's plan?"
+      },
+      {
+        "speaker": "Dan",
+        "line": "It wants to help companies in South Korea make their own AI pilots."
+      },
+      {
+        "speaker": "Mei",
+        "line": "Does the interview say the work is done?"
+      },
+      {
+        "speaker": "Dan",
+        "line": "No. It talks about the plan."
+      },
+      {
+        "speaker": "Mei",
+        "line": "What do you want to see next?"
+      },
+      {
+        "speaker": "Dan",
+        "line": "I want to see the test results."
+      }
+    ],
+    "interview": "At work, what do you ask when someone shows you a new plan?"
+  },
+  "a2": {
+    "article": [
+      "A December interview described Shield AI's plan to help South Korean companies develop their own AI pilots. Eugene Choi said Shield AI sees itself as an AI software company, not just a company that makes drones.",
+      "The interview describes a plan, but a plan is not a result. A demo can show what a system can do, but it is only one step. Teams test a system more than once, review its safety, and make changes after they get feedback.",
+      "Teams also need to decide what the system can do and when a person needs to review an action. They should keep records of important decisions. Tests can help teams check how well a system works, but they do not show that it is ready for every setting.",
+      "In an international partnership, local teams may need training and clear records. Companies also need to know who owns the work and who can use the data. When you explain the story in a meeting, name the source and give its date. Then explain what the company plans to do and what evidence you would like to see."
+    ],
+    "takeaways": [
+      "A December interview described Shield AI's plan, not a verified result.",
+      "A demo is one step, and teams still need testing and safety reviews.",
+      "In a meeting, name the source and explain what evidence you want to see."
+    ],
+    "terms": [
+      {
+        "en": "develop",
+        "ipa": "/dɪˈvɛləp/",
+        "pos": "verb",
+        "zh": "開發",
+        "coll": "develop software",
+        "example": "Our team develops software for local companies.",
+        "exampleZh": "我們的團隊為本地公司開發軟體。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "result",
+        "ipa": "/rɪˈzʌlt/",
+        "pos": "noun",
+        "zh": "結果",
+        "coll": "check the results",
+        "example": "Let's check the results before we change the plan.",
+        "exampleZh": "我們先確認結果，再調整計畫。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "review",
+        "ipa": "/rɪˈvju/",
+        "pos": "verb",
+        "zh": "審查；檢視",
+        "coll": "review a decision",
+        "example": "The manager will review the decision on Friday.",
+        "exampleZh": "主管會在星期五檢視這項決定。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "feedback",
+        "ipa": "/ˈfidˌbæk/",
+        "pos": "noun",
+        "zh": "回饋意見",
+        "coll": "get feedback",
+        "example": "We got feedback after the demo.",
+        "exampleZh": "我們在示範後收到了回饋意見。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "keep records",
+        "ipa": "/kip ˈrɛkɚdz/",
+        "pos": "verb phrase",
+        "zh": "保存紀錄",
+        "coll": "keep records of decisions",
+        "example": "We keep records of changes to the software.",
+        "exampleZh": "我們會保存軟體變更的紀錄。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "partnership",
+        "ipa": "/ˈpɑrtnɚˌʃɪp/",
+        "pos": "noun",
+        "zh": "合作關係",
+        "coll": "an international partnership",
+        "example": "The two companies discussed a new partnership.",
+        "exampleZh": "兩家公司討論了一項新的合作關係。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "source",
+        "ipa": "/sɔrs/",
+        "pos": "noun",
+        "zh": "消息來源",
+        "coll": "name the source",
+        "example": "Can you name the source of that report?",
+        "exampleZh": "你能說明那則報導的消息來源嗎？",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "evidence",
+        "ipa": "/ˈɛvɪdəns/",
+        "pos": "noun",
+        "zh": "證據；佐證資料",
+        "coll": "look for evidence",
+        "example": "We need more evidence before we make a decision.",
+        "exampleZh": "我們需要更多佐證資料才能做決定。",
+        "kind": "Vocabulary"
+      }
+    ],
+    "shadow": [
+      "The interview described a plan.",
+      "A demo is only one step.",
+      "Teams test a system more than once.",
+      "Keep records of important decisions.",
+      "Name the source and give its date.",
+      "What evidence would you like to see?"
+    ],
+    "dialogue": [
+      {
+        "speaker": "Ivy",
+        "line": "Where did you read about Shield AI's plan?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "It was in a December interview."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "What did the company say it wants to do?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "It wants to help South Korean companies develop their own AI pilots."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "Does the interview tell us if the plan worked?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "No. It tells us what the company plans to do."
+      },
+      {
+        "speaker": "Ivy",
+        "line": "What would you ask to see at a project meeting?"
+      },
+      {
+        "speaker": "Sam",
+        "line": "I'd ask for test results and records of important decisions."
+      }
+    ],
+    "interview": "After a software demo at work, what evidence would you ask for before deciding whether the software meets your team's needs?"
+  },
+  "business": {
+    "terms": [
+      {
+        "en": "sovereign AI",
+        "ipa": "/ˈsɑvrən ˌeɪ ˈaɪ/",
+        "pos": "noun phrase",
+        "zh": "主權人工智慧",
+        "coll": "sovereign AI capability",
+        "example": "Building sovereign AI capability requires clear decisions about who controls the data.",
+        "exampleZh": "建立主權人工智慧能力時，必須明確決定由誰掌控資料。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "retain ownership",
+        "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp/",
+        "pos": "verb phrase",
+        "zh": "保有所有權",
+        "coll": "retain ownership of technology",
+        "example": "Under the agreement, each company can retain ownership of the technology it develops.",
+        "exampleZh": "根據協議，各公司可保有自行開發技術的所有權。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "work with",
+        "ipa": "/wɝk wɪð/",
+        "pos": "verb phrase",
+        "zh": "與…合作",
+        "coll": "work with local engineers",
+        "example": "We work with local engineers to update the software documentation.",
+        "exampleZh": "我們與當地工程師合作更新軟體文件。",
+        "kind": "Verb phrase"
+      },
+      {
+        "en": "reliable",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "pos": "adjective",
+        "zh": "可靠的",
+        "coll": "reliable performance",
+        "example": "Customers expect reliable performance even when many people use the service at once.",
+        "exampleZh": "即使有許多人同時使用服務，客戶仍期望服務能穩定運作。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "deployment",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "pos": "noun",
+        "zh": "部署",
+        "coll": "deployment environment",
+        "example": "The team checked that the software was compatible with the deployment environment.",
+        "exampleZh": "團隊確認了軟體與部署環境相容。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "evaluate",
+        "ipa": "/ɪˈvæljuˌeɪt/",
+        "pos": "verb",
+        "zh": "評估",
+        "coll": "evaluate performance",
+        "example": "We use test results and customer feedback to evaluate performance.",
+        "exampleZh": "我們利用測試結果和客戶回饋來評估效能。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "traceability",
+        "ipa": "/ˌtreɪsəˈbɪləti/",
+        "pos": "noun",
+        "zh": "可追溯性",
+        "coll": "ensure traceability",
+        "example": "To ensure traceability, the team records who approved each change.",
+        "exampleZh": "為了確保可追溯性，團隊會記錄每項變更是由誰核准的。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "collaborate",
+        "ipa": "/kəˈlæbəˌreɪt/",
+        "pos": "verb",
+        "zh": "合作",
+        "coll": "collaborate with engineers",
+        "example": "Product managers collaborate with engineers to decide which features to test first.",
+        "exampleZh": "產品經理與工程師合作，決定要先測試哪些功能。",
+        "kind": "Vocabulary"
+      },
+      {
+        "en": "requirements",
+        "ipa": "/rɪˈkwaɪrmənts/",
+        "pos": "plural noun",
+        "zh": "需求及要求",
+        "coll": "meet requirements",
+        "example": "Before we release the update, we check that it meets our security requirements.",
+        "exampleZh": "在發布更新之前，我們會確認它符合我們的資安要求。",
+        "kind": "Vocabulary"
+      }
+    ]
+  }
+}
