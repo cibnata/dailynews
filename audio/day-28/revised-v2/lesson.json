@@ -1,0 +1,135 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "Estimated C1",
+  "article": [
+    "Shield AI outlined its approach to assessing the safety of autonomous flight in the second installment of its series on autonomy. Chris Barngrover, an engineering fellow at the company, opened with an illustrative scenario in which an uncrewed aircraft loses contact with its operator.",
+    "Barngrover argued that trusting an autonomous system does not depend on being able to predict every decision it will make. Instead, he said, trust rests on evidence that the aircraft can adapt to changing circumstances while staying within established safety limits.",
+    "The approach begins with repeated testing before deployment. Shield AI described putting the system through tests in simulation, in the laboratory and in real-world settings, with the testing spanning all three environments.",
+    "During flight, a separate onboard safety monitor can intervene if the autonomous system attempts to act outside preset limits. The monitor can block the action, providing a safeguard separate from the system making the decision.",
+    "Shield AI was also developing a process for reviewing flight data. The process would use that data to recreate scenarios and put software updates through further testing."
+  ],
+  "articleZh": [
+    "Shield AI 在自主技術系列的第二篇文章中，概述了評估自主飛行安全的方法。該公司工程研究員克里斯・巴恩格羅佛以一個示例開場：一架無人航空器與操作員失去聯繫。",
+    "巴恩格羅佛指出，信任自主系統並不取決於能否預測它將做出的每一項決定。他表示，信任的基礎是有證據顯示，航空器能夠因應情況變化，同時不超出既定的安全界限。",
+    "這套方法從部署前的反覆測試著手。Shield AI 表示，系統會在模擬環境、實驗室及真實環境中接受測試，涵蓋這三類環境。",
+    "飛行期間，如果自主系統試圖採取超出預設界限的行動，獨立的機載安全監控系統便可介入。這個監控系統能阻止該行動，提供一道與決策系統分開運作的安全防護。",
+    "Shield AI 當時也在開發一套審查飛行資料的流程，計畫利用這些資料重現情境，並對軟體更新進行進一步測試。"
+  ],
+  "takeaways": [
+    "Barngrover said trust rests on evidence that an aircraft can adapt within established safety limits.",
+    "Shield AI described repeated pre-deployment testing in simulation, in the lab and in real-world settings.",
+    "A separate onboard monitor can block actions outside preset limits during flight.",
+    "The company was developing a process to review flight data, recreate scenarios and retest software updates."
+  ],
+  "terms": [
+    {
+      "en": "installment",
+      "ipa": "/ɪnˈstɔlmənt/",
+      "pos": "noun",
+      "zh": "系列中的一篇或一期",
+      "coll": "the latest installment in a series",
+      "kind": "Vocabulary",
+      "example": "The latest installment in the series examines how hospitals handle patient feedback.",
+      "exampleZh": "這個系列的最新一篇探討醫院如何處理病患回饋。"
+    },
+    {
+      "en": "illustrative scenario",
+      "ipa": "/ɪˈlʌstrətɪv səˈnɛrioʊ/",
+      "pos": "noun phrase",
+      "zh": "用於說明的情境；示例情境",
+      "coll": "present an illustrative scenario",
+      "kind": "Vocabulary",
+      "example": "The report presents an illustrative scenario involving a delayed insurance payment.",
+      "exampleZh": "這份報告以保險理賠款延遲撥付為例加以說明。"
+    },
+    {
+      "en": "rests on",
+      "ipa": "/rɛsts ɑn/",
+      "pos": "verb phrase",
+      "zh": "以……為基礎；取決於",
+      "coll": "rests on a central assumption",
+      "kind": "Verb phrase",
+      "example": "The budget forecast rests on a central assumption about energy prices.",
+      "exampleZh": "這項預算預測以一個關於能源價格的核心假設為基礎。"
+    },
+    {
+      "en": "within established safety limits",
+      "ipa": "/wɪˈðɪn ɪˈstæblɪʃt ˈseɪfti ˈlɪməts/",
+      "pos": "prepositional phrase",
+      "zh": "在既定安全界限內",
+      "coll": "operate within established safety limits",
+      "kind": "Prepositional phrase",
+      "example": "The equipment operated within established safety limits throughout the trial.",
+      "exampleZh": "在整個試驗期間，設備都在既定安全界限內運作。"
+    },
+    {
+      "en": "before deployment",
+      "ipa": "/bɪˈfɔr dɪˈplɔɪmənt/",
+      "pos": "prepositional phrase",
+      "zh": "在部署前；在正式上線前",
+      "coll": "validate a configuration before deployment",
+      "kind": "Prepositional phrase",
+      "example": "The IT team validated the new configuration before deployment.",
+      "exampleZh": "資訊團隊在正式上線前驗證了新的組態。"
+    },
+    {
+      "en": "intervene",
+      "ipa": "/ˌɪntɚˈvin/",
+      "pos": "verb",
+      "zh": "介入；干預",
+      "coll": "intervene in a dispute",
+      "kind": "Vocabulary",
+      "example": "The regulator intervened in a dispute over access to the rail network.",
+      "exampleZh": "監管機關介入了一起有關鐵路網使用權的爭議。"
+    },
+    {
+      "en": "outside preset limits",
+      "ipa": "/ˌaʊtˈsaɪd ˌpriˈsɛt ˈlɪməts/",
+      "pos": "prepositional phrase",
+      "zh": "超出預先設定的範圍",
+      "coll": "fall outside preset limits",
+      "kind": "Prepositional phrase",
+      "example": "The sensor flags readings that fall outside preset limits.",
+      "exampleZh": "感測器會標記超出預設範圍的讀數。"
+    },
+    {
+      "en": "safeguard",
+      "ipa": "/ˈseɪfˌɡɑrd/",
+      "pos": "noun",
+      "zh": "防護措施；保障機制",
+      "coll": "a safeguard against unauthorized access",
+      "kind": "Vocabulary",
+      "example": "The archive uses two-step verification as a safeguard against unauthorized access.",
+      "exampleZh": "該檔案庫採用兩步驟驗證，防止未經授權的存取。"
+    },
+    {
+      "en": "recreate scenarios",
+      "ipa": "/ˌriːkriˈeɪt səˈnɛrioʊz/",
+      "pos": "verb phrase",
+      "zh": "重現情境",
+      "coll": "recreate scenarios from incident records",
+      "kind": "Verb phrase",
+      "example": "The reviewers used incident records to recreate scenarios for staff training.",
+      "exampleZh": "審查人員利用事件紀錄重現情境，供員工訓練使用。"
+    }
+  ],
+  "day": 28,
+  "title": "Public Defense AI Standards and Audit Trails",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/newsroom/?paging=2",
+      "title": "Newsroom – Shield"
+    },
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    }
+  ],
+  "audioReady": true
+}
