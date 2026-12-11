@@ -1,0 +1,131 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-10-28",
+  "sourceHeadline": "Leonardo selects Shield to further its rotary-wing autonomy development",
+  "url": "https://shield.ai/leonardo-selects-shield-to-further-its-rotary-wing-autonomy-development",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield announced an agreement for Leonardo to use its Hivemind software development kit to develop new autonomy capabilities for Proteus. Leonardo developed the uncrewed rotorcraft demonstrator in collaboration with the Royal Navy and UK Defence Innovation.",
+    "Proteus made its maiden flight in early 2026, following demonstrations in simulation. The aircraft used autonomy software developed by Leonardo for that flight.",
+    "Under the agreement, Leonardo plans to integrate Hivemind into Proteus as part of its work on new autonomy capabilities for the demonstrator.",
+    "Shield’s Tom Schaefer said Leonardo’s engineers could tailor the software to their needs and retain ownership of what they built using the kit.",
+    "Leonardo’s Adam Wardrope said the work on Proteus could eventually extend to other rotary-wing programs."
+  ],
+  "articleZh": [
+    "Shield 宣布達成一項協議，將由 Leonardo 使用其 Hivemind 軟體開發套件，為 Proteus 開發新的自主能力。這款無人旋翼驗證機由 Leonardo 與英國皇家海軍及英國國防創新部門合作開發。",
+    "Proteus 在完成模擬展示後，於 2026 年初首飛。該機在這次飛行中使用的是 Leonardo 開發的自主飛行軟體。",
+    "根據協議，Leonardo 計畫將 Hivemind 整合至 Proteus，作為替這款驗證機開發新自主能力的一環。",
+    "Shield 的 Tom Schaefer 表示，Leonardo 的工程師可依自身需求調整軟體，並保有使用該套件所開發成果的所有權。",
+    "Leonardo 的 Adam Wardrope 表示，Proteus 的開發工作日後可能延伸至其他旋翼機計畫。"
+  ],
+  "takeaways": [
+    "Leonardo plans to integrate Shield’s Hivemind toolkit into the Proteus program.",
+    "Proteus made its maiden flight in early 2026 using autonomy software developed by Leonardo.",
+    "Shield’s Tom Schaefer said Leonardo could tailor the software and retain ownership of what it built.",
+    "Leonardo’s Adam Wardrope said the work could eventually extend to other rotary-wing programs."
+  ],
+  "terms": [
+    {
+      "en": "autonomy capabilities",
+      "ipa": "/ɔˈtɑnəmi ˌkeɪpəˈbɪlətiz/",
+      "pos": "noun phrase",
+      "zh": "自主能力",
+      "coll": "develop new autonomy capabilities",
+      "kind": "vocabulary",
+      "example": "The warehouse robots gained new autonomy capabilities after a software update.",
+      "exampleZh": "軟體更新後，倉庫機器人取得了新的自主能力。"
+    },
+    {
+      "en": "demonstrator",
+      "ipa": "/ˈdɛmənˌstreɪtər/",
+      "pos": "noun",
+      "zh": "技術驗證機；驗證原型",
+      "coll": "build a technology demonstrator",
+      "kind": "vocabulary",
+      "example": "The company built a demonstrator to test its new cooling system.",
+      "exampleZh": "該公司打造了一套驗證原型，用來測試新的冷卻系統。"
+    },
+    {
+      "en": "in collaboration with",
+      "ipa": "/ɪn kəˌlæbəˈreɪʃən wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "與……合作",
+      "coll": "develop a project in collaboration with a university",
+      "kind": "prepositional phrase",
+      "example": "The museum designed the exhibition in collaboration with local artists.",
+      "exampleZh": "博物館與當地藝術家合作策劃了這場展覽。"
+    },
+    {
+      "en": "maiden flight",
+      "ipa": "/ˈmeɪdən flaɪt/",
+      "pos": "noun phrase",
+      "zh": "首飛；首次飛行",
+      "coll": "make its maiden flight",
+      "kind": "vocabulary",
+      "example": "The electric commuter aircraft made its maiden flight in May.",
+      "exampleZh": "這款電動通勤飛機於五月首飛。"
+    },
+    {
+      "en": "under the agreement",
+      "ipa": "/ˈʌndər ði əˈɡrimənt/",
+      "pos": "prepositional phrase",
+      "zh": "根據協議；依照協議",
+      "coll": "share costs under the agreement",
+      "kind": "prepositional phrase",
+      "example": "Under the agreement, the two libraries will share their digital collections.",
+      "exampleZh": "根據協議，這兩座圖書館將共享各自的數位館藏。"
+    },
+    {
+      "en": "integrate … into",
+      "ipa": "/ˈɪntəˌɡreɪt ˈɪntu/",
+      "pos": "verb phrase",
+      "zh": "將……整合至……",
+      "coll": "integrate a feature into an existing platform",
+      "kind": "verb phrase",
+      "example": "The team integrated a translation tool into the booking platform.",
+      "exampleZh": "團隊將翻譯工具整合至預訂平台。"
+    },
+    {
+      "en": "tailor",
+      "ipa": "/ˈteɪlər/",
+      "pos": "verb",
+      "zh": "依需求調整；量身打造",
+      "coll": "tailor a service to customer needs",
+      "kind": "vocabulary",
+      "example": "The instructors tailor each workshop to the participants’ experience.",
+      "exampleZh": "講師會依參加者的經驗調整每場工作坊的內容。"
+    },
+    {
+      "en": "retain ownership of",
+      "ipa": "/rɪˈteɪn ˈoʊnərˌʃɪp əv/",
+      "pos": "verb phrase",
+      "zh": "保有……的所有權",
+      "coll": "retain ownership of the original designs",
+      "kind": "verb phrase",
+      "example": "The illustrator retained ownership of the artwork while licensing it to the publisher.",
+      "exampleZh": "插畫家將作品授權給出版商使用，同時保有作品的所有權。"
+    },
+    {
+      "en": "extend to",
+      "ipa": "/ɪkˈstɛnd tu/",
+      "pos": "verb phrase",
+      "zh": "延伸至；擴及",
+      "coll": "extend to additional sites",
+      "kind": "verb phrase",
+      "example": "The discount will extend to annual subscribers next month.",
+      "exampleZh": "這項折扣將於下個月擴及年度訂閱戶。"
+    }
+  ],
+  "day": 15,
+  "title": "Rotary-Wing Autonomy with Leonardo",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/leonardo-selects-shield-to-further-its-rotary-wing-autonomy-development",
+      "title": "Leonardo selects Shield to further its rotary-wing autonomy development – Shield"
+    }
+  ],
+  "audioReady": true
+}
