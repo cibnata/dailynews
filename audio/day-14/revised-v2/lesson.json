@@ -1,0 +1,131 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-05",
+  "sourceHeadline": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
+  "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield announced that it had signed a definitive agreement to acquire radar maker Echodyne in a deal valued at up to $5.3 billion. Under the agreement, Shield would pay $4.8 billion at closing, with up to another $500 million payable if Echodyne met agreed performance targets.",
+    "Shield expected to close the acquisition in early 2027, subject to regulatory approvals and other closing conditions.",
+    "To finance the acquisition, Shield said it was raising $2.5 billion. The financing comprised $1 billion in Series H funding at a post-money valuation of $28.8 billion, another $1 billion in structured equity from funds managed by Blackstone, and $500 million in debt arranged by JPMorgan Chase.",
+    "Shield CEO Gary Steele said the acquisition would expand the company’s Mission Systems business, give it greater access to the counter-drone market and diversify its revenue.",
+    "Echodyne CEO Eben Frankenberg said autonomous systems depend on what their sensors can detect. Shield said Echodyne’s radars would continue to be available as standalone products after the deal closed."
+  ],
+  "articleZh": [
+    "Shield 宣布已簽署最終協議，將以最高 53 億美元收購雷達製造商 Echodyne。根據協議，Shield 將在交割時支付 48 億美元；若 Echodyne 達到雙方約定的績效目標，還可獲得最多 5 億美元的額外款項。",
+    "Shield 預計於 2027 年初完成收購，前提是取得監管機關核准並滿足其他交割條件。",
+    "Shield 表示，正籌措 25 億美元為這項收購提供資金。其中包括以 288 億美元投後估值進行的 10 億美元 H 輪募資、由黑石管理的基金提供的另 10 億美元結構性股權融資，以及由摩根大通安排的 5 億美元債務融資。",
+    "Shield 執行長 Gary Steele 表示，這項收購將擴大公司的任務系統業務，讓公司能更深入拓展反無人機市場，並使營收來源多元化。",
+    "Echodyne 執行長 Eben Frankenberg 表示，自主系統仰賴感測器能偵測到的資訊。Shield 表示，交易完成後，Echodyne 的雷達仍會以獨立產品的形式銷售。"
+  ],
+  "takeaways": [
+    "Shield signed a deal worth up to $5.3 billion, with $500 million of the potential purchase price tied to performance targets.",
+    "Shield expected an early 2027 closing, subject to regulatory approvals and other conditions.",
+    "Shield was raising $2.5 billion through Series H funding, structured equity and debt.",
+    "Shield planned to expand its Mission Systems business while keeping Echodyne’s radars available as standalone products."
+  ],
+  "terms": [
+    {
+      "en": "definitive agreement",
+      "ipa": "/dɪˈfɪnətɪv əˈɡrimənt/",
+      "pos": "noun phrase",
+      "zh": "最終協議；正式協議",
+      "coll": "sign a definitive agreement",
+      "kind": "vocabulary",
+      "example": "The two publishers signed a definitive agreement to merge their distribution businesses.",
+      "exampleZh": "兩家出版社簽署最終協議，將合併各自的發行業務。"
+    },
+    {
+      "en": "at closing",
+      "ipa": "/æt ˈkloʊzɪŋ/",
+      "pos": "prepositional phrase",
+      "zh": "在交割時",
+      "coll": "pay the balance at closing",
+      "kind": "prepositional phrase",
+      "example": "The buyer will pay the remaining balance at closing.",
+      "exampleZh": "買方將在交割時付清餘款。"
+    },
+    {
+      "en": "payable",
+      "ipa": "/ˈpeɪəbəl/",
+      "pos": "adjective",
+      "zh": "應支付的",
+      "coll": "payable in installments",
+      "kind": "vocabulary",
+      "example": "The annual license fee is payable in four installments.",
+      "exampleZh": "年度授權費須分四期支付。"
+    },
+    {
+      "en": "close the acquisition",
+      "ipa": "/kloʊz ði ˌækwəˈzɪʃən/",
+      "pos": "verb phrase",
+      "zh": "完成收購交割",
+      "coll": "expect to close the acquisition",
+      "kind": "verb phrase",
+      "example": "The retailer expects to close the acquisition by the end of the quarter.",
+      "exampleZh": "這家零售商預計於本季結束前完成收購交割。"
+    },
+    {
+      "en": "subject to",
+      "ipa": "/ˈsʌbdʒɪkt tə/",
+      "pos": "prepositional phrase",
+      "zh": "以……為前提；須經……",
+      "coll": "subject to board approval",
+      "kind": "prepositional phrase",
+      "example": "The proposed dividend is subject to board approval.",
+      "exampleZh": "擬議的股利分配須經董事會核准。"
+    },
+    {
+      "en": "post-money valuation",
+      "ipa": "/ˌpoʊst ˈmʌni ˌvæljuˈeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "投後估值",
+      "coll": "at a post-money valuation of $200 million",
+      "kind": "vocabulary",
+      "example": "The software company raised $30 million at a post-money valuation of $200 million.",
+      "exampleZh": "這家軟體公司以 2 億美元的投後估值募得 3,000 萬美元。"
+    },
+    {
+      "en": "structured equity",
+      "ipa": "/ˈstrʌktʃɚd ˈɛkwəti/",
+      "pos": "noun phrase",
+      "zh": "結構性股權融資",
+      "coll": "provide structured equity",
+      "kind": "vocabulary",
+      "example": "The investment fund provided structured equity to support the manufacturer’s expansion.",
+      "exampleZh": "該投資基金提供結構性股權融資，以支持這家製造商擴張。"
+    },
+    {
+      "en": "diversify its revenue",
+      "ipa": "/daɪˈvɝsəˌfaɪ ɪts ˈrɛvəˌnu/",
+      "pos": "verb phrase",
+      "zh": "使營收來源多元化",
+      "coll": "seek to diversify its revenue",
+      "kind": "verb phrase",
+      "example": "The publisher introduced a subscription service to diversify its revenue.",
+      "exampleZh": "這家出版社推出訂閱服務，以拓展營收來源。"
+    },
+    {
+      "en": "standalone products",
+      "ipa": "/ˈstændəˌloʊn ˈprɑdəkts/",
+      "pos": "plural noun phrase",
+      "zh": "可單獨銷售的產品；獨立產品",
+      "coll": "sell as standalone products",
+      "kind": "vocabulary",
+      "example": "The company sells both applications as standalone products as well as in a bundle.",
+      "exampleZh": "該公司既單獨銷售這兩款應用程式，也提供組合銷售。"
+    }
+  ],
+  "day": 14,
+  "title": "AI and Radar: The Echodyne Announcement",
+  "category": "Industry",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation",
+      "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation – Shield"
+    }
+  ],
+  "audioReady": true
+}
