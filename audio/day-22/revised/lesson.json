@@ -1,0 +1,135 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "Estimated C1–C2 (advanced professional English; not a formal CEFR rating)",
+  "article": [
+    "Shield executive Eugene Choi told Yonhap News Agency that the company’s software could run in an air-gapped environment, allowing customers to keep sensitive military data on systems Shield itself could not access. Choi spoke at the Korea International Army Defense Exhibition in Goyang, where he discussed the company’s ambition to help South Korea develop its own military AI capabilities.",
+    "Yonhap’s December 10 interview reported the assertion as a company claim. It did not independently verify a customer deployment or its security controls. The distinction matters: a claim about how software can be deployed is not evidence that a customer has deployed it that way.",
+    "An air gap separates systems so that they have no direct physical connection or automated data transfer between them. This limits the routes by which data can leave, but it does not determine who or what can read, modify, or export data within the isolated environment.",
+    "For procurement teams, the proposed setup could help customers retain control over where sensitive information is processed and whether the vendor can access it. In practice, buyers would still need to assess network isolation in conjunction with internal permissions and oversight of manual transfers.",
+    "The governance implication is that buyers should distinguish vendor access from control over the data itself. The former is one question about the deployment; the latter also depends on who is authorized to handle the data and how transfers are supervised."
+  ],
+  "articleZh": [
+    "Shield 主管 Eugene Choi 告訴韓聯社，該公司的軟體可以在氣隙隔離環境中執行，讓客戶把敏感軍事資料留在連 Shield 本身也無法存取的系統上。Choi 在高陽舉行的韓國國際陸軍防務展上受訪，談到公司希望協助南韓發展自主的軍事人工智慧能力。",
+    "韓聯社於 12 月 10 日刊出的專訪將這項說法列為公司主張，並未獨立查證任何客戶的實際部署情況或其安全控管措施。這項區別很重要：聲稱軟體可以用某種方式部署，並不能證明已有客戶這樣做。",
+    "氣隙隔離使系統之間沒有直接的實體連接，也不會自動傳輸資料。這會限制資料離開的途徑，但無法決定哪些人員或程式可以在隔離環境內讀取、修改或匯出資料。",
+    "對採購團隊而言，這種部署方式可望讓客戶掌握敏感資訊在何處處理，以及供應商能否存取這些資訊。實務上，買方仍須把網路隔離、內部權限及人工傳輸的監管一併納入評估。",
+    "從治理角度來看，買方應區分供應商能否存取資料，以及誰能掌控資料本身。前者只是部署時需要釐清的一個問題；後者還取決於誰獲准處理資料，以及資料傳輸如何受到監督。"
+  ],
+  "takeaways": [
+    "Shield said its software could run on isolated systems the company itself could not access.",
+    "Yonhap reported the claim without independently verifying a customer deployment or its controls.",
+    "An air gap limits routes out of a system; it does not set permissions inside it.",
+    "Buyers should assess isolation alongside internal permissions and oversight of manual transfers."
+  ],
+  "terms": [
+    {
+      "en": "air-gapped environment",
+      "ipa": "/ˈer ɡæpt ɪnˈvaɪrənmənt/",
+      "pos": "noun phrase",
+      "zh": "氣隙隔離環境",
+      "coll": "operate in an air-gapped environment",
+      "kind": "technical vocabulary",
+      "example": "The archive keeps its master copies in an air-gapped environment.",
+      "exampleZh": "檔案館將原始母檔保存在氣隙隔離環境中。"
+    },
+    {
+      "en": "assertion",
+      "ipa": "/əˈsɝʃən/",
+      "pos": "noun",
+      "zh": "主張；斷言",
+      "coll": "support an assertion with evidence",
+      "kind": "vocabulary",
+      "example": "The auditors asked for records to support the supplier’s assertion.",
+      "exampleZh": "稽核人員要求提供紀錄，以佐證供應商的主張。"
+    },
+    {
+      "en": "independently verify",
+      "ipa": "/ˌɪndɪˈpɛndəntli ˈvɛrəˌfaɪ/",
+      "pos": "verb phrase",
+      "zh": "獨立查證",
+      "coll": "independently verify the results",
+      "kind": "verb phrase",
+      "example": "The regulator commissioned a separate study to independently verify the results.",
+      "exampleZh": "主管機關另外委託一項研究，以獨立查證這些結果。"
+    },
+    {
+      "en": "deployment",
+      "ipa": "/dɪˈplɔɪmənt/",
+      "pos": "noun",
+      "zh": "部署；系統正式上線",
+      "coll": "a phased deployment",
+      "kind": "technical vocabulary",
+      "example": "A phased deployment gave clinic staff time to adjust to the new booking system.",
+      "exampleZh": "分階段部署讓診所人員有時間適應新的預約系統。"
+    },
+    {
+      "en": "retain control over",
+      "ipa": "/rɪˈteɪn kənˈtroʊl ˈoʊvɚ/",
+      "pos": "verb phrase",
+      "zh": "保有對……的控制權",
+      "coll": "retain control over spending",
+      "kind": "verb phrase",
+      "example": "The cooperative outsourced payroll but retained control over hiring decisions.",
+      "exampleZh": "合作社將薪資作業外包，但仍保有聘僱決策權。"
+    },
+    {
+      "en": "in practice",
+      "ipa": "/ɪn ˈpræktɪs/",
+      "pos": "prepositional phrase",
+      "zh": "實務上；實際運作時",
+      "coll": "work differently in practice",
+      "kind": "prepositional phrase",
+      "example": "The rule looks straightforward on paper but is difficult to apply in practice.",
+      "exampleZh": "這項規定看似簡單，但實務上很難執行。"
+    },
+    {
+      "en": "in conjunction with",
+      "ipa": "/ɪn kənˈdʒʌŋkʃən wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "與……一併；配合……",
+      "coll": "review in conjunction with",
+      "kind": "prepositional phrase",
+      "example": "The committee reviewed the cost estimates in conjunction with the delivery schedule.",
+      "exampleZh": "委員會將成本估算與交付時程一併審查。"
+    },
+    {
+      "en": "oversight",
+      "ipa": "/ˈoʊvɚˌsaɪt/",
+      "pos": "noun",
+      "zh": "監督；監管",
+      "coll": "provide independent oversight",
+      "kind": "governance vocabulary",
+      "example": "An external panel provides independent oversight of the grant program.",
+      "exampleZh": "一個外部小組負責對該補助計畫進行獨立監督。"
+    },
+    {
+      "en": "governance",
+      "ipa": "/ˈɡʌvɚnəns/",
+      "pos": "noun",
+      "zh": "治理；管理與問責機制",
+      "coll": "strengthen data governance",
+      "kind": "governance vocabulary",
+      "example": "The university strengthened data governance by assigning responsibility for each student record system.",
+      "exampleZh": "校方為每套學生紀錄系統指定負責人，以強化資料治理。"
+    }
+  ],
+  "day": 22,
+  "title": "Air-Gapped AI and Sensitive Data",
+  "category": "Cybersecurity",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    },
+    {
+      "url": "https://csrc.nist.gov/glossary/term/air_gap",
+      "title": "air gap - Glossary | CSRC"
+    }
+  ],
+  "audioReady": true
+}
