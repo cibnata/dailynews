@@ -1,0 +1,133 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-11",
+  "sourceHeadline": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan",
+  "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield announced that it had signed a contract with NIPPI Corporation to establish a maintenance and training program for the V-BAT in Japan. The agreement covers maintenance, repair and overhaul as well as training.",
+    "Under the agreement, NIPPI will become Shield’s primary local provider for those services. The Japanese company will provide support directly to the Japan Maritime Self-Defense Force.",
+    "Shield said that providing services in Japan would shorten repair turnaround times and reduce the need to ship components back to the United States. The company also said the program would help develop a skilled workforce in Japan.",
+    "Kunihiro Asaji, a project manager at NIPPI, emphasized the importance of keeping equipment ready for use and building workforce skills. Eugene Choi, Shield’s managing director for Japan, characterized the agreement as a long-term partnership rather than simply a sale."
+  ],
+  "articleZh": [
+    "Shield 宣布已與 NIPPI Corporation 簽訂合約，將在日本建立 V-BAT 的維護與訓練計畫。這項協議涵蓋維護、修理、大修及訓練。",
+    "根據協議，NIPPI 將成為 Shield 在日本的主要服務供應商，並直接向日本海上自衛隊提供支援。",
+    "Shield 表示，在日本提供服務將縮短維修所需時間，並減少將零組件運回美國的需要。該公司也表示，這項計畫將有助於在日本培育具備專業技能的人才。",
+    "NIPPI 專案經理 Kunihiro Asaji 強調，維持設備可用狀態及提升人員技能十分重要。Shield 日本區董事總經理 Eugene Choi 則表示，這項協議是一段長期合作關係，而不只是一筆銷售交易。"
+  ],
+  "takeaways": [
+    "Shield signed a contract with NIPPI to set up V-BAT maintenance, repair, overhaul and training in Japan.",
+    "NIPPI will be Shield’s primary local provider and will support the Japan Maritime Self-Defense Force directly.",
+    "Shield expects local services to shorten repair times, reduce shipments of components to the United States and help develop a skilled workforce in Japan.",
+    "NIPPI’s Kunihiro Asaji stressed equipment readiness and workforce skills, while Shield’s Eugene Choi described the agreement as a long-term partnership."
+  ],
+  "terms": [
+    {
+      "en": "sign a contract",
+      "ipa": "/saɪn ə ˈkɑntrækt/",
+      "pos": "verb phrase",
+      "zh": "簽訂合約",
+      "coll": "sign a contract with a supplier",
+      "kind": "Verb phrase",
+      "example": "The hospital signed a contract with a regional laboratory to process routine blood tests.",
+      "exampleZh": "這家醫院與區域實驗室簽訂合約，委託對方處理常規血液檢驗。"
+    },
+    {
+      "en": "overhaul",
+      "ipa": "/ˈoʊvərˌhɔl/",
+      "pos": "noun",
+      "zh": "大修；全面檢修",
+      "coll": "carry out a complete overhaul",
+      "kind": "Vocabulary",
+      "example": "The transit agency scheduled an overhaul of its oldest elevators.",
+      "exampleZh": "大眾運輸主管機關已安排全面檢修使用年限最長的電梯。"
+    },
+    {
+      "en": "under the agreement",
+      "ipa": "/ˈʌndər ði əˈɡrimənt/",
+      "pos": "prepositional phrase",
+      "zh": "根據協議；依照協議條款",
+      "coll": "assume responsibility under the agreement",
+      "kind": "Prepositional phrase",
+      "example": "Under the agreement, the landlord will cover the cost of replacing the roof.",
+      "exampleZh": "根據協議，房東將負擔更換屋頂的費用。"
+    },
+    {
+      "en": "primary local provider",
+      "ipa": "/ˈpraɪˌmɛri ˈloʊkəl prəˈvaɪdər/",
+      "pos": "noun phrase",
+      "zh": "當地主要服務供應商",
+      "coll": "serve as the primary local provider",
+      "kind": "Vocabulary",
+      "example": "The community clinic serves as the primary local provider of prenatal care.",
+      "exampleZh": "這家社區診所是當地主要的產前照護服務提供者。"
+    },
+    {
+      "en": "repair turnaround times",
+      "ipa": "/rɪˈpɛr ˈtɝnəˌraʊnd taɪmz/",
+      "pos": "plural noun phrase",
+      "zh": "從送修到修復交還所需的時間",
+      "coll": "shorten repair turnaround times",
+      "kind": "Vocabulary",
+      "example": "The service center tracks repair turnaround times separately for laptops and tablets.",
+      "exampleZh": "維修中心分別追蹤筆記型電腦和平板電腦從送修到交還所需的時間。"
+    },
+    {
+      "en": "reduce the need to",
+      "ipa": "/rɪˈdus ðə nid tə/",
+      "pos": "verb phrase",
+      "zh": "降低做某事的需要",
+      "coll": "reduce the need to outsource",
+      "kind": "Verb phrase",
+      "example": "A shared booking system reduced the need to coordinate appointments by phone.",
+      "exampleZh": "共用的預約系統減少了透過電話協調預約時間的需要。"
+    },
+    {
+      "en": "skilled workforce",
+      "ipa": "/skɪld ˈwɝkˌfɔrs/",
+      "pos": "noun phrase",
+      "zh": "具備專業技能的勞動力",
+      "coll": "develop a skilled workforce",
+      "kind": "Vocabulary",
+      "example": "Several manufacturers worked with a community college to develop a skilled workforce.",
+      "exampleZh": "數家製造商與一所社區學院合作培育具備專業技能的人才。"
+    },
+    {
+      "en": "characterize as",
+      "ipa": "/ˈkɛrəktəˌraɪz æz/",
+      "pos": "verb pattern",
+      "zh": "把……描述為；將……定性為",
+      "coll": "characterize a proposal as a compromise",
+      "kind": "Verb phrase",
+      "example": "The mediator characterized the revised proposal as a compromise between the two sides.",
+      "exampleZh": "調解人將修訂後的提案形容為雙方折衷的結果。"
+    },
+    {
+      "en": "long-term partnership",
+      "ipa": "/ˌlɔŋˈtɝm ˈpɑrtnərˌʃɪp/",
+      "pos": "noun phrase",
+      "zh": "長期合作關係",
+      "coll": "form a long-term partnership",
+      "kind": "Vocabulary",
+      "example": "The museum formed a long-term partnership with local schools to offer free workshops.",
+      "exampleZh": "博物館與當地學校建立了長期合作關係，共同提供免費工作坊。"
+    }
+  ],
+  "day": 27,
+  "title": "Comparing Drone Companies Fairly",
+  "category": "Business",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/newsroom",
+      "title": "Newsroom – Shield"
+    },
+    {
+      "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+      "title": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan – Shield"
+    }
+  ],
+  "audioReady": true
+}
