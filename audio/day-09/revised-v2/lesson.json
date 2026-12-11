@@ -1,0 +1,96 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Shield receives NSPA order for additional V-BATs for Hellenic Army and Navy",
+  "url": "https://shield.ai/shield-receives-nspa-order-for-additional-v-bats-for-hellenic-army-and-navy",
+  "sourceLevel": "C1–C2 (estimated reading difficulty)",
+  "article": [
+    "Shield AI announced that the NATO Support and Procurement Agency has commissioned additional V-BAT aircraft for the Greek armed forces. The purchase will expand Greece's existing fleet, which is already used by the country's military.",
+    "The contract combines aircraft procurement with spare parts, personnel training, ground support equipment and long-term support for the fleet. Shield said that having a shared aircraft fleet across the army and navy would improve interoperability and allow the two services to adopt common training and maintenance practices.",
+    "James Lythgoe, Shield's regional director for Eastern and Southeast Europe, described the order as an important expansion of Greece's capabilities and an indication of confidence in the aircraft already in service."
+  ],
+  "articleZh": [
+    "Shield AI 宣布，北約支援與採購局已為希臘武裝部隊訂購更多 V-BAT 飛行器。這項採購將擴大希臘軍方現有的機隊。",
+    "合約涵蓋飛行器採購、備用零件、人員訓練、地面支援設備及機隊的長期支援。Shield 表示，陸軍與海軍使用共同機隊將提高互通性，並讓兩軍採用共同的訓練及維護方式。",
+    "Shield 東歐與東南歐區域總監 James Lythgoe 表示，這項訂單是希臘擴展能力的重要進展，也展現對已服役飛行器的信心。"
+  ],
+  "takeaways": [
+    "Greece is expanding its existing V-BAT fleet.",
+    "The contract includes equipment, training and long-term support.",
+    "Shield expects a shared fleet to support interoperability."
+  ],
+  "terms": [
+    {
+      "en": "commission",
+      "ipa": "/kəˈmɪʃən/",
+      "pos": "verb",
+      "zh": "委託、訂購",
+      "coll": "commission additional aircraft",
+      "kind": "Vocabulary",
+      "example": "The agency commissioned a new study.",
+      "exampleZh": "該機構委託進行一項新研究。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "aircraft procurement",
+      "kind": "Vocabulary",
+      "example": "The procurement process includes a review.",
+      "exampleZh": "採購流程包含審查。"
+    },
+    {
+      "en": "interoperability",
+      "ipa": "/ˌɪntərˌɑpərəˈbɪləti/",
+      "pos": "noun",
+      "zh": "互通性",
+      "coll": "improve interoperability",
+      "kind": "Vocabulary",
+      "example": "The teams aim to improve interoperability.",
+      "exampleZh": "團隊旨在提升互通性。"
+    },
+    {
+      "en": "maintenance",
+      "ipa": "/ˈmeɪntənəns/",
+      "pos": "noun",
+      "zh": "維護",
+      "coll": "maintenance practices",
+      "kind": "Vocabulary",
+      "example": "The contract includes scheduled maintenance.",
+      "exampleZh": "合約包含定期維護。"
+    },
+    {
+      "en": "combine with",
+      "ipa": "/kəmˈbaɪn wɪð/",
+      "pos": "verb phrase",
+      "zh": "與……結合",
+      "coll": "combine procurement with training",
+      "kind": "Verb phrase",
+      "example": "The program combines training with practical exercises.",
+      "exampleZh": "此計畫結合訓練與實務練習。"
+    },
+    {
+      "en": "in service",
+      "ipa": "/ɪn ˈsɜrvɪs/",
+      "pos": "prepositional phrase",
+      "zh": "服役中、使用中",
+      "coll": "aircraft already in service",
+      "kind": "Prepositional phrase",
+      "example": "The equipment is already in service.",
+      "exampleZh": "設備已投入使用。"
+    }
+  ],
+  "day": 9,
+  "title": "Hellenic V-BAT Orders and Long-Term Support",
+  "category": "Drones",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-receives-nspa-order-for-additional-v-bats-for-hellenic-army-and-navy",
+      "title": "Shield receives NSPA order for additional V-BATs for Hellenic Army and Navy – Shield"
+    }
+  ],
+  "audioReady": false
+}
