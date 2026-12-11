@@ -5,110 +5,97 @@
   "sourceDate": "2026-12-08",
   "url": "https://shield.ai/shield-signs-industrial-participation-agreement-to-strengthen-collaboration-with-netherlands-defence-technological-and-industrial-base",
   "article": [
-    "Shield AI's latest agreement with the Netherlands illustrates how international defense technology partnerships can extend beyond conventional procurement.",
-    "Rather than focusing exclusively on the acquisition of finished products, the agreement establishes opportunities for Dutch organizations to contribute to technological development and industrial production. Local sourcing and research collaboration are among its principal objectives.",
-    "An important aspect of the partnership involves two Dutch research organizations, TNO and NLR, which are expected to participate in activities involving the evaluation of Shield AI's Hivemind software.",
-    "From an industrial perspective, such cooperation could enable domestic companies to develop specialized expertise while gaining experience with advanced technologies. It could also support a more resilient supply chain and reduce dependence on external providers.",
-    "Nevertheless, an announced partnership should not be confused with a completed technology transfer. Its practical value will depend on implementation, access to technical knowledge, transparent evaluation criteria, and the ability of participating organizations to demonstrate measurable outcomes.",
-    "For governments considering similar partnerships, the fundamental question is not simply whether a foreign technology is innovative. It is whether collaboration can contribute to sustainable domestic capabilities.",
-    "Independent assessment is particularly relevant in this context. Clear benchmarks and documented evaluation results can help decision-makers determine whether technological cooperation is delivering its intended benefits."
+    "Shield AI has entered into its first formal industrial participation agreement with the Netherlands. The company announced the deal with the Dutch Ministry of Economic Affairs and Climate Policy's Commissariat for Military Production in December 2026.",
+    "The partnership will involve Dutch businesses in Shield's manufacturing and research activities. Initial projects include procuring V-BAT components from local suppliers and developing new component technologies. Shield will also work with Dutch research institutions TNO and NLR on the evaluation of its Hivemind software.",
+    "Tim Tietgen, who oversees industrial participation in Europe for Shield, described the agreement as part of the company's expanding cooperation with NATO member countries. Jan Christian Dicke, the Dutch military production commissioner, said the partnership would connect local companies with the defense technology sector and support greater industrial independence.",
+    "The projects are aligned with the Netherlands' 2025–2029 defense industry and innovation strategy. The agreement precedes the opening of Shield's Dutch office and follows the Netherlands' acquisition of V-BAT aircraft in July 2025."
   ],
   "takeaways": [
-    "The agreement goes beyond conventional procurement to support industrial cooperation.",
-    "TNO and NLR are expected to participate in Hivemind-related evaluation activities.",
-    "An announced partnership does not establish that technology transfer has been completed.",
-    "Independent assessment and measurable outcomes help evaluate the practical value of cooperation."
+    "Shield AI signed its first industrial participation agreement with the Netherlands.",
+    "Dutch suppliers will be involved in component sourcing and development.",
+    "TNO and NLR will participate in Hivemind software evaluation.",
+    "The partnership aligns with the Netherlands' 2025–2029 defense industry strategy."
   ],
   "terms": [
     {
-      "en": "procurement",
-      "ipa": "/prəˈkjʊrmənt/",
-      "pos": "noun",
-      "zh": "採購",
-      "coll": "conventional procurement",
+      "en": "enter into",
+      "ipa": "/ˈɛntər ˈɪntu/",
+      "pos": "verb phrase",
+      "zh": "締結、訂立",
+      "coll": "enter into an agreement",
+      "kind": "Verb phrase",
+      "example": "The companies entered into a long-term partnership.",
+      "exampleZh": "兩家公司建立了長期合作關係。"
+    },
+    {
+      "en": "industrial participation",
+      "ipa": "/ɪnˈdʌstriəl pɑrˌtɪsəˈpeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "產業參與",
+      "coll": "industrial participation agreement",
       "kind": "Vocabulary",
-      "example": "The agreement extends beyond conventional procurement.",
-      "exampleZh": "這項協議超越傳統採購的範疇。"
+      "example": "Industrial participation can involve local suppliers.",
+      "exampleZh": "產業參與可包含在地供應商。"
+    },
+    {
+      "en": "procure",
+      "ipa": "/prəˈkjʊr/",
+      "pos": "verb",
+      "zh": "採購",
+      "coll": "procure components",
+      "kind": "Vocabulary",
+      "example": "The team plans to procure components locally.",
+      "exampleZh": "團隊計畫在地採購零組件。"
+    },
+    {
+      "en": "oversee",
+      "ipa": "/ˌoʊvərˈsi/",
+      "pos": "verb",
+      "zh": "監督、負責",
+      "coll": "oversee industrial activities",
+      "kind": "Vocabulary",
+      "example": "She oversees the research program.",
+      "exampleZh": "她負責研究計畫。"
+    },
+    {
+      "en": "align with",
+      "ipa": "/əˈlaɪn wɪð/",
+      "pos": "verb phrase",
+      "zh": "與……一致",
+      "coll": "align with national strategy",
+      "kind": "Verb phrase",
+      "example": "The project aligns with national policy.",
+      "exampleZh": "專案符合國家政策。"
     },
     {
       "en": "acquisition",
       "ipa": "/ˌækwəˈzɪʃən/",
       "pos": "noun",
       "zh": "取得、採購",
-      "coll": "the acquisition of finished products",
+      "coll": "acquisition of aircraft",
       "kind": "Vocabulary",
-      "example": "The acquisition of equipment is only one part of the partnership.",
-      "exampleZh": "設備採購只是合作的一部分。"
+      "example": "The acquisition was announced last year.",
+      "exampleZh": "該項採購於去年宣布。"
     },
     {
-      "en": "resilient",
-      "ipa": "/rɪˈzɪliənt/",
-      "pos": "adjective",
-      "zh": "具有韌性的",
-      "coll": "a resilient supply chain",
+      "en": "precede",
+      "ipa": "/prɪˈsid/",
+      "pos": "verb",
+      "zh": "先於……發生",
+      "coll": "precede the opening",
       "kind": "Vocabulary",
-      "example": "Local suppliers can contribute to a more resilient supply chain.",
-      "exampleZh": "本地供應商可以促成更具韌性的供應鏈。"
+      "example": "The announcement precedes the official opening.",
+      "exampleZh": "公告先於正式開幕發布。"
     },
     {
-      "en": "exclusively",
-      "ipa": "/ɪkˈsklusɪvli/",
-      "pos": "adverb",
-      "zh": "僅限於、專門",
-      "coll": "focus exclusively on",
-      "kind": "Vocabulary",
-      "example": "The project does not focus exclusively on procurement.",
-      "exampleZh": "這項專案並非只著重採購。"
-    },
-    {
-      "en": "expertise",
-      "ipa": "/ˌɛkspərˈtiz/",
-      "pos": "noun",
-      "zh": "專業知識、專長",
-      "coll": "develop specialized expertise",
-      "kind": "Vocabulary",
-      "example": "Research partnerships can help teams develop specialized expertise.",
-      "exampleZh": "研究合作有助於團隊培養專業能力。"
-    },
-    {
-      "en": "contribute to",
-      "ipa": "/kənˈtrɪbjut tu/",
-      "pos": "verb phrase",
-      "zh": "有助於、促成",
-      "coll": "contribute to technological development",
-      "kind": "Verb phrase",
-      "example": "Independent testing can contribute to better governance.",
-      "exampleZh": "獨立測試有助於改善治理。"
-    },
-    {
-      "en": "depend on",
-      "ipa": "/dɪˈpɛnd ɑn/",
-      "pos": "verb phrase",
-      "zh": "取決於",
-      "coll": "depend on measurable outcomes",
-      "kind": "Verb phrase",
-      "example": "Long-term success will depend on measurable outcomes.",
-      "exampleZh": "長期成功將取決於可量測成果。"
-    },
-    {
-      "en": "from an industrial perspective",
-      "ipa": "/frəm ən ɪnˈdʌstriəl pərˈspɛktɪv/",
+      "en": "as part of",
+      "ipa": "/æz pɑrt əv/",
       "pos": "prepositional phrase",
-      "zh": "從產業角度而言",
-      "coll": "from an industrial perspective",
+      "zh": "作為……的一部分",
+      "coll": "as part of a partnership",
       "kind": "Prepositional phrase",
-      "example": "From an industrial perspective, local expertise is valuable.",
-      "exampleZh": "從產業角度而言，在地專業能力很有價值。"
-    },
-    {
-      "en": "benchmark",
-      "ipa": "/ˈbɛntʃmɑrk/",
-      "pos": "noun",
-      "zh": "基準、評測基準",
-      "coll": "clear benchmarks",
-      "kind": "Vocabulary",
-      "example": "Clear benchmarks support independent assessment.",
-      "exampleZh": "明確的評測基準有助於獨立評估。"
+      "example": "The research was conducted as part of a joint project.",
+      "exampleZh": "這項研究是共同專案的一部分。"
     }
   ],
   "shadow": [
@@ -161,20 +148,18 @@
       "title": "Shield signs industrial participation agreement to strengthen collaboration with Netherlands Defence Technological and Industrial Base – Shield"
     }
   ],
-  "audioReady": true,
+  "audioReady": false,
   "articleZh": [
-    "Shield AI 最近與荷蘭簽署的協議，說明國際國防科技合作可以超越傳統採購的範疇。",
-    "這項協議並非僅著重於採購成品，而是為荷蘭組織創造參與技術研發與產業生產的機會。在地採購及研究合作是其主要目標之一。",
-    "這項合作的重要面向涉及兩家荷蘭研究機構 TNO 與 NLR，預計參與 Shield AI 的 Hivemind 軟體相關評測活動。",
-    "從產業角度來看，這類合作可能讓本土企業在累積先進技術經驗的同時，培養專業能力，也可能有助於建立更具韌性的供應鏈，並減少對外部供應商的依賴。",
-    "然而，不應將已宣布的合作關係與已完成的技術移轉混為一談。其實際價值將取決於執行成效、取得技術知識的途徑、透明的評測準則，以及參與組織展現可量測成果的能力。",
-    "對於考慮類似合作關係的政府而言，根本問題不只是外國技術是否具有創新性，而是合作能否有助於建立可持續發展的本土技術能力。",
-    "在此脈絡下，獨立評估尤其重要。明確的基準與有文件紀錄的評測結果，可協助決策者判斷技術合作是否帶來預期效益。"
+    "Shield AI 已與荷蘭簽署其首份正式的產業參與協議。該公司於 2026 年 12 月宣布與荷蘭經濟事務及氣候政策部下轄的軍事生產委員會達成這項協議。",
+    "這項合作將讓荷蘭企業參與 Shield 的製造與研究活動。初期專案包括向在地供應商採購 V-BAT 零組件，以及開發新的零組件技術。Shield 也將與荷蘭研究機構 TNO 和 NLR 合作評測其 Hivemind 軟體。",
+    "負責 Shield 歐洲產業參與業務的 Tim Tietgen 表示，這項協議是公司擴大與北約成員國合作的一環。荷蘭軍事生產委員 Jan Christian Dicke 表示，合作將使在地企業與國防科技產業接軌，並支持更高程度的產業自主。",
+    "這些專案符合荷蘭 2025 至 2029 年的國防產業與創新策略。這項協議是在 Shield 荷蘭辦公室開幕前簽署，也延續荷蘭於 2025 年 7 月採購 V-BAT 飛行器的發展。"
   ],
   "level": "c1",
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "rightsUrl": "",
   "rightsNote": "Educational adaptation of the original news release.",
-  "sourceExcerpt": ""
+  "sourceExcerpt": "",
+  "refreshArticleAudio": true
 }
