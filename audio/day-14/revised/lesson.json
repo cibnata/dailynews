@@ -1,0 +1,141 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-05",
+  "sourceHeadline": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
+  "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield announced on November 5, 2026, that it had signed a definitive agreement to acquire radar maker Echodyne in a deal it valued at $5.3 billion. Shield said the acquisition would expand its Mission Systems business by bringing radar into a portfolio that already includes autonomy software and systems.",
+    "The transaction terms distinguish between the amount due at closing and a payment contingent on performance. Under the agreement, $4.8 billion would be payable at closing, with up to $500 million more tied to performance targets. The stated deal value therefore includes money that Echodyne’s sellers might not receive in full.",
+    "Shield also said it was raising $2.5 billion to support the acquisition. The $28.8 billion figure refers to Shield’s post-money valuation for its Series H round: it values Shield after the new investment, rather than putting a price on Echodyne.",
+    "The release projected a closing in early 2027, subject to regulatory approvals and other conditions. The signing established the terms of the proposed acquisition; it did not transfer ownership.",
+    "The strategic rationale is to bring sensing and autonomy products under common ownership. That could make it easier to coordinate product development, but the announcement does not establish whether the products would work better together or whether customers would have more or fewer options when choosing suppliers."
+  ],
+  "articleZh": [
+    "Shield 於 2026 年 11 月 5 日宣布，已簽署具約束力的正式協議，擬收購雷達製造商 Echodyne，交易價值據 Shield 估計為 53 億美元。Shield 表示，這項收購將把雷達納入現有的產品組合，藉此拓展其 Mission Systems 業務；該產品組合已包括自主運作軟體與系統。",
+    "交易條款區分了交割時應付的款項與取決於績效的款項。根據協議，交割時應支付 48 億美元，另有最高 5 億美元與績效目標掛鉤。因此，公布的交易價值包含 Echodyne 賣方未必能全數取得的款項。",
+    "Shield 也表示，正籌措 25 億美元以支持這項收購。288 億美元指的是 Shield 在 H 輪融資的投後估值，也就是計入新投資後的 Shield 公司估值，而非 Echodyne 的收購價格。",
+    "新聞稿預計交易將於 2027 年初交割，但仍須取得主管機關核准並滿足其他條件。簽署協議確立了擬議收購的條款，並未移轉所有權。",
+    "這項收購的策略考量，是讓感測與自主運作產品歸同一家企業所有。這或許能讓產品開發更容易協調，但公告並未證實這些產品能否更好地搭配運作，也未說明客戶選擇供應商時，選項會增加還是減少。"
+  ],
+  "takeaways": [
+    "Shield signed an agreement to buy Echodyne; the acquisition had not closed.",
+    "The $5.3 billion deal value included $4.8 billion due at closing and up to $500 million tied to performance targets.",
+    "Shield said it was raising $2.5 billion; the $28.8 billion figure was Shield’s Series H post-money valuation.",
+    "Shield presented radar as an expansion of Mission Systems, but the effects on product integration and supplier choice remained unclear."
+  ],
+  "terms": [
+    {
+      "en": "definitive agreement",
+      "ipa": "/dɪˈfɪnətɪv əˈɡrimənt/",
+      "pos": "noun phrase",
+      "zh": "具約束力的正式協議",
+      "coll": "enter into a definitive agreement",
+      "kind": "vocabulary",
+      "example": "The two publishers entered into a definitive agreement after settling the licensing terms.",
+      "exampleZh": "兩家出版商敲定授權條款後，簽署了具約束力的正式協議。"
+    },
+    {
+      "en": "transaction terms",
+      "ipa": "/trænˈzækʃən tɝmz/",
+      "pos": "plural noun phrase",
+      "zh": "交易條款",
+      "coll": "disclose the transaction terms",
+      "kind": "vocabulary",
+      "example": "The companies disclosed the transaction terms but did not identify the lenders.",
+      "exampleZh": "兩家公司公布了交易條款，但未透露貸款機構的身分。"
+    },
+    {
+      "en": "contingent on",
+      "ipa": "/kənˈtɪndʒənt ɑn/",
+      "pos": "adjective phrase",
+      "zh": "取決於；以……為條件",
+      "coll": "contingent on meeting a deadline",
+      "kind": "vocabulary",
+      "example": "The second payment is contingent on the supplier meeting the delivery deadline.",
+      "exampleZh": "供應商必須在期限內交貨，才能收到第二筆款項。"
+    },
+    {
+      "en": "at closing",
+      "ipa": "/ət ˈkloʊzɪŋ/",
+      "pos": "prepositional phrase",
+      "zh": "在交割時",
+      "coll": "transfer ownership at closing",
+      "kind": "prepositional phrase",
+      "example": "The buyer will take ownership of the building at closing.",
+      "exampleZh": "買方將在交割時取得該棟建築的所有權。"
+    },
+    {
+      "en": "tied to",
+      "ipa": "/taɪd tə/",
+      "pos": "past-participial verb phrase",
+      "zh": "與……掛鉤",
+      "coll": "bonuses tied to measurable targets",
+      "kind": "verb phrase",
+      "example": "Part of the bonus is tied to improvements in customer retention.",
+      "exampleZh": "部分獎金與顧客留存率的提升幅度掛鉤。"
+    },
+    {
+      "en": "post-money valuation",
+      "ipa": "/ˌpoʊst ˈmʌni ˌvæljuˈeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "投後估值",
+      "coll": "calculate a post-money valuation",
+      "kind": "vocabulary",
+      "example": "The founders used the post-money valuation to estimate the investors’ ownership stake.",
+      "exampleZh": "創辦人利用投後估值推算投資人的持股比例。"
+    },
+    {
+      "en": "subject to",
+      "ipa": "/ˈsʌbdʒɪkt tə/",
+      "pos": "complex preposition",
+      "zh": "須經……；受……條件限制",
+      "coll": "subject to board approval",
+      "kind": "prepositional phrase",
+      "example": "The lease extension is subject to the landlord’s written consent.",
+      "exampleZh": "延長租約須取得房東的書面同意。"
+    },
+    {
+      "en": "strategic rationale",
+      "ipa": "/strəˈtidʒɪk ˌræʃəˈnæl/",
+      "pos": "noun phrase",
+      "zh": "策略考量；策略上的理由",
+      "coll": "explain the strategic rationale",
+      "kind": "vocabulary",
+      "example": "The chief executive explained the strategic rationale for keeping the brands separate.",
+      "exampleZh": "執行長解釋了讓各品牌維持獨立的策略考量。"
+    },
+    {
+      "en": "under common ownership",
+      "ipa": "/ˈʌndɚ ˈkɑmən ˈoʊnɚˌʃɪp/",
+      "pos": "prepositional phrase",
+      "zh": "歸同一所有者所有",
+      "coll": "operate under common ownership",
+      "kind": "prepositional phrase",
+      "example": "The two newspapers operate under common ownership but retain separate editorial teams.",
+      "exampleZh": "這兩家報紙由同一業主經營，但各自保有獨立的編輯團隊。"
+    },
+    {
+      "en": "coordinate product development",
+      "ipa": "/koʊˈɔrdəˌneɪt ˈprɑdəkt dɪˈvɛləpmənt/",
+      "pos": "verb phrase",
+      "zh": "協調產品開發",
+      "coll": "coordinate product development across teams",
+      "kind": "verb phrase",
+      "example": "The partners appointed a joint committee to coordinate product development.",
+      "exampleZh": "合作夥伴成立了聯合委員會，負責協調產品開發。"
+    }
+  ],
+  "day": 14,
+  "title": "AI and Radar: The Echodyne Announcement",
+  "category": "Industry",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation",
+      "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation – Shield"
+    }
+  ],
+  "audioReady": true
+}
