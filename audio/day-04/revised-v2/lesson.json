@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-09",
+  "sourceHeadline": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time",
+  "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+  "sourceLevel": "Estimated CEFR level: C1–C2",
+  "article": [
+    "Shield said its Hivemind software coordinated multiple U.S. Air Force Collaborative Combat Aircraft (CCAs) during a flight test on October 26, 2026. The aircraft flew in formation and performed joint maneuvers, marking what Shield described as the first time aircraft in the program had flown as a coordinated team.",
+    "The flight followed an October 8 demonstration involving a single FQ-44A Fury. In that earlier test, the pilot of an airborne F-22 issued high-level directions to the Fury, which Hivemind carried out. The October 26 flight shifted the focus from one aircraft responding to a pilot’s directions to several aircraft acting together rather than simply sharing the same airspace.",
+    "Todd Wesley, Shield’s vice president of Hivemind engineering, said the flights helped the engineering team refine how the software and the aircraft work together. He said the team uses data gathered on each flight to inform the next software release.",
+    "Shield said it planned to continue flight testing with the U.S. Air Force."
+  ],
+  "articleZh": [
+    "Shield 表示，2026 年 10 月 26 日，其 Hivemind 軟體在一次飛行測試中協調了美國空軍多架協同作戰飛機（CCA）。這些飛機以編隊飛行，並執行協同機動。Shield 稱，這是該計畫的飛機首次以協同團隊的方式飛行。",
+    "這次飛行測試之前，10 月 8 日曾進行一場由單架 FQ-44A Fury 參與的展示。當時，一架在空中飛行的 F-22 的飛行員向 Fury 下達高階指令，再由 Hivemind 執行。10 月 26 日的飛行將重點從單架飛機回應飛行員指令，轉為多架飛機協同行動，而不只是共用同一空域。",
+    "Shield 的 Hivemind 工程副總裁陶德・韋斯利表示，這些飛行有助於工程團隊改進軟體與飛機的協作方式。他說，團隊利用每次飛行蒐集的資料，作為開發下一版軟體的參考。",
+    "Shield 表示，計畫繼續與美國空軍進行飛行測試。"
+  ],
+  "takeaways": [
+    "Shield described the October 26 test as the program’s first coordinated flight involving multiple CCAs.",
+    "On October 8, Hivemind carried out high-level directions that an airborne F-22 pilot issued to a single Fury.",
+    "Todd Wesley said data from each flight informs the next software release.",
+    "Shield plans to continue flight testing with the U.S. Air Force."
+  ],
+  "terms": [
+    {
+      "en": "coordinate",
+      "ipa": "/koʊˈɔɹdəˌneɪt/",
+      "pos": "verb",
+      "zh": "協調；使協同行動",
+      "coll": "coordinate efforts across departments",
+      "kind": "Vocabulary",
+      "example": "The operations manager coordinated deliveries across three warehouses.",
+      "exampleZh": "營運經理協調了三座倉庫的配送作業。"
+    },
+    {
+      "en": "in formation",
+      "ipa": "/ɪn fɔɹˈmeɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "以編隊方式；排成隊形",
+      "coll": "move in formation",
+      "kind": "Prepositional phrase",
+      "example": "The cyclists rode in formation along the waterfront.",
+      "exampleZh": "自行車騎士沿著水岸排成隊形騎行。"
+    },
+    {
+      "en": "during a flight test",
+      "ipa": "/ˈdʊɹɪŋ ə ˈflaɪt ˌtɛst/",
+      "pos": "prepositional phrase",
+      "zh": "在飛行測試期間",
+      "coll": "record measurements during a flight test",
+      "kind": "Prepositional phrase",
+      "example": "The engineers measured cabin noise during a flight test.",
+      "exampleZh": "工程師在飛行測試期間量測了客艙噪音。"
+    },
+    {
+      "en": "joint maneuvers",
+      "ipa": "/ˈdʒɔɪnt məˈnuvɚz/",
+      "pos": "plural noun phrase",
+      "zh": "協同機動；共同執行的動作",
+      "coll": "perform joint maneuvers",
+      "kind": "Vocabulary",
+      "example": "The skating partners rehearsed their joint maneuvers before the competition.",
+      "exampleZh": "這對滑冰搭檔在比賽前練習了需要兩人配合的動作。"
+    },
+    {
+      "en": "airborne",
+      "ipa": "/ˈɛɹˌbɔɹn/",
+      "pos": "adjective",
+      "zh": "在空中飛行的",
+      "coll": "remain airborne",
+      "kind": "Vocabulary",
+      "example": "The research balloon remained airborne throughout the afternoon.",
+      "exampleZh": "研究用氣球整個下午都留在空中。"
+    },
+    {
+      "en": "carry out",
+      "ipa": "/ˈkæɹi ˈaʊt/",
+      "pos": "phrasal verb",
+      "zh": "執行；實施",
+      "coll": "carry out an inspection",
+      "kind": "Verb phrase",
+      "example": "The facilities team carried out an inspection before the library reopened.",
+      "exampleZh": "設施管理團隊在圖書館重新開放前進行了檢查。"
+    },
+    {
+      "en": "shift the focus from",
+      "ipa": "/ʃɪft ðə ˈfoʊkəs frəm/",
+      "pos": "verb phrase",
+      "zh": "將重點從……轉移",
+      "coll": "shift the focus from cost to reliability",
+      "kind": "Verb phrase",
+      "example": "The new survey shifted the focus from enrollment figures to student retention.",
+      "exampleZh": "新調查將重點從入學人數轉向學生留校率。"
+    },
+    {
+      "en": "refine",
+      "ipa": "/ɹɪˈfaɪn/",
+      "pos": "verb",
+      "zh": "改進；細部調整",
+      "coll": "refine a process",
+      "kind": "Vocabulary",
+      "example": "The editors refined the submission process after reviewing feedback from authors.",
+      "exampleZh": "編輯在檢視作者的回饋後，改進了投稿流程。"
+    },
+    {
+      "en": "inform",
+      "ipa": "/ɪnˈfɔɹm/",
+      "pos": "verb",
+      "zh": "為……提供參考依據",
+      "coll": "inform policy decisions",
+      "kind": "Vocabulary",
+      "example": "Passenger feedback will inform the next timetable revision.",
+      "exampleZh": "乘客回饋將作為下次修訂時刻表的參考。"
+    }
+  ],
+  "day": 4,
+  "title": "Hivemind and Coordinated Aircraft",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+      "title": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time – Shield"
+    }
+  ],
+  "audioReady": true
+}
