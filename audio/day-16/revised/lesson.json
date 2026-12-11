@@ -1,0 +1,128 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-10-12",
+  "sourceHeadline": "Shield AI Delivers First V-BATs to Taiwan, Deepening its Partnership with Taiwan Coast Guard Administration",
+  "url": "https://shield.ai/shield-ai-delivers-first-v-bats-to-taiwan-deepening-its-partnership-with-taiwan-coast-guard-administration",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield AI announced the initial delivery of V-BAT aircraft to Taiwan’s Coast Guard Administration, an effort it undertook in partnership with Taiwan’s Aerospace Industrial Development Corporation (AIDC). The Coast Guard had selected the aircraft through competitive procurement in July 2026 and presented the newly arrived aircraft on October 7.",
+    "The company posted the announcement on October 12, although the release carries an October 13 Taipei dateline. It reported the first handover and said follow-on deliveries were planned, without reporting that any of those deliveries had taken place.",
+    "Shield AI also said it would train Coast Guard operators and maintenance personnel and work with AIDC to put in place a local support system. Those commitments concern sustainment—the work needed to keep the aircraft in service after delivery. The release did not establish that the training had taken place or that the support system was in operation.",
+    "From a procurement standpoint, the handover marks a milestone, but it shows progress on delivery rather than on long-term support. AIDC’s involvement gives the local support commitment a named industrial partner. To gauge progress on that part of the arrangement, the relevant evidence would be whether the promised training takes place and whether local support becomes available."
+  ],
+  "articleZh": [
+    "Shield AI 宣布，已與臺灣漢翔航空工業（AIDC）合作，向臺灣海洋委員會海巡署交付首批 V-BAT 飛行器。海巡署於 2026 年 7 月透過競爭性採購選定這款飛行器，並於 10 月 7 日展示新抵達的飛行器。",
+    "該公司於 10 月 12 日發布這則公告，但新聞稿的發稿地與日期標示為「臺北，10 月 13 日」。新聞稿指出首批飛行器已完成交付，並表示後續交付已列入計畫，但未稱任何一批後續交付已經完成。",
+    "Shield AI 也表示，將為海巡署的操作與維修人員提供訓練，並與漢翔合作建立在地支援體系。這些承諾涉及後續維持保障，也就是飛行器交付後為使其持續服役所需的工作。新聞稿並未證實訓練已經實施，也未證實支援體系已經運作。",
+    "從採購角度來看，這次交付是一項里程碑，但它反映的是交付進度，而非長期支援的進展。漢翔的參與讓在地支援承諾有了明確的產業合作夥伴。要衡量這部分的進展，關鍵在於承諾的訓練是否實施，以及在地支援是否到位。"
+  ],
+  "takeaways": [
+    "The Coast Guard selected V-BAT through competitive procurement in July 2026 and presented the first arrivals on October 7.",
+    "Shield AI announced the initial delivery in cooperation with AIDC; further deliveries remained planned.",
+    "Training and local support were announced commitments, not confirmed achievements."
+  ],
+  "terms": [
+    {
+      "en": "initial delivery",
+      "ipa": "/ɪˈnɪʃəl dɪˈlɪvəri/",
+      "pos": "noun phrase",
+      "zh": "首次交付；首批交付",
+      "coll": "complete the initial delivery",
+      "kind": "Vocabulary",
+      "example": "The hospital inspected the equipment after the initial delivery.",
+      "exampleZh": "醫院在首批設備交付後進行了檢查。"
+    },
+    {
+      "en": "in partnership with",
+      "ipa": "/ɪn ˈpɑrtnɚˌʃɪp wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "與……合作",
+      "coll": "develop a program in partnership with",
+      "kind": "Prepositional phrase",
+      "example": "The library developed the program in partnership with a local college.",
+      "exampleZh": "圖書館與當地一所學院合作規劃了這項計畫。"
+    },
+    {
+      "en": "competitive procurement",
+      "ipa": "/kəmˈpɛtətɪv prəˈkjʊrmənt/",
+      "pos": "noun phrase",
+      "zh": "競爭性採購",
+      "coll": "a competitive procurement process",
+      "kind": "Vocabulary",
+      "example": "The council used competitive procurement to select a waste collection contractor.",
+      "exampleZh": "市議會透過競爭性採購選定垃圾清運承包商。"
+    },
+    {
+      "en": "follow-on",
+      "ipa": "/ˈfɑloʊˌɑn/",
+      "pos": "adjective",
+      "zh": "接續的；後續的",
+      "coll": "a follow-on contract",
+      "kind": "Vocabulary",
+      "example": "The agency will consider a follow-on contract once it has reviewed the pilot results.",
+      "exampleZh": "該機構將在審查試辦結果後，考慮是否簽訂後續合約。"
+    },
+    {
+      "en": "put in place",
+      "ipa": "/pʊt ɪn pleɪs/",
+      "pos": "verb phrase",
+      "zh": "建立；設置",
+      "coll": "put in place a review process",
+      "kind": "Verb phrase",
+      "example": "The board put in place a review process before expanding the grant program.",
+      "exampleZh": "董事會在擴大補助計畫前建立了審查流程。"
+    },
+    {
+      "en": "sustainment",
+      "ipa": "/səˈsteɪnmənt/",
+      "pos": "noun",
+      "zh": "維持保障；持續運作所需的支援",
+      "coll": "long-term sustainment costs",
+      "kind": "Vocabulary",
+      "example": "The transit authority included long-term sustainment costs in its budget for the new trains.",
+      "exampleZh": "大眾運輸主管機關在新列車預算中納入了長期維持保障費用。"
+    },
+    {
+      "en": "from a procurement standpoint",
+      "ipa": "/frəm ə prəˈkjʊrmənt ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從採購角度來看",
+      "coll": "assess a proposal from a procurement standpoint",
+      "kind": "Prepositional phrase",
+      "example": "From a procurement standpoint, the two bids differ mainly in how they allocate maintenance costs.",
+      "exampleZh": "從採購角度來看，這兩份標案的主要差異在於如何分攤維護成本。"
+    },
+    {
+      "en": "milestone",
+      "ipa": "/ˈmaɪlˌstoʊn/",
+      "pos": "noun",
+      "zh": "里程碑；重要階段",
+      "coll": "mark a milestone",
+      "kind": "Vocabulary",
+      "example": "The reopening of the east wing marked a milestone in the museum’s renovation.",
+      "exampleZh": "東翼重新開放，標誌著博物館整修工程的一項里程碑。"
+    },
+    {
+      "en": "gauge progress",
+      "ipa": "/ɡeɪdʒ ˈprɑɡrɛs/",
+      "pos": "verb phrase",
+      "zh": "衡量進展",
+      "coll": "gauge progress against targets",
+      "kind": "Verb phrase",
+      "example": "The audit team used quarterly figures to gauge progress against the targets.",
+      "exampleZh": "稽核團隊利用季度數據衡量各項目標的達成進度。"
+    }
+  ],
+  "day": 16,
+  "title": "V-BAT and Taiwan Coast Guard Cooperation",
+  "category": "Drones",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-ai-delivers-first-v-bats-to-taiwan-deepening-its-partnership-with-taiwan-coast-guard-administration",
+      "title": "Shield AI Delivers First V-BATs to Taiwan, Deepening its Partnership with Taiwan Coast Guard Administration – Shield"
+    }
+  ],
+  "audioReady": true
+}
