@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-08-05",
+  "sourceHeadline": "Shield AI and Taiwan’s NCSIST complete autonomous swarm exercise and expand sovereign AI and Autonomy efforts",
+  "url": "https://shield.ai/shield-ai-and-taiwans-ncsist-complete-autonomous-swarm-exercise-and-expand-sovereign-ai-and-autonomy-efforts",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield AI and Taiwan’s National Chung-Shan Institute of Science and Technology (NCSIST) have expanded their agreement on autonomous systems following a field demonstration, Shield AI said. During the exercise, three NCSIST drones carried out a coordinated autonomous search.",
+    "The demonstration fulfilled the initial contract, which was announced in February 2026, and led to a broader agreement between the company and the institute. Under the expanded agreement, the partners will continue development with Shield AI’s Hivemind software, extending that work more widely across the institute.",
+    "NCSIST President Li Shih-chiang credited hands-on training and mentoring with helping Taiwanese engineers learn to integrate and use the software on their own. Li said the training and guidance helped the engineers gain the skills to work with Hivemind independently.",
+    "Shield AI President and co-founder Brandon Tseng said the partnership supported Taiwan’s ability to develop its own AI pilots. He described the work with NCSIST as a way to help Taiwan build that capability for itself."
+  ],
+  "articleZh": [
+    "Shield AI表示，該公司與台灣國家中山科學研究院（中科院）在完成一場實地展示後，擴大了自主系統合作協議。演練期間，三架中科院無人機協同執行自主搜索。",
+    "這場展示完成了雙方於2026年2月公布的初期合約，並促成更廣泛的合作協議。根據擴大後的協議，雙方將繼續使用Shield AI的Hivemind軟體進行研發，並把相關工作推展至中科院內更廣的範圍。",
+    "中科院院長李世強表示，實作訓練與指導協助台灣工程師學會自行整合及使用這套軟體。他說，這些訓練與指導讓工程師具備獨立運用Hivemind的技能。",
+    "Shield AI總裁暨共同創辦人Brandon Tseng表示，這項合作有助於台灣發展自己的AI飛行員系統。他指出，與中科院的合作可協助台灣自行建立這項能力。"
+  ],
+  "takeaways": [
+    "Three NCSIST drones carried out a coordinated autonomous search during the field demonstration.",
+    "The demonstration fulfilled the contract announced in February 2026 and led to a broader agreement on development with Hivemind.",
+    "Li Shih-chiang credited training and mentoring with helping Taiwanese engineers use the software independently.",
+    "Brandon Tseng said the partnership supported Taiwan’s ability to develop its own AI pilots."
+  ],
+  "terms": [
+    {
+      "en": "field demonstration",
+      "ipa": "/fiːld ˌdɛmənˈstreɪʃən/",
+      "pos": "noun phrase",
+      "zh": "實地展示",
+      "coll": "conduct a field demonstration",
+      "kind": "vocabulary",
+      "example": "The utility conducted a field demonstration of its new water-quality sensors.",
+      "exampleZh": "公用事業公司在現場展示了新型水質感測器。"
+    },
+    {
+      "en": "coordinated",
+      "ipa": "/koʊˈɔrdəˌneɪtɪd/",
+      "pos": "adjective",
+      "zh": "協同進行的；經協調的",
+      "coll": "a coordinated response",
+      "kind": "vocabulary",
+      "example": "The outage prompted a coordinated response from three municipal departments.",
+      "exampleZh": "這次停電促使市政府三個部門協同應變。"
+    },
+    {
+      "en": "fulfill a contract",
+      "ipa": "/fʊlˈfɪl ə ˈkɑntrækt/",
+      "pos": "verb phrase",
+      "zh": "履行合約",
+      "coll": "fulfill a contract ahead of schedule",
+      "kind": "verb phrase",
+      "example": "The publisher fulfilled the contract by delivering the revised edition in June.",
+      "exampleZh": "出版社在六月交付修訂版，履行了合約。"
+    },
+    {
+      "en": "under the expanded agreement",
+      "ipa": "/ˈʌndɚ ði ɪkˈspændɪd əˈɡriːmənt/",
+      "pos": "prepositional phrase",
+      "zh": "根據擴大後的協議",
+      "coll": "provide services under the expanded agreement",
+      "kind": "prepositional phrase",
+      "example": "Under the expanded agreement, the library will lend materials to readers in two neighboring districts.",
+      "exampleZh": "根據擴大後的協議，圖書館將向鄰近兩個行政區的讀者提供館藏借閱服務。"
+    },
+    {
+      "en": "across the institute",
+      "ipa": "/əˈkrɔs ði ˈɪnstəˌtuːt/",
+      "pos": "prepositional phrase",
+      "zh": "在研究院各部門；遍及全院",
+      "coll": "share resources across the institute",
+      "kind": "prepositional phrase",
+      "example": "The new booking system allows laboratories to share equipment across the institute.",
+      "exampleZh": "新的預約系統讓全院各實驗室得以共用設備。"
+    },
+    {
+      "en": "credit something with doing something",
+      "ipa": "/ˈkrɛdɪt ˈsʌmθɪŋ wɪð ˈduːɪŋ ˈsʌmθɪŋ/",
+      "pos": "verb phrase",
+      "zh": "認為某事促成某種結果",
+      "coll": "credit the reforms with improving access",
+      "kind": "verb phrase",
+      "example": "The director credited flexible scheduling with helping more patients attend follow-up visits.",
+      "exampleZh": "主任認為，彈性的預約安排讓更多病患得以回診。"
+    },
+    {
+      "en": "hands-on training",
+      "ipa": "/ˌhændzˈɑn ˈtreɪnɪŋ/",
+      "pos": "noun phrase",
+      "zh": "實作訓練",
+      "coll": "provide hands-on training",
+      "kind": "vocabulary",
+      "example": "The museum provides hands-on training in the conservation of paper records.",
+      "exampleZh": "博物館提供紙本文獻保存的實作訓練。"
+    },
+    {
+      "en": "integrate",
+      "ipa": "/ˈɪntəˌɡreɪt/",
+      "pos": "verb",
+      "zh": "整合；納入",
+      "coll": "integrate software into an existing system",
+      "kind": "vocabulary",
+      "example": "The transit agency integrated fare payment into its journey-planning app.",
+      "exampleZh": "運輸機構將車資支付功能整合進行程規劃應用程式。"
+    },
+    {
+      "en": "build a capability",
+      "ipa": "/bɪld ə ˌkeɪpəˈbɪləti/",
+      "pos": "verb phrase",
+      "zh": "建立一項能力",
+      "coll": "build a capability in data analysis",
+      "kind": "verb phrase",
+      "example": "The newsroom hired two statisticians to build an in-house capability in data analysis.",
+      "exampleZh": "新聞編輯部聘請了兩名統計專家，以建立內部的資料分析能力。"
+    }
+  ],
+  "day": 20,
+  "title": "Autonomy and Taiwan's Research Partnerships",
+  "category": "Industry",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-ai-and-taiwans-ncsist-complete-autonomous-swarm-exercise-and-expand-sovereign-ai-and-autonomy-efforts",
+      "title": "Shield AI and Taiwan’s NCSIST complete autonomous swarm exercise and expand sovereign AI and Autonomy efforts – Shield"
+    }
+  ],
+  "audioReady": true
+}
