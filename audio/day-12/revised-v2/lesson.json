@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield showcased its V-BAT drone, which takes off and lands vertically, at the Korea International Army Defense Exhibition (K-DEX) at KINTEX in Goyang, South Korea. The company also displayed its Hivemind software at the exhibition as it sought to help South Korea develop its own military AI capabilities.",
+    "Shield also presented a mock-up of its X-BAT for the first time in South Korea. The X-BAT is a separate aircraft still under development: an AI-piloted fighter jet designed for vertical takeoff and landing.",
+    "In an interview with Yonhap News Agency, Shield executive Eugene Choi said the company sees itself as an AI software firm, not just a drone manufacturer. He outlined a proposal to provide South Korean partners with development tools and training so they could build their own AI. Under the proposal, the partners would retain ownership of the AI they developed.",
+    "Shield planned to open an office in Seoul in early 2027. The company pitched its technology in the context of South Korea’s shrinking military manpower and evolving threats from North Korea."
+  ],
+  "articleZh": [
+    "Shield 在南韓高陽市 KINTEX 舉行的韓國國際陸軍防務展（K-DEX）上，展示了可垂直起降的 V-BAT 無人機。該公司也在展會上展示了 Hivemind 軟體，並尋求協助南韓建立自主的軍事人工智慧能力。",
+    "Shield 也首次在南韓展出 X-BAT 的模型。X-BAT 是另一款仍在開發中的飛機：一架由人工智慧駕駛、採垂直起降設計的戰鬥機。",
+    "Shield 高層尤金・崔（Eugene Choi）接受韓聯社專訪時表示，公司將自己定位為人工智慧軟體企業，而不只是無人機製造商。他說明了一項提案，打算向南韓合作夥伴提供開發工具與培訓，讓他們能自行開發人工智慧。根據提案，合作夥伴將保有自行開發的人工智慧的所有權。",
+    "Shield 計畫於 2027 年初在首爾設立辦事處。該公司在南韓兵力縮減、來自北韓的威脅持續變化的背景下，推介其技術。"
+  ],
+  "takeaways": [
+    "Shield showcased its vertically taking-off and landing V-BAT drone and its Hivemind software at K-DEX in Goyang.",
+    "The exhibition marked the first showing in South Korea of a mock-up of the X-BAT, a separate fighter jet still under development.",
+    "Eugene Choi said Shield sees itself as an AI software firm and proposed providing tools and training while letting South Korean partners retain ownership of the AI they develop.",
+    "Shield planned to open a Seoul office in early 2027."
+  ],
+  "terms": [
+    {
+      "en": "showcase",
+      "ipa": "/ˈʃoʊˌkeɪs/",
+      "pos": "verb",
+      "zh": "展示；展出",
+      "coll": "showcase a new product",
+      "kind": "vocabulary",
+      "example": "The design studio showcased its new furniture collection at the fair.",
+      "exampleZh": "這家設計工作室在展覽會上展示了全新的家具系列。"
+    },
+    {
+      "en": "mock-up",
+      "ipa": "/ˈmɑkˌʌp/",
+      "pos": "noun",
+      "zh": "實體模型；模擬樣品",
+      "coll": "a full-scale mock-up",
+      "kind": "vocabulary",
+      "example": "The architects built a full-scale mock-up of the proposed library entrance.",
+      "exampleZh": "建築師為提案中的圖書館入口製作了等比例模型。"
+    },
+    {
+      "en": "under development",
+      "ipa": "/ˈʌndɚ dɪˈvɛləpmənt/",
+      "pos": "prepositional phrase",
+      "zh": "正在開發中",
+      "coll": "currently under development",
+      "kind": "prepositional phrase",
+      "example": "A mobile version of the booking system is still under development.",
+      "exampleZh": "預訂系統的行動版仍在開發中。"
+    },
+    {
+      "en": "see oneself as",
+      "ipa": "/si wʌnˈsɛlf æz/",
+      "pos": "verb phrase",
+      "zh": "將自己視為；將自己定位為",
+      "coll": "see oneself as a partner",
+      "kind": "verb phrase",
+      "example": "The cooperative sees itself as a partner to local growers rather than simply a distributor.",
+      "exampleZh": "這家合作社將自己定位為當地農民的夥伴，而不只是經銷商。"
+    },
+    {
+      "en": "outline a proposal",
+      "ipa": "/ˈaʊtˌlaɪn ə prəˈpoʊzəl/",
+      "pos": "verb phrase",
+      "zh": "概述提案",
+      "coll": "outline a proposal for reform",
+      "kind": "verb phrase",
+      "example": "The director outlined a proposal for extending the museum’s opening hours.",
+      "exampleZh": "館長概述了延長博物館開放時間的提案。"
+    },
+    {
+      "en": "retain ownership",
+      "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp/",
+      "pos": "verb phrase",
+      "zh": "保有所有權",
+      "coll": "retain ownership of the original work",
+      "kind": "verb phrase",
+      "example": "The illustrator retained ownership of the artwork after licensing it to the publisher.",
+      "exampleZh": "插畫家將作品授權給出版社後，仍保有作品的所有權。"
+    },
+    {
+      "en": "pitch",
+      "ipa": "/pɪtʃ/",
+      "pos": "verb",
+      "zh": "推介；推銷",
+      "coll": "pitch a service to prospective clients",
+      "kind": "vocabulary",
+      "example": "The founders pitched their subscription service to independent retailers.",
+      "exampleZh": "創辦人向獨立零售商推介他們的訂閱服務。"
+    },
+    {
+      "en": "in the context of",
+      "ipa": "/ɪn ðə ˈkɑnˌtɛkst əv/",
+      "pos": "prepositional phrase",
+      "zh": "在……的背景下",
+      "coll": "in the context of rising costs",
+      "kind": "prepositional phrase",
+      "example": "The board discussed the expansion in the context of rising construction costs.",
+      "exampleZh": "董事會在建築成本上升的背景下討論了擴張計畫。"
+    },
+    {
+      "en": "manpower",
+      "ipa": "/ˈmænˌpaʊɚ/",
+      "pos": "noun",
+      "zh": "人力；（軍事）兵力",
+      "coll": "a shortage of manpower",
+      "kind": "vocabulary",
+      "example": "The agency lacked the manpower to inspect every site before winter.",
+      "exampleZh": "該機構人手不足，無法在冬季到來前檢查所有場地。"
+    }
+  ],
+  "day": 12,
+  "title": "V-BAT and Vertical Takeoff",
+  "category": "Drones",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
