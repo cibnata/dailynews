@@ -1,0 +1,145 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-11",
+  "sourceHeadline": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan",
+  "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield and NIPPI Corporation announced a signed contract under which NIPPI is to become Shield’s primary provider of maintenance, repair, overhaul and training for the V-BAT in Japan. Under the agreement, NIPPI is to provide technical and maintenance support directly to the Japan Maritime Self-Defense Force.",
+    "Shield’s newsroom lists the announcement on November 11, 2026, but the release carries a Tokyo dateline of November 12. NIPPI’s own announcement is also dated November 12. The companies did not explain the discrepancy, and Shield’s release did not disclose the contract value or specify when services would begin.",
+    "Shield said local support was expected to shorten repair times and reduce the need to ship components back to the United States. Those gains are projected rather than documented: the announcement gives no performance figures against which to assess them.",
+    "From a business perspective, the contract illustrates how an international technology partnership can extend beyond procurement. By assigning both maintenance and training to a local provider, Shield is making workforce development part of the support arrangement rather than treating it as separate from servicing the aircraft.",
+    "The signature establishes who is to take on that work. In the absence of a service start date, however, the announcement does not establish when the handover will occur or when the anticipated benefits might become apparent."
+  ],
+  "articleZh": [
+    "Shield 與 NIPPI Corporation 宣布已簽署合約。依約，NIPPI 將成為 Shield 在日本的 V-BAT 主要維護、修理、大修及訓練服務供應商，並直接向日本海上自衛隊提供技術與維護支援。",
+    "Shield 新聞中心將這則公告列於 2026 年 11 月 11 日，但新聞稿的發稿地點與日期標示為東京、11 月 12 日。NIPPI 自行發布的公告日期也是 11 月 12 日。兩家公司未解釋日期為何不同，Shield 的新聞稿也未披露合約金額，或說明服務何時開始。",
+    "Shield 表示，在地支援預計可縮短維修時間，並減少將零組件運回美國的需求。這些是預期效益，而非已有紀錄佐證的成果；公告未提供可用來評估這些效益的績效數據。",
+    "從商業角度來看，這份合約說明國際技術合作如何超越採購。Shield 將維護與訓練一併交由在地供應商負責，把人才培育納入支援安排，而不是將它與飛行器的維護工作分開處理。",
+    "合約的簽署確立了由誰承接這項工作。不過，由於並未公布服務開始日期，公告無法確定何時交接，也無法判斷預期效益何時可能顯現。"
+  ],
+  "takeaways": [
+    "A signed contract names NIPPI as Shield’s future primary V-BAT maintenance and training provider in Japan.",
+    "Shield’s newsroom lists the announcement on November 11, 2026; the release is datelined Tokyo, November 12.",
+    "The release gives neither the contract value nor a service start date.",
+    "Shield expects faster repairs and less overseas shipping, but the release reports no results."
+  ],
+  "terms": [
+    {
+      "en": "overhaul",
+      "ipa": "/ˈoʊvɚˌhɔl/",
+      "pos": "noun",
+      "zh": "大修；全面檢修",
+      "coll": "a scheduled overhaul",
+      "kind": "vocabulary",
+      "example": "The plant rented a backup generator during the scheduled overhaul.",
+      "exampleZh": "工廠在例行大修期間租用了一台備用發電機。"
+    },
+    {
+      "en": "dateline",
+      "ipa": "/ˈdeɪtˌlaɪn/",
+      "pos": "noun",
+      "zh": "發稿地點與日期標示",
+      "coll": "carry a Tokyo dateline",
+      "kind": "vocabulary",
+      "example": "The editor checked the dateline before sending the report to press.",
+      "exampleZh": "編輯在將報導送印前核對了發稿地點與日期。"
+    },
+    {
+      "en": "discrepancy",
+      "ipa": "/dɪˈskrɛpənsi/",
+      "pos": "noun",
+      "zh": "差異；不一致之處",
+      "coll": "explain a discrepancy",
+      "kind": "vocabulary",
+      "example": "The auditor found a discrepancy between the invoice and the payment record.",
+      "exampleZh": "稽核人員發現發票與付款紀錄不一致。"
+    },
+    {
+      "en": "disclose the contract value",
+      "ipa": "/dɪsˈkloʊz ðə ˈkɑntrækt ˈvælju/",
+      "pos": "verb phrase",
+      "zh": "披露合約金額",
+      "coll": "decline to disclose the contract value",
+      "kind": "verb phrase",
+      "example": "The supplier confirmed the sale but declined to disclose the contract value.",
+      "exampleZh": "供應商證實了這筆交易，但拒絕披露合約金額。"
+    },
+    {
+      "en": "projected",
+      "ipa": "/prəˈdʒɛktɪd/",
+      "pos": "adjective",
+      "zh": "預估的；預期的",
+      "coll": "projected savings",
+      "kind": "vocabulary",
+      "example": "The projected savings depend on how many customers switch to the new plan.",
+      "exampleZh": "預估能節省多少費用，取決於有多少客戶改用新方案。"
+    },
+    {
+      "en": "extend beyond",
+      "ipa": "/ɪkˈstɛnd bɪˈjɑnd/",
+      "pos": "verb phrase",
+      "zh": "不限於；範圍超出",
+      "coll": "extend beyond the initial purchase",
+      "kind": "verb phrase",
+      "example": "The warranty does not extend beyond the original buyer.",
+      "exampleZh": "這項保固僅適用於原始買方。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement rules",
+      "kind": "vocabulary",
+      "example": "The city revised its procurement rules to make bidding easier for small firms.",
+      "exampleZh": "市政府修訂了採購規則，讓小型企業更容易參與投標。"
+    },
+    {
+      "en": "take on",
+      "ipa": "/teɪk ɑn/",
+      "pos": "phrasal verb",
+      "zh": "承接；承擔",
+      "coll": "take on additional responsibilities",
+      "kind": "verb phrase",
+      "example": "The regional office will take on the work previously handled by headquarters.",
+      "exampleZh": "區域辦事處將承接先前由總部處理的工作。"
+    },
+    {
+      "en": "in the absence of",
+      "ipa": "/ɪn ði ˈæbsəns əv/",
+      "pos": "prepositional phrase",
+      "zh": "在缺乏……的情況下",
+      "coll": "in the absence of reliable data",
+      "kind": "prepositional phrase",
+      "example": "In the absence of a written policy, managers handled similar requests differently.",
+      "exampleZh": "由於沒有書面政策，各主管對類似申請採取了不同的處理方式。"
+    },
+    {
+      "en": "handover",
+      "ipa": "/ˈhændˌoʊvɚ/",
+      "pos": "noun",
+      "zh": "交接；移交",
+      "coll": "a phased handover",
+      "kind": "vocabulary",
+      "example": "The project manager agreed to stay through the handover to the new team.",
+      "exampleZh": "專案經理同意留任，直到與新團隊完成交接。"
+    }
+  ],
+  "day": 5,
+  "title": "V-BAT Support and Training in Japan",
+  "category": "Drones",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+      "title": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan – Shield"
+    },
+    {
+      "url": "https://shield.ai/newsroom",
+      "title": "Newsroom – Shield"
+    }
+  ],
+  "audioReady": true
+}
