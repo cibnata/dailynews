@@ -1,0 +1,133 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "C1–C2 (estimated reading difficulty)",
+  "article": [
+    "On October 22, 2026, Shield AI published a company blog post explaining how it seeks to build trust in autonomous systems. Written by Chris Barngrover, a Shield AI Engineering Fellow, the post describes the company’s approach; it neither announces a public-sector standard nor presents an independent audit.",
+    "Barngrover opens with a flight scenario to illustrate the approach, not to document a verified incident. He describes testing before deployment, an independent onboard safety check during operation, and a subsequent review of mission data. The onboard check is part of the system’s safety design; an independent assessment, by contrast, would put the vendor’s evidence before reviewers outside the company.",
+    "For a public agency evaluating a supplier, the distinction has practical consequences. A description of the process does not, on its own, substantiate claims about how well the system performs. Test reports would need to record the conditions, results and failures. Versioned records could then tie each result to the system version tested and help reviewers reproduce it.",
+    "The procurement implication is that an audit trail should let reviewers trace a claim back to the evidence behind it. Such records would help assessors independent of the vendor judge which claims the tests support and where uncertainty remains. That is a criterion for evaluating the approach, not a finding that Shield AI has met it."
+  ],
+  "articleZh": [
+    "2026 年 10 月 22 日，Shield AI 發表一篇公司部落格文章，說明該公司如何嘗試建立外界對自主系統的信任。文章由 Shield AI 工程院士克里斯・巴恩格羅弗撰寫，介紹的是公司的做法，並未公布公部門標準，也未提供獨立稽核結果。",
+    "巴恩格羅弗以一個飛行情境開場，用來說明這套做法，而不是記錄一起經查證的事件。他依序介紹部署前測試、運作期間的獨立機載安全檢查，以及事後對任務資料的檢視。機載檢查是系統安全設計的一環；相較之下，獨立評估則是將供應商提出的證據交由公司以外的審查人員檢視。",
+    "對正在評估供應商的公部門機構而言，這項區別有實際影響。單憑流程說明，無法證實有關系統表現的主張。測試報告須記錄測試條件、結果和失敗情況。有版本紀錄的資料則可將每項結果與受測的系統版本相連，協助審查人員重現結果。",
+    "對採購而言，這意味著稽核軌跡應讓審查人員能從一項主張回溯到支持該主張的證據。這些紀錄有助於獨立於供應商的評估人員判斷，哪些主張有測試結果支持，哪些地方仍存在不確定性。這是評估該做法的一項準則，並不表示已認定 Shield AI 符合這項準則。"
+  ],
+  "takeaways": [
+    "Shield AI described its own approach; it did not issue a public-sector standard or present an independent audit.",
+    "The flight scenario was illustrative, and an independent onboard check is not a third-party assessment.",
+    "Test reports and versioned records could help public agencies trace claims to evidence and reproduce results.",
+    "Reviewers independent of the vendor could judge what the tests support and where uncertainty remains."
+  ],
+  "terms": [
+    {
+      "en": "subsequent",
+      "ipa": "/ˈsʌbsɪkwənt/",
+      "pos": "adjective",
+      "zh": "後續的；隨後的",
+      "coll": "a subsequent review",
+      "kind": "vocabulary",
+      "example": "A subsequent review found that two departments had applied different reporting rules.",
+      "exampleZh": "後續審查發現，兩個部門採用了不同的通報規則。"
+    },
+    {
+      "en": "by contrast",
+      "ipa": "/baɪ ˈkɑntræst/",
+      "pos": "prepositional phrase",
+      "zh": "相較之下",
+      "coll": "by contrast with the earlier findings",
+      "kind": "prepositional phrase",
+      "example": "The summary lists the totals; the appendix, by contrast, explains how they were calculated.",
+      "exampleZh": "摘要列出總數；相較之下，附錄說明這些總數是如何算出的。"
+    },
+    {
+      "en": "on its own",
+      "ipa": "/ɑn ɪts oʊn/",
+      "pos": "prepositional phrase",
+      "zh": "單憑其本身；單獨來看",
+      "coll": "insufficient on its own",
+      "kind": "prepositional phrase",
+      "example": "The screenshot is insufficient on its own because it does not show when the record was updated.",
+      "exampleZh": "單憑這張螢幕截圖並不足夠，因為它沒有顯示紀錄的更新時間。"
+    },
+    {
+      "en": "substantiate",
+      "ipa": "/səbˈstænʃiˌeɪt/",
+      "pos": "verb",
+      "zh": "以證據證實；為……提供佐證",
+      "coll": "substantiate a claim",
+      "kind": "vocabulary",
+      "example": "The contractor supplied invoices to substantiate its claim for reimbursement.",
+      "exampleZh": "承包商提交發票，作為其請款申請的佐證。"
+    },
+    {
+      "en": "versioned records",
+      "ipa": "/ˈvɝʒənd ˈrɛkɚdz/",
+      "pos": "plural noun phrase",
+      "zh": "有版本紀錄的資料；受版本控管的紀錄",
+      "coll": "maintain versioned records of policy changes",
+      "kind": "vocabulary",
+      "example": "The finance team maintains versioned records of its forecasts so auditors can see when assumptions changed.",
+      "exampleZh": "財務團隊保留各版本的預測資料，讓稽核人員能查明假設何時變更。"
+    },
+    {
+      "en": "tie each result to",
+      "ipa": "/taɪ itʃ rɪˈzʌlt tə/",
+      "pos": "verb phrase",
+      "zh": "將每項結果與……連結",
+      "coll": "tie each result to a specific test run",
+      "kind": "verb phrase",
+      "example": "The evaluation team used unique identifiers to tie each result to the dataset it came from.",
+      "exampleZh": "評估團隊使用唯一識別碼，將每項結果與其來源資料集相連。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement rules",
+      "kind": "vocabulary",
+      "example": "The city revised its procurement rules to make bidders’ pricing easier to compare.",
+      "exampleZh": "市政府修訂採購規則，讓投標廠商的報價更容易比較。"
+    },
+    {
+      "en": "audit trail",
+      "ipa": "/ˈɔdɪt treɪl/",
+      "pos": "noun phrase",
+      "zh": "稽核軌跡；可供查核的紀錄鏈",
+      "coll": "maintain a complete audit trail",
+      "kind": "vocabulary",
+      "example": "The audit trail shows who approved the budget change and when it took effect.",
+      "exampleZh": "稽核軌跡顯示誰核准了預算變更，以及變更何時生效。"
+    },
+    {
+      "en": "trace a claim back to",
+      "ipa": "/treɪs ə kleɪm bæk tə/",
+      "pos": "verb phrase",
+      "zh": "把一項主張回溯至……",
+      "coll": "trace a claim back to the original data",
+      "kind": "verb phrase",
+      "example": "An editor should be able to trace a claim back to a document the reader can inspect.",
+      "exampleZh": "編輯應能把一項主張回溯至讀者可查閱的文件。"
+    }
+  ],
+  "day": 28,
+  "title": "Public Defense AI Standards and Audit Trails",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/newsroom/?paging=2",
+      "title": "Newsroom – Shield"
+    },
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    }
+  ],
+  "audioReady": true
+}
