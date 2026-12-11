@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield proposed helping South Korean partners build their own military AI capabilities, Yonhap News Agency reported on December 10, 2026. In an interview at the Korea International Army Defense Exhibition in Goyang, Eugene Choi, Shield’s managing director for Northeast Asia and Korea country executive, described Shield as an AI software company rather than a drone maker.",
+    "Yonhap reported that Shield showcased Hivemind, its autonomy software, at the exhibition. Under the proposal Choi outlined, South Korean partners would adapt autonomy software to their own platforms while retaining ownership of what they developed.",
+    "That distinction explains why the software label matters to Shield’s pitch. Rather than asking prospective partners to buy into a particular aircraft, Shield was presenting software as the basis for collaboration on platforms the partners already call their own. The proposal thus put local development, not simply the purchase of a finished product, at the center of the relationship.",
+    "From a governance standpoint, the ownership pledge is significant, but ownership of what partners develop is not necessarily the same as control over the underlying software. The interview establishes how Shield positioned itself and what it proposed; it does not establish that South Korea adopted the proposal or provide independent validation of the software’s performance."
+  ],
+  "articleZh": [
+    "韓聯社於 2026 年 12 月 10 日報導，Shield 提議協助南韓合作夥伴建立自主的軍事人工智慧能力。Shield 東北亞區董事總經理兼韓國業務主管 Eugene Choi 在高陽舉行的韓國國際陸軍防務展上接受專訪時表示，Shield 是一家人工智慧軟體公司，而非無人機製造商。",
+    "韓聯社報導，Shield 在展會上展示了旗下的自主系統軟體 Hivemind。根據 Choi 概述的提案，南韓合作夥伴將調整自主系統軟體，使其適用於自有平台，並保留自身開發成果的所有權。",
+    "這項區別說明了為何「軟體公司」的定位對 Shield 的提案至關重要。Shield 並未要求潛在合作夥伴接受某一款飛行器，而是以軟體作為合作基礎，讓雙方能在合作夥伴自有的平台上合作。因此，這項提案把本地開發置於合作關係的核心，而不只是著眼於購買成品。",
+    "從治理角度來看，保留所有權的承諾具有重要意義，但擁有自身開發成果，未必等於掌握底層軟體的控制權。這場訪談說明了 Shield 如何定位自己，以及它提出了什麼方案；但訪談既未證實南韓已採納該提案，也未提供對軟體效能的獨立驗證。"
+  ],
+  "takeaways": [
+    "Shield’s regional executive framed the company as an AI software provider, not a drone maker.",
+    "Shield proposed that South Korean partners adapt autonomy software to their own platforms and retain ownership of their work.",
+    "Owning locally developed work would not necessarily confer control over the underlying software.",
+    "The interview documents a proposal, not South Korean adoption or independently verified performance."
+  ],
+  "terms": [
+    {
+      "en": "showcased",
+      "ipa": "/ˈʃoʊˌkeɪst/",
+      "pos": "verb (simple past)",
+      "zh": "展示；重點呈現",
+      "coll": "showcase a prototype",
+      "kind": "vocabulary",
+      "example": "The consortium showcased a prototype at its annual industry forum.",
+      "exampleZh": "該聯盟在年度產業論壇上展示了一款原型。"
+    },
+    {
+      "en": "adapt autonomy software to their own platforms",
+      "ipa": "/əˈdæpt ɔˈtɑnəmi ˈsɔftˌwɛr tə ðɛr oʊn ˈplætˌfɔrmz/",
+      "pos": "verb phrase",
+      "zh": "調整自主系統軟體，使其適用於自有平台",
+      "coll": "adapt software to existing systems",
+      "kind": "verb phrase",
+      "example": "The research teams adapted the mapping software to their own platforms rather than replacing their existing systems.",
+      "exampleZh": "各研究團隊調整了製圖軟體，使其適用於自有平台，而不是更換現有系統。"
+    },
+    {
+      "en": "retaining ownership",
+      "ipa": "/rɪˈteɪnɪŋ ˈoʊnərˌʃɪp/",
+      "pos": "verb phrase (present participle)",
+      "zh": "保留所有權",
+      "coll": "retain ownership of original material",
+      "kind": "verb phrase",
+      "example": "The illustrator licensed the images to the publisher while retaining ownership of the originals.",
+      "exampleZh": "插畫家授權出版社使用這些圖像，同時保留原作的所有權。"
+    },
+    {
+      "en": "prospective partners",
+      "ipa": "/prəˈspɛktɪv ˈpɑrtnərz/",
+      "pos": "plural noun phrase",
+      "zh": "潛在合作夥伴",
+      "coll": "hold talks with prospective partners",
+      "kind": "vocabulary",
+      "example": "The university asked prospective partners to outline how they would share research costs.",
+      "exampleZh": "該大學要求潛在合作夥伴說明將如何分攤研究成本。"
+    },
+    {
+      "en": "buy into",
+      "ipa": "/baɪ ˈɪntu/",
+      "pos": "phrasal verb",
+      "zh": "接受並投入；認同",
+      "coll": "buy into a long-term strategy",
+      "kind": "verb phrase",
+      "example": "Regional managers were reluctant to buy into a strategy they had no role in shaping.",
+      "exampleZh": "區域主管不太願意支持一項自己未曾參與制定的策略。"
+    },
+    {
+      "en": "as the basis for collaboration",
+      "ipa": "/æz ðə ˈbeɪsɪs fər kəˌlæbəˈreɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "作為合作的基礎",
+      "coll": "serve as the basis for collaboration",
+      "kind": "prepositional phrase",
+      "example": "A shared data policy could serve as the basis for collaboration between the two libraries.",
+      "exampleZh": "共同的資料政策可以作為這兩家圖書館合作的基礎。"
+    },
+    {
+      "en": "From a governance standpoint",
+      "ipa": "/frəm ə ˈɡʌvərnəns ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從治理角度來看",
+      "coll": "assess a proposal from a governance standpoint",
+      "kind": "prepositional phrase",
+      "example": "From a governance standpoint, the merger agreement left responsibility for internal audits unclear.",
+      "exampleZh": "從治理角度來看，這份合併協議並未明確界定內部稽核的責任歸屬。"
+    },
+    {
+      "en": "underlying software",
+      "ipa": "/ˌʌndərˈlaɪɪŋ ˈsɔftˌwɛr/",
+      "pos": "noun phrase",
+      "zh": "底層軟體",
+      "coll": "maintain the underlying software",
+      "kind": "vocabulary",
+      "example": "The redesign changed the interface without replacing the underlying software.",
+      "exampleZh": "這次重新設計改變了介面，但並未更換底層軟體。"
+    },
+    {
+      "en": "independent validation",
+      "ipa": "/ˌɪndɪˈpɛndənt ˌvæləˈdeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "獨立驗證",
+      "coll": "seek independent validation of the findings",
+      "kind": "vocabulary",
+      "example": "The regulator requested independent validation of the reported energy savings.",
+      "exampleZh": "監管機關要求對所報告的節能成效進行獨立驗證。"
+    }
+  ],
+  "day": 3,
+  "title": "Why Shield Describes Itself as a Software Company",
+  "category": "Shield AI",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
