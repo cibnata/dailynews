@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-09",
+  "sourceHeadline": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time",
+  "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield reported two October flight demonstrations for the U.S. Air Force’s Collaborative Combat Aircraft program. The first put a single uncrewed aircraft under the direction of a pilot already in the air. In the second, Shield’s Hivemind software coordinated several uncrewed aircraft as a team for the first time in the program.",
+    "During the Oct. 8, 2026, demonstration, an F-22 pilot issued high-level instructions to an FQ-44A Fury. Shield said Hivemind translated those instructions into flight maneuvers and simulated combat tasks, with the pilot directing the aircraft.",
+    "In the Oct. 26 demonstration, Hivemind coordinated multiple uncrewed aircraft in flight, Shield said. The aircraft flew in formation and carried out joint maneuvers.",
+    "Todd Wesley, Shield’s vice president of Hivemind engineering, said the flights helped integrate aircraft and mission systems and yielded data for future software updates. Shield said it would continue testing and assessment with the Air Force."
+  ],
+  "articleZh": [
+    "Shield 公布了美國空軍「協同作戰飛機」計畫在十月進行的兩場飛行展示。第一場由一名已在空中的飛行員指揮一架無人飛機。第二場則由 Shield 的 Hivemind 軟體協調多架無人飛機，使它們首次在該計畫中以團隊方式協同飛行。",
+    "在 2026 年 10 月 8 日的展示中，一名 F-22 飛行員向一架 FQ-44A「狂怒」無人機下達高階指令。Shield 表示，Hivemind 將這些指令轉化為飛行機動動作及模擬作戰任務，由飛行員指揮該機。",
+    "Shield 表示，在 10 月 26 日的展示中，Hivemind 在飛行期間協調多架無人飛機。這些飛機以編隊飛行，並共同完成機動動作。",
+    "Shield 的 Hivemind 工程副總裁托德・韋斯利表示，這兩場飛行有助於整合飛機與任務系統，也為未來的軟體更新提供了資料。Shield 表示，將繼續與美國空軍進行測試與評估。"
+  ],
+  "takeaways": [
+    "On Oct. 8, an airborne F-22 pilot directed a single FQ-44A Fury using high-level instructions.",
+    "On Oct. 26, Hivemind coordinated several uncrewed aircraft as a team, a first for the Air Force program.",
+    "Todd Wesley said the flights supported system integration and provided data for future software updates.",
+    "Shield said testing and assessment with the Air Force would continue."
+  ],
+  "terms": [
+    {
+      "en": "uncrewed",
+      "ipa": "/ʌnˈkrud/",
+      "pos": "adjective",
+      "zh": "無人搭乘操作的",
+      "coll": "an uncrewed research vessel",
+      "kind": "vocabulary",
+      "example": "An uncrewed research vessel collected water samples near the glacier.",
+      "exampleZh": "一艘無人研究船在冰河附近採集水樣。"
+    },
+    {
+      "en": "under the direction of",
+      "ipa": "/ˈʌndɚ ðə dəˈrɛkʃən əv/",
+      "pos": "prepositional phrase",
+      "zh": "在……指揮或指導下",
+      "coll": "work under the direction of a specialist",
+      "kind": "prepositional phrase",
+      "example": "The collection was restored under the direction of a museum conservator.",
+      "exampleZh": "這批館藏是在一名博物館文物修復師的指導下修復的。"
+    },
+    {
+      "en": "coordinated",
+      "ipa": "/koʊˈɔrdəˌneɪtɪd/",
+      "pos": "verb (past tense)",
+      "zh": "協調；統籌",
+      "coll": "coordinate a joint response",
+      "kind": "vocabulary",
+      "example": "The regional office coordinated a joint response to the power outage.",
+      "exampleZh": "區域辦公室統籌了針對停電事件的聯合應變工作。"
+    },
+    {
+      "en": "issued high-level instructions",
+      "ipa": "/ˈɪʃud ˈhaɪ ˌlɛvəl ɪnˈstrʌkʃənz/",
+      "pos": "verb phrase",
+      "zh": "下達高階指令；發布原則性指示",
+      "coll": "issue high-level instructions to department heads",
+      "kind": "verb phrase",
+      "example": "The director issued high-level instructions and left scheduling to the department heads.",
+      "exampleZh": "主管下達原則性指示，並由各部門主管負責排程。"
+    },
+    {
+      "en": "in formation",
+      "ipa": "/ɪn fɔrˈmeɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "以編隊方式；排成隊形",
+      "coll": "fly in formation",
+      "kind": "prepositional phrase",
+      "example": "The geese flew in formation above the river.",
+      "exampleZh": "雁群在河流上空排成隊形飛行。"
+    },
+    {
+      "en": "carried out",
+      "ipa": "/ˈkærid aʊt/",
+      "pos": "phrasal verb (past tense)",
+      "zh": "執行；實施",
+      "coll": "carry out an inspection",
+      "kind": "verb phrase",
+      "example": "Engineers carried out an inspection before the bridge reopened.",
+      "exampleZh": "工程師在大橋重新開放前進行了檢查。"
+    },
+    {
+      "en": "integrate",
+      "ipa": "/ˈɪntəˌɡreɪt/",
+      "pos": "verb",
+      "zh": "整合；使納入",
+      "coll": "integrate existing systems",
+      "kind": "vocabulary",
+      "example": "The agency plans to integrate its scheduling and billing systems.",
+      "exampleZh": "該機構計畫整合排程與計費系統。"
+    },
+    {
+      "en": "yielded data",
+      "ipa": "/ˈjildɪd ˈdeɪtə/",
+      "pos": "verb phrase",
+      "zh": "產出資料；取得資料",
+      "coll": "yield data for further analysis",
+      "kind": "verb phrase",
+      "example": "The survey yielded data on how residents use the bus network.",
+      "exampleZh": "這項調查取得了居民如何使用公車路網的資料。"
+    },
+    {
+      "en": "assessment",
+      "ipa": "/əˈsɛsmənt/",
+      "pos": "noun",
+      "zh": "評估",
+      "coll": "conduct an independent assessment",
+      "kind": "vocabulary",
+      "example": "The board commissioned an independent assessment of the renovation costs.",
+      "exampleZh": "董事會委託第三方獨立評估翻修費用。"
+    }
+  ],
+  "day": 10,
+  "title": "Autonomous Aircraft and Human Oversight",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+      "title": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time – Shield"
+    }
+  ],
+  "audioReady": true
+}
