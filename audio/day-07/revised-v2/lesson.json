@@ -1,0 +1,130 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield AI Engineering Fellow Chris Barngrover outlined three stages of evaluation for autonomous systems in the second commentary in the company’s series on autonomy. He opened with an illustrative scenario in which an unmanned aircraft loses contact with its operator and must decide what to do next with incomplete information.",
+    "Barngrover argued that operators do not need to predict every decision an autonomous system will make. They need evidence that it can perform reliably within defined safety and operating limits. They also need to understand where its performance begins to break down.",
+    "The first stage is structured testing before deployment. Once the system is in operation, independent safeguards enforce safety limits.",
+    "The third stage begins with a review of mission data. Any proposed updates are then subject to validation before the system is used again.",
+    "Shield AI said it already uses layered testing during development. The company is still building the capability for operators to use mission data to make improvements themselves and validate those changes before putting the updated system back into use."
+  ],
+  "articleZh": [
+    "Shield AI 工程院士克里斯・巴恩格羅弗在公司自主技術系列的第二篇評論中，概述了自主系統評估的三個階段。他以一個示例情境開場：一架無人飛機與操作人員失去聯繫，必須在資訊不完整的情況下決定下一步行動。",
+    "巴恩格羅弗認為，操作人員不必預測自主系統會做出的每一項決定。他們需要證據，證明系統能在明確界定的安全與操作限制內可靠運作，也需要了解系統的表現到什麼程度會開始失常。",
+    "第一階段是在部署前進行有系統的測試。系統投入運作後，則由獨立的防護機制確保安全限制獲得遵守。",
+    "第三階段從審查任務資料開始。其後，任何擬議的更新都必須在系統再次投入使用前通過驗證。",
+    "Shield AI 表示，公司已在開發過程中採用多層次測試。公司仍在建置相關功能，讓操作人員能利用任務資料自行改進系統，並在更新後的系統重新投入使用前驗證這些改動。"
+  ],
+  "takeaways": [
+    "Barngrover said operators need evidence of reliable performance within defined limits and an understanding of where performance starts to break down.",
+    "He described evaluation before, during and after operation: structured testing, independent safeguards and a review of mission data followed by validation of proposed updates.",
+    "Shield AI says it already uses layered testing and is developing a capability for operators to make and validate improvements themselves."
+  ],
+  "terms": [
+    {
+      "en": "illustrative scenario",
+      "ipa": "/ˈɪləˌstreɪtɪv səˈnɛrioʊ/",
+      "pos": "noun phrase",
+      "zh": "用於說明的示例情境",
+      "coll": "present an illustrative scenario",
+      "kind": "vocabulary",
+      "example": "The trainer presented an illustrative scenario involving two teams with competing deadlines.",
+      "exampleZh": "培訓講師提出了一個示例情境，說明兩個團隊的交付期限如何互相牽制。"
+    },
+    {
+      "en": "perform reliably",
+      "ipa": "/pərˈfɔrm rɪˈlaɪəbli/",
+      "pos": "verb phrase",
+      "zh": "可靠運作；穩定發揮",
+      "coll": "perform reliably under pressure",
+      "kind": "verb phrase",
+      "example": "The backup service must perform reliably during periods of heavy demand.",
+      "exampleZh": "備援服務必須在需求量大的時段可靠運作。"
+    },
+    {
+      "en": "within defined safety and operating limits",
+      "ipa": "/wɪˈðɪn dɪˈfaɪnd ˈseɪfti ænd ˈɑpəˌreɪtɪŋ ˈlɪməts/",
+      "pos": "prepositional phrase",
+      "zh": "在明確界定的安全與操作限制內",
+      "coll": "remain within defined safety and operating limits",
+      "kind": "prepositional phrase",
+      "example": "The new packaging line must remain within defined safety and operating limits throughout each shift.",
+      "exampleZh": "新的包裝生產線在每個班次都必須維持在明確界定的安全與操作限制內。"
+    },
+    {
+      "en": "break down",
+      "ipa": "/breɪk daʊn/",
+      "pos": "phrasal verb",
+      "zh": "失靈；失效",
+      "coll": "start to break down",
+      "kind": "verb phrase",
+      "example": "Informal coordination can break down when several departments share responsibility for the same task.",
+      "exampleZh": "當多個部門共同負責同一項任務時，非正式的協調方式可能會失效。"
+    },
+    {
+      "en": "before deployment",
+      "ipa": "/bɪˈfɔr dɪˈplɔɪmənt/",
+      "pos": "prepositional phrase",
+      "zh": "在部署之前；在正式啟用之前",
+      "coll": "run checks before deployment",
+      "kind": "prepositional phrase",
+      "example": "The hospital reviewed the scheduling software with its reception staff before deployment.",
+      "exampleZh": "醫院在正式啟用排程軟體前，與櫃檯人員一同檢視了這套軟體。"
+    },
+    {
+      "en": "independent safeguards",
+      "ipa": "/ˌɪndɪˈpɛndənt ˈseɪfˌɡɑrdz/",
+      "pos": "plural noun phrase",
+      "zh": "獨立的防護機制",
+      "coll": "incorporate independent safeguards",
+      "kind": "vocabulary",
+      "example": "The archive incorporated independent safeguards to protect records from accidental deletion.",
+      "exampleZh": "檔案館採用了獨立的防護機制，以免紀錄遭到誤刪。"
+    },
+    {
+      "en": "subject to validation",
+      "ipa": "/ˈsʌbdʒɪkt tə ˌvæləˈdeɪʃən/",
+      "pos": "adjective phrase",
+      "zh": "須經驗證",
+      "coll": "remain subject to validation",
+      "kind": "phrase",
+      "example": "The revised forecasting method remains subject to validation against historical sales data.",
+      "exampleZh": "修訂後的預測方法仍須以歷史銷售資料加以驗證。"
+    },
+    {
+      "en": "layered testing",
+      "ipa": "/ˈleɪərd ˈtɛstɪŋ/",
+      "pos": "noun phrase",
+      "zh": "多層次測試",
+      "coll": "adopt a layered testing approach",
+      "kind": "vocabulary",
+      "example": "The publisher adopted layered testing to check both component behavior and the overall reading experience.",
+      "exampleZh": "出版商採用多層次測試，同時檢查個別元件的運作情況與整體閱讀體驗。"
+    },
+    {
+      "en": "validate",
+      "ipa": "/ˈvæləˌdeɪt/",
+      "pos": "transitive verb",
+      "zh": "驗證；確認有效性",
+      "coll": "validate a revised procedure",
+      "kind": "vocabulary",
+      "example": "The finance team ran a pilot to validate its revised invoicing procedure.",
+      "exampleZh": "財務團隊進行試行，以驗證修訂後的開立發票流程。"
+    }
+  ],
+  "day": 7,
+  "title": "Why Engineers Evaluate Autonomous Decisions",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    }
+  ],
+  "audioReady": true
+}
