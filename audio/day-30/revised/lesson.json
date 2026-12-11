@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield AI wants to help South Korean customers develop military AI software of their own without giving up ownership of what they create. Eugene Choi, Shield’s managing director for Northeast Asia and Korea country executive, outlined the pitch in a December 9 interview at the Korea International Army Defense Exhibition in Goyang. Yonhap News Agency published the interview the following day.",
+    "Choi put software at the center of Shield’s business. Yonhap reported that the company was working to deepen ties with Korea Aerospace Industries, LIG Defense & Aerospace, and Hyundai Rotem. Those efforts provide context for the proposal, but do not establish that any of the three companies has adopted it.",
+    "Under the proposed arrangement, which Choi described as “sovereign AI,” South Korean customers could develop their own AI software and retain ownership of the resulting intellectual property. The interview set out Shield’s offer; it did not establish that any customer had taken it up.",
+    "From a governance standpoint, ownership answers only part of the question. A customer could own the software without having sole authority to decide whether it meets agreed requirements. An agreement would therefore need to specify who sets the acceptance criteria, what evidence reviewers must consider, and who can sign off on the result. Choi’s account explains where ownership would sit under the proposal, not how those evaluation decisions would be made."
+  ],
+  "articleZh": [
+    "Shield AI 希望協助南韓客戶開發自己的軍用 AI 軟體，同時讓客戶保有開發成果的所有權。Shield 東北亞董事總經理兼韓國區主管 Eugene Choi 於 12 月 9 日在高陽舉行的韓國國際陸軍防務展上接受專訪，說明了這項提案。韓聯社隔天刊出這篇專訪。",
+    "Choi 強調，軟體是 Shield 的業務核心。韓聯社報導，該公司正致力深化與韓國航空宇宙產業公司、LIG Defense & Aerospace 及現代 Rotem 的合作關係。這些合作動向有助於理解提案的背景，卻不能證明三家公司中有任何一家已經採用這套模式。",
+    "在 Choi 稱為「主權 AI」的擬議安排下，南韓客戶可自行開發 AI 軟體，並保有由此產生的智慧財產權。專訪說明了 Shield 提出的方案，但未證實已有任何客戶接受。",
+    "從治理角度來看，所有權只能回答部分問題。客戶即使擁有軟體，也未必有權單方面認定軟體是否符合約定要求。因此，協議應明定由誰訂定驗收標準、審查人員必須考量哪些證據，以及由誰正式核准驗收結果。Choi 的說明交代了提案中的權利歸屬，卻未說明這些評估決策將如何作成。"
+  ],
+  "takeaways": [
+    "Shield framed software as central to its business and proposed letting South Korean customers own the AI software they develop.",
+    "Yonhap reported efforts to strengthen three industry partnerships, not evidence that the proposed model had been adopted.",
+    "Ownership and evaluation authority are distinct: agreements should identify who sets criteria, reviews evidence, and approves the result.",
+    "For your practice introduction, describe an AI evaluation you led or supported, the evidence you used, and the technology-management decision it informed."
+  ],
+  "terms": [
+    {
+      "en": "pitch",
+      "ipa": "/pɪtʃ/",
+      "pos": "noun",
+      "zh": "用來爭取支持的提案說明",
+      "coll": "make a pitch to the board",
+      "kind": "vocabulary",
+      "example": "Her pitch to the board focused on reducing the time staff spent reconciling invoices.",
+      "exampleZh": "她向董事會提案時，著重說明如何縮短員工核對發票所花的時間。"
+    },
+    {
+      "en": "deepen ties with",
+      "ipa": "/ˈdiːpən taɪz wɪð/",
+      "pos": "verb phrase",
+      "zh": "深化與……的關係",
+      "coll": "deepen ties with regional suppliers",
+      "kind": "verb phrase",
+      "example": "The manufacturer plans to deepen ties with regional suppliers through joint training programs.",
+      "exampleZh": "這家製造商計畫透過聯合培訓方案，深化與區域供應商的關係。"
+    },
+    {
+      "en": "under the proposed arrangement",
+      "ipa": "/ˈʌndɚ ðə prəˈpoʊzd əˈreɪndʒmənt/",
+      "pos": "prepositional phrase",
+      "zh": "在擬議安排下",
+      "coll": "share costs under the proposed arrangement",
+      "kind": "prepositional phrase",
+      "example": "Under the proposed arrangement, the two universities would share the cost of maintaining the archive.",
+      "exampleZh": "在擬議安排下，兩所大學將分攤維護檔案館的費用。"
+    },
+    {
+      "en": "retain ownership of",
+      "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp əv/",
+      "pos": "verb phrase",
+      "zh": "保有……的所有權",
+      "coll": "retain ownership of the original recordings",
+      "kind": "verb phrase",
+      "example": "The musicians will retain ownership of the original recordings while licensing their use in a documentary.",
+      "exampleZh": "音樂人將保有原始錄音的所有權，同時授權紀錄片使用這些錄音。"
+    },
+    {
+      "en": "intellectual property",
+      "ipa": "/ˌɪntəˈlɛktʃuəl ˈprɑːpɚti/",
+      "pos": "noun phrase",
+      "zh": "智慧財產",
+      "coll": "license intellectual property",
+      "kind": "vocabulary",
+      "example": "The startup licensed its intellectual property rather than selling it outright.",
+      "exampleZh": "這家新創公司選擇授權使用其智慧財產，而不是直接出售。"
+    },
+    {
+      "en": "from a governance standpoint",
+      "ipa": "/frəm ə ˈɡʌvɚnəns ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從治理角度來看",
+      "coll": "assess a policy from a governance standpoint",
+      "kind": "prepositional phrase",
+      "example": "From a governance standpoint, the policy should say who can authorize an exception.",
+      "exampleZh": "從治理角度來看，這項政策應明定誰有權核准例外。"
+    },
+    {
+      "en": "sole authority",
+      "ipa": "/soʊl əˈθɔːrəti/",
+      "pos": "noun phrase",
+      "zh": "專屬權限；獨有決定權",
+      "coll": "have sole authority to approve exceptions",
+      "kind": "vocabulary",
+      "example": "The audit committee has sole authority to approve changes to the review schedule.",
+      "exampleZh": "只有稽核委員會有權核准審查時程的變更。"
+    },
+    {
+      "en": "acceptance criteria",
+      "ipa": "/əkˈsɛptəns kraɪˈtɪriə/",
+      "pos": "plural noun phrase",
+      "zh": "驗收標準",
+      "coll": "define measurable acceptance criteria",
+      "kind": "vocabulary",
+      "example": "The library defined measurable acceptance criteria before commissioning its new catalog.",
+      "exampleZh": "圖書館在委託建置新目錄系統之前，先訂定了可衡量的驗收標準。"
+    },
+    {
+      "en": "sign off on",
+      "ipa": "/saɪn ɔːf ɑːn/",
+      "pos": "phrasal verb",
+      "zh": "正式核准",
+      "coll": "sign off on the final report",
+      "kind": "verb phrase",
+      "example": "The finance director will sign off on the final report once the figures have been reconciled.",
+      "exampleZh": "財務主管會在帳目核對完畢後正式核准最終報告。"
+    }
+  ],
+  "day": 30,
+  "title": "Shield AI Interview: Your Professional Story",
+  "category": "Business",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
