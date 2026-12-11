@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Does Your Simulation Capture the World Your Mission Requires?",
+  "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "A building can be in the right place in a helicopter simulator and still look different through a simulated thermal sensor than it would through real equipment. Randall Toth used that example to illustrate a problem with simulation fidelity: getting the geometry right does not guarantee that the sensor view is accurate.",
+    "Toth explained that optical, infrared, night-vision and radar views can all draw on the same three-dimensional description of a scene. Each view can nevertheless bring out different features of that scene, depending on the materials in it and on changes in lighting and weather.",
+    "Toth cited Shield’s Aechelon Nucleus as an example of a simulator that generates these different views from a shared database. He noted that simulated sensors can agree with one another because they inherit the same error in the underlying scene data.",
+    "Toth argued that validation therefore needs to cover both the shared scene data and the individual sensor views. Agreement across those views is not, in itself, evidence of accuracy, he said. If the views reproduce the same error, trainees could learn to rely on cues that real equipment would not show."
+  ],
+  "articleZh": [
+    "在直升機模擬器裡，一棟建築物即使位於正確的位置，透過模擬熱感測器看到的樣子，仍可能與透過實際設備看到的不同。蘭德爾・托特以此說明模擬逼真度的一項問題：幾何資訊正確，並不保證感測器所呈現的影像也準確。",
+    "托特解釋，光學、紅外線、夜視和雷達畫面都可以取自同一份三維場景描述。不過，視場景中的材質以及光線和天候的變化而定，各種畫面可能凸顯場景中不同的特徵。",
+    "托特以 Shield 的 Aechelon Nucleus 為例，說明模擬器如何從共用資料庫產生這些不同的畫面。他指出，模擬感測器的呈現結果可能彼此一致，原因是它們沿用了底層場景資料中的同一個錯誤。",
+    "因此，托特主張，驗證工作必須涵蓋共用場景資料和各個感測器畫面。他說，這些畫面彼此一致，本身並不能證明它們是準確的。如果各種畫面重現了同一個錯誤，受訓人員就可能養成依賴實際設備無法呈現的線索的習慣。"
+  ],
+  "takeaways": [
+    "A correctly positioned building can still look different through simulated and real thermal sensors.",
+    "Shield’s Aechelon Nucleus generates multiple sensor views from a shared database.",
+    "Simulated sensor views can agree because they inherit the same error.",
+    "Toth called for validating both the shared scene data and each sensor view."
+  ],
+  "terms": [
+    {
+      "en": "in the right place",
+      "ipa": "/ɪn ðə raɪt pleɪs/",
+      "pos": "prepositional phrase",
+      "zh": "在正確的位置",
+      "coll": "be positioned in the right place",
+      "kind": "prepositional phrase",
+      "example": "The reviewer checked that each label was in the right place on the diagram.",
+      "exampleZh": "審查人員確認圖表上的每個標籤都放在正確的位置。"
+    },
+    {
+      "en": "fidelity",
+      "ipa": "/fɪˈdɛləti/",
+      "pos": "noun",
+      "zh": "逼真度；忠實度",
+      "coll": "assess simulation fidelity",
+      "kind": "vocabulary",
+      "example": "The researchers assessed the recording’s fidelity by comparing it with the original audio.",
+      "exampleZh": "研究人員將錄音與原始音訊比對，以評估錄音的忠實度。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔ ɑn/",
+      "pos": "phrasal verb",
+      "zh": "取材於；利用",
+      "coll": "draw on archival records",
+      "kind": "verb phrase",
+      "example": "The documentary draws on letters written by railway workers.",
+      "exampleZh": "這部紀錄片取材自鐵路工人撰寫的信件。"
+    },
+    {
+      "en": "bring out",
+      "ipa": "/brɪŋ aʊt/",
+      "pos": "phrasal verb",
+      "zh": "凸顯；使顯現",
+      "coll": "bring out subtle details",
+      "kind": "verb phrase",
+      "example": "The angled light brought out fine scratches on the ceramic surface.",
+      "exampleZh": "斜射的光線讓陶瓷表面的細微刮痕顯現出來。"
+    },
+    {
+      "en": "depending on",
+      "ipa": "/dɪˈpɛndɪŋ ɑn/",
+      "pos": "complex preposition",
+      "zh": "取決於；視……而定",
+      "coll": "vary depending on the conditions",
+      "kind": "prepositional expression",
+      "example": "Delivery times vary depending on the destination.",
+      "exampleZh": "送達時間視目的地而異。"
+    },
+    {
+      "en": "cite",
+      "ipa": "/saɪt/",
+      "pos": "verb",
+      "zh": "援引；舉出",
+      "coll": "cite a case as an example",
+      "kind": "vocabulary",
+      "example": "The curator cited an early edition as an example of the printer’s distinctive typography.",
+      "exampleZh": "策展人以一個早期版本為例，說明這位印刷商獨特的字體編排。"
+    },
+    {
+      "en": "inherit",
+      "ipa": "/ɪnˈhɛrət/",
+      "pos": "verb",
+      "zh": "沿用；承襲",
+      "coll": "inherit an error from source data",
+      "kind": "vocabulary",
+      "example": "Both charts inherited a mislabeled category from the original spreadsheet.",
+      "exampleZh": "兩張圖表都沿用了原始試算表中標示錯誤的類別。"
+    },
+    {
+      "en": "validation",
+      "ipa": "/ˌvæləˈdeɪʃən/",
+      "pos": "noun",
+      "zh": "驗證；有效性確認",
+      "coll": "independent validation",
+      "kind": "vocabulary",
+      "example": "The laboratory requested independent validation of its measurement procedure.",
+      "exampleZh": "實驗室要求對其量測程序進行獨立驗證。"
+    },
+    {
+      "en": "in itself",
+      "ipa": "/ɪn ɪtˈsɛlf/",
+      "pos": "prepositional phrase",
+      "zh": "本身；就其本身而言",
+      "coll": "not sufficient in itself",
+      "kind": "prepositional phrase",
+      "example": "A high response rate is not sufficient in itself to show that a survey is representative.",
+      "exampleZh": "單憑高回覆率，不足以證明一項調查具有代表性。"
+    }
+  ],
+  "day": 23,
+  "title": "Autonomous Systems and Sensor Fusion",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+      "title": "Does Your Simulation Capture the World Your Mission Requires? – Shield"
+    }
+  ],
+  "audioReady": true
+}
