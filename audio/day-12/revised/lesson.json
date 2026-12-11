@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield showcased its V-BAT drone at the Korea International Army Defense Exhibition (K-DEX 2026), held at KINTEX in Goyang, South Korea. Kim Eun-jung reported the display for Yonhap News Agency on December 10 in an interview article about Shield’s ambition to help South Korea develop indigenous military AI capabilities.",
+    "Yonhap identified the V-BAT as a VTOL aircraft, short for vertical takeoff and landing. That designation describes the aircraft’s mode of takeoff and landing; it does not say what took place at the exhibition. Yonhap reported that the drone was on display, but did not report a flight demonstration or assess the engineering trade-offs of the design.",
+    "The X-BAT pictured in the article was a separate exhibit: a mock-up of a fighter jet under development. The distinction matters because the photograph and the description of the V-BAT refer to different aircraft. The image of the X-BAT should not be read as an illustration of the drone Yonhap described as a VTOL aircraft.",
+    "From a business perspective, the display gave Shield a tangible exhibit alongside its stated ambition to support South Korean military AI development. But an exhibition appearance and a statement of intent are different kinds of evidence. Neither, on its own, establishes how any collaboration would be structured or what capabilities South Korea would ultimately develop domestically."
+  ],
+  "articleZh": [
+    "Shield 在南韓高陽市 KINTEX 舉行的韓國國際陸軍防衛展（K-DEX 2026）上展出 V-BAT 無人機。韓聯社記者 Kim Eun-jung 於 12 月 10 日在一篇專訪報導中提到這項展出；該文聚焦於 Shield 希望協助南韓發展自主軍事人工智慧能力的目標。",
+    "韓聯社將 V-BAT 稱為 VTOL 航空器，VTOL 是「垂直起降」的英文縮寫。這項分類說明的是航空器的起降方式，而非展覽現場進行了哪些活動。韓聯社報導了這架無人機的展出，但未報導飛行展示，也未評估這項設計在工程上的取捨。",
+    "報導照片中的 X-BAT 是另一件展品：一款仍在研發中的戰鬥機的展示模型。這項區別很重要，因為照片和有關 V-BAT 的文字說明指的是不同的航空器。不應把 X-BAT 的照片當作韓聯社所稱垂直起降無人機的示意圖。",
+    "從商業角度來看，Shield 除了表明有意支持南韓發展軍事人工智慧，也在展會上拿出了實體展品。但參展和表達合作意向是兩種不同的證據。光憑其中任何一項，都無法確定可能的合作會如何安排，或南韓最終會在國內發展出哪些能力。"
+  ],
+  "takeaways": [
+    "Shield displayed its V-BAT drone at K-DEX 2026 in Goyang, South Korea.",
+    "VTOL means vertical takeoff and landing; Yonhap did not report a flight demonstration or evaluate the design’s trade-offs.",
+    "The X-BAT in the photograph was a separate fighter-jet mock-up, not the V-BAT.",
+    "Shield’s stated ambition does not establish the terms or outcomes of any collaboration."
+  ],
+  "terms": [
+    {
+      "en": "showcase",
+      "ipa": "/ˈʃoʊˌkeɪs/",
+      "pos": "verb",
+      "zh": "展示；展出",
+      "coll": "showcase a prototype",
+      "kind": "vocabulary",
+      "example": "The studio showcased its new translation software at the publishing fair.",
+      "exampleZh": "該工作室在出版展上展示了新款翻譯軟體。"
+    },
+    {
+      "en": "indigenous",
+      "ipa": "/ɪnˈdɪdʒənəs/",
+      "pos": "adjective",
+      "zh": "本土的；自主發展的",
+      "coll": "indigenous technological capabilities",
+      "kind": "vocabulary",
+      "example": "The program aims to build indigenous expertise in battery recycling.",
+      "exampleZh": "這項計畫旨在培養本土的電池回收專業能力。"
+    },
+    {
+      "en": "designation",
+      "ipa": "/ˌdɛzɪɡˈneɪʃən/",
+      "pos": "noun",
+      "zh": "名稱；分類稱謂",
+      "coll": "an official designation",
+      "kind": "vocabulary",
+      "example": "The new designation clarifies which buildings qualify for preservation grants.",
+      "exampleZh": "這項新分類釐清了哪些建築符合文資保存補助資格。"
+    },
+    {
+      "en": "assess the trade-offs",
+      "ipa": "/əˈsɛs ðə ˈtreɪdˌɔfs/",
+      "pos": "verb phrase",
+      "zh": "評估各種取捨",
+      "coll": "assess the trade-offs between cost and quality",
+      "kind": "verb phrase",
+      "example": "The editors assessed the trade-offs before switching to a monthly schedule.",
+      "exampleZh": "編輯們在改為每月出刊前，先評估了各種取捨。"
+    },
+    {
+      "en": "mock-up",
+      "ipa": "/ˈmɑkˌʌp/",
+      "pos": "noun",
+      "zh": "展示模型；樣稿",
+      "coll": "a full-scale mock-up",
+      "kind": "vocabulary",
+      "example": "Visitors walked through a full-scale mock-up of the proposed library entrance.",
+      "exampleZh": "參觀者走進了擬建圖書館入口的等比例展示模型。"
+    },
+    {
+      "en": "be read as",
+      "ipa": "/bi rɛd æz/",
+      "pos": "passive verb phrase",
+      "zh": "被解讀為；被視為",
+      "coll": "be read as an endorsement",
+      "kind": "verb phrase",
+      "example": "The committee’s silence should not be read as approval.",
+      "exampleZh": "不應將委員會的沉默解讀為同意。"
+    },
+    {
+      "en": "from a business perspective",
+      "ipa": "/frəm ə ˈbɪznəs pɚˈspɛktɪv/",
+      "pos": "prepositional phrase",
+      "zh": "從商業角度來看",
+      "coll": "evaluate a proposal from a business perspective",
+      "kind": "prepositional phrase",
+      "example": "From a business perspective, the shorter lease gives the retailer more flexibility.",
+      "exampleZh": "從商業角度來看，較短的租期讓這家零售商更有彈性。"
+    },
+    {
+      "en": "statement of intent",
+      "ipa": "/ˈsteɪtmənt əv ɪnˈtɛnt/",
+      "pos": "noun phrase",
+      "zh": "意向聲明",
+      "coll": "issue a statement of intent",
+      "kind": "vocabulary",
+      "example": "The two museums issued a statement of intent but had not agreed on a budget.",
+      "exampleZh": "兩家博物館發布了意向聲明，但尚未就預算達成共識。"
+    },
+    {
+      "en": "on its own",
+      "ipa": "/ɑn ɪts oʊn/",
+      "pos": "prepositional phrase",
+      "zh": "單憑其本身；單獨來看",
+      "coll": "insufficient on its own",
+      "kind": "prepositional phrase",
+      "example": "The survey, on its own, cannot explain why customers canceled their subscriptions.",
+      "exampleZh": "光憑這份調查，無法解釋顧客為何取消訂閱。"
+    }
+  ],
+  "day": 12,
+  "title": "V-BAT and Vertical Takeoff",
+  "category": "Drones",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
