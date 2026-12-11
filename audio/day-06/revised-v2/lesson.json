@@ -1,0 +1,129 @@
+{
+  "source": "Shield",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Does Your Simulation Capture the World Your Mission Requires?",
+  "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Writing in Shield’s simulation series, Randall Toth argued that agreement across simulated sensor views does not demonstrate that those views are accurate. Several views can inherit the same error from a shared model, he wrote, allowing them to agree even when they misrepresent what the actual equipment would show.",
+    "Toth illustrated the problem with a night-flight exercise. A building can be in the right place in the simulation yet look different when viewed through a simulated sensor rather than through the real equipment. If the simulator supplies a visual cue that the real sensor would not provide, repeated practice can teach crews to rely on that cue.",
+    "Toth called for checking both the underlying data and the resulting sensor views under the conditions the exercise is intended to represent. His example distinguished between placing an object correctly in the simulated environment and reproducing how that same object would appear through a sensor.",
+    "He also described how an after-action review can help distinguish between a cue a trainee missed and one the simulator failed to reproduce. In the first case, the cue was present during the exercise but went unnoticed; in the second, the trainee never had that cue to begin with."
+  ],
+  "articleZh": [
+    "蘭德爾・托思在 Shield 的模擬系列文章中指出，模擬感測器的多個畫面即使彼此一致，也不足以證明這些畫面準確。他寫道，多個畫面可能沿用同一套模型的錯誤，因此即使未能如實呈現實際設備會顯示的內容，仍可能彼此吻合。",
+    "托思以夜間飛行演練說明這個問題。一棟建築物在模擬環境中的位置可能正確，但透過模擬感測器看到的樣子，卻可能與透過實際設備看到的不同。如果模擬器提供了實際感測器不會顯示的視覺線索，反覆練習可能讓機組人員養成依賴該線索的習慣。",
+    "托思主張，應在演練旨在呈現的條件下，同時檢查底層資料和由此產生的感測器畫面。他以這個例子區分了兩件事：在模擬環境中正確放置物體，以及重現同一物體透過感測器呈現的樣貌。",
+    "他也說明，事後檢討有助於區分學員漏看的線索和模擬器未能重現的線索。前一種情況是線索在演練中出現了，但學員沒有注意到；後一種情況則是學員從一開始就無從看到該線索。"
+  ],
+  "takeaways": [
+    "Simulated sensor views can agree because they share the same model error.",
+    "Repeated practice can teach crews to rely on cues that real equipment would not provide.",
+    "Toth recommended checking both the underlying data and the sensor views under the intended exercise conditions.",
+    "An after-action review can help distinguish a missed cue from a cue the simulator failed to reproduce."
+  ],
+  "terms": [
+    {
+      "en": "inherit",
+      "ipa": "/ɪnˈherɪt/",
+      "pos": "verb",
+      "zh": "沿用；承襲",
+      "coll": "inherit an error",
+      "kind": "Vocabulary",
+      "example": "The revised forecast may inherit an error from the original spreadsheet.",
+      "exampleZh": "修訂後的預測可能沿用原始試算表中的錯誤。"
+    },
+    {
+      "en": "misrepresent",
+      "ipa": "/ˌmɪsˌreprɪˈzent/",
+      "pos": "verb",
+      "zh": "不實呈現；使人誤解",
+      "coll": "misrepresent the findings",
+      "kind": "Vocabulary",
+      "example": "A chart can misrepresent the findings if its scale exaggerates small differences.",
+      "exampleZh": "如果圖表的刻度誇大了細微差異，就可能使人誤解研究結果。"
+    },
+    {
+      "en": "visual cue",
+      "ipa": "/ˈvɪʒuəl kjuː/",
+      "pos": "noun phrase",
+      "zh": "視覺線索",
+      "coll": "provide a visual cue",
+      "kind": "Vocabulary",
+      "example": "The shaded border provides a visual cue that the form is read-only.",
+      "exampleZh": "陰影邊框提供了視覺線索，表示這份表單僅供讀取。"
+    },
+    {
+      "en": "rely on",
+      "ipa": "/rɪˈlaɪ ɑn/",
+      "pos": "prepositional verb",
+      "zh": "依賴；仰賴",
+      "coll": "rely on historical records",
+      "kind": "Verb phrase",
+      "example": "The auditors rely on historical records to trace changes in expenditure.",
+      "exampleZh": "稽核人員仰賴歷史紀錄來追查支出變化。"
+    },
+    {
+      "en": "called for",
+      "ipa": "/kɔld fɔr/",
+      "pos": "phrasal verb, past tense",
+      "zh": "呼籲；主張",
+      "coll": "call for an independent review",
+      "kind": "Verb phrase",
+      "example": "The committee called for an independent review of the procurement process.",
+      "exampleZh": "委員會呼籲對採購流程進行獨立審查。"
+    },
+    {
+      "en": "underlying data",
+      "ipa": "/ˌʌndɚˈlaɪɪŋ ˈdeɪtə/",
+      "pos": "noun phrase",
+      "zh": "底層資料；作為依據的資料",
+      "coll": "verify the underlying data",
+      "kind": "Vocabulary",
+      "example": "The analysts verified the underlying data before publishing the index.",
+      "exampleZh": "分析人員在公布指數前，先核對了作為依據的資料。"
+    },
+    {
+      "en": "under the conditions",
+      "ipa": "/ˈʌndɚ ðə kənˈdɪʃənz/",
+      "pos": "prepositional phrase",
+      "zh": "在這些條件下",
+      "coll": "under the conditions specified",
+      "kind": "Prepositional phrase",
+      "example": "The warranty applies only under the conditions specified in the contract.",
+      "exampleZh": "保固僅在合約所列的條件下適用。"
+    },
+    {
+      "en": "after-action review",
+      "ipa": "/ˌæftɚ ˈækʃən rɪˈvjuː/",
+      "pos": "noun phrase",
+      "zh": "事後檢討；行動後檢討",
+      "coll": "conduct an after-action review",
+      "kind": "Vocabulary",
+      "example": "The organizers conducted an after-action review of the conference registration process.",
+      "exampleZh": "主辦單位對會議的報到流程進行了事後檢討。"
+    },
+    {
+      "en": "distinguish between",
+      "ipa": "/dɪˈstɪŋɡwɪʃ bɪˈtwiːn/",
+      "pos": "prepositional verb",
+      "zh": "區分；辨別",
+      "coll": "distinguish between fixed and variable costs",
+      "kind": "Verb phrase",
+      "example": "The report distinguishes between a temporary shortfall and a structural deficit.",
+      "exampleZh": "該報告區分了暫時性的資金缺口與結構性赤字。"
+    }
+  ],
+  "day": 6,
+  "title": "Hivemind, Simulation and Testing",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+      "title": "Does Your Simulation Capture the World Your Mission Requires? – Shield"
+    }
+  ],
+  "audioReady": true
+}
