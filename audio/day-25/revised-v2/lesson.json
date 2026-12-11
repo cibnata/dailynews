@@ -1,0 +1,139 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-09-24",
+  "sourceHeadline": "A New Tempo for Defense Software",
+  "url": "https://shield.ai/a-new-tempo-for-defense-software",
+  "sourceLevel": "Estimated CEFR C1–C2",
+  "article": [
+    "Shield AI’s Hivemind software was ready for flight in January 2026 and piloted the YFQ-44A on three test flights in March as part of the U.S. Air Force’s Collaborative Combat Aircraft program. The flights totaled more than four hours, according to Tim Fuhrman, Shield AI’s senior director of strategic systems.",
+    "Shield AI said the flights exceeded the government’s initial objectives and that the aircraft’s performance was in line with predictions from the company’s digital models.",
+    "Fuhrman said software delivery had shortened from months to days, but integration, testing and approval still needed a repeatable process. He called for testing to begin earlier, for more capacity to conduct tests in the lab and elsewhere, and for improvements to test infrastructure.",
+    "For each software release, Fuhrman argued that evidence drawn from simulations, lab tests and flights should help reviewers focus on what had changed. He said that approach would allow reviewers to concentrate on the changes in each update without easing scrutiny of safety or airworthiness."
+  ],
+  "articleZh": [
+    "Shield AI 的 Hivemind 軟體於 2026 年 1 月已可投入飛行，並於 3 月操控 YFQ-44A 完成三次試飛，這些試飛是美國空軍「協同作戰飛機」計畫的一環。Shield AI 策略系統資深總監提姆・富爾曼表示，三次試飛的總時數超過四小時。",
+    "Shield AI 表示，試飛成果超出政府最初設定的目標，飛機的表現也與該公司數位模型的預測一致。",
+    "富爾曼表示，軟體交付所需時間已從數月縮短到數天，但整合、測試和審批仍需要一套可反覆執行的流程。他呼籲提早展開測試、擴充實驗室及其他測試環境的測試量能，並改善測試基礎設施。",
+    "富爾曼主張，每次發布新版軟體時，來自模擬、實驗室測試和飛行的證據應能幫助審查人員聚焦於變更之處。他表示，這種做法能讓審查人員專注於每次更新的改動，同時不放寬對安全性或適航性的審查。"
+  ],
+  "takeaways": [
+    "Hivemind piloted three YFQ-44A test flights in March 2026, totaling more than four hours.",
+    "Shield AI said the flights surpassed the government’s initial objectives and matched its digital models’ predictions.",
+    "Fuhrman said software delivery had shortened from months to days and called for a repeatable process for integration, testing and approval.",
+    "He advocated earlier testing, greater test capacity and using evidence to focus reviews on changes without easing safety or airworthiness scrutiny."
+  ],
+  "terms": [
+    {
+      "en": "as part of",
+      "ipa": "/æz ˈpɑɹt əv/",
+      "pos": "prepositional phrase",
+      "zh": "作為……的一環",
+      "coll": "as part of a scheduled review",
+      "kind": "prepositional phrase",
+      "example": "The auditor interviewed department heads as part of a scheduled review.",
+      "exampleZh": "稽核人員訪談了各部門主管，作為例行審查的一環。"
+    },
+    {
+      "en": "exceeded",
+      "ipa": "/ɪkˈsiːdɪd/",
+      "pos": "transitive verb (past tense)",
+      "zh": "超過；超出",
+      "coll": "exceeded the annual target",
+      "kind": "vocabulary",
+      "example": "Library membership exceeded the annual target by September.",
+      "exampleZh": "截至九月，圖書館會員人數已超過年度目標。"
+    },
+    {
+      "en": "in line with",
+      "ipa": "/ɪn ˈlaɪn wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "與……一致；符合",
+      "coll": "in line with projections",
+      "kind": "prepositional phrase",
+      "example": "Ticket sales were in line with projections for the opening weekend.",
+      "exampleZh": "首週末的售票情況與預測一致。"
+    },
+    {
+      "en": "integration",
+      "ipa": "/ˌɪntəˈɡreɪʃən/",
+      "pos": "noun",
+      "zh": "整合",
+      "coll": "system integration",
+      "kind": "vocabulary",
+      "example": "System integration began after the two teams agreed on a common data format.",
+      "exampleZh": "兩個團隊就通用資料格式達成共識後，便開始進行系統整合。"
+    },
+    {
+      "en": "repeatable process",
+      "ipa": "/ɹɪˈpiːtəbəl ˈpɹɑːsɛs/",
+      "pos": "noun phrase",
+      "zh": "可反覆執行的流程",
+      "coll": "establish a repeatable process",
+      "kind": "vocabulary",
+      "example": "The finance team established a repeatable process for checking invoices.",
+      "exampleZh": "財務團隊建立了一套可反覆執行的發票查核流程。"
+    },
+    {
+      "en": "called for",
+      "ipa": "/ˈkɔl d fɔɹ/",
+      "pos": "phrasal verb (past tense)",
+      "zh": "呼籲；要求",
+      "coll": "called for an independent review",
+      "kind": "verb phrase",
+      "example": "The committee called for an independent review of the procurement process.",
+      "exampleZh": "委員會呼籲對採購流程進行獨立審查。"
+    },
+    {
+      "en": "infrastructure",
+      "ipa": "/ˈɪnfrəˌstrʌktʃɚ/",
+      "pos": "noun",
+      "zh": "基礎設施",
+      "coll": "upgrade aging infrastructure",
+      "kind": "vocabulary",
+      "example": "The city set aside funds to upgrade aging water infrastructure.",
+      "exampleZh": "市政府編列經費，以更新老舊的供水基礎設施。"
+    },
+    {
+      "en": "drawn from",
+      "ipa": "/ˈdɹɔn frəm/",
+      "pos": "participial verb phrase",
+      "zh": "取自；源自",
+      "coll": "evidence drawn from interviews",
+      "kind": "verb phrase",
+      "example": "The evaluation incorporated evidence drawn from interviews with frontline staff.",
+      "exampleZh": "這項評估納入了從第一線員工訪談取得的證據。"
+    },
+    {
+      "en": "scrutiny",
+      "ipa": "/ˈskruːtəni/",
+      "pos": "noun",
+      "zh": "仔細審查；嚴格審視",
+      "coll": "come under close scrutiny",
+      "kind": "vocabulary",
+      "example": "The revised budget came under close scrutiny at the board meeting.",
+      "exampleZh": "修訂後的預算在董事會會議上受到詳細審查。"
+    },
+    {
+      "en": "airworthiness",
+      "ipa": "/ˈɛɹˌwɝːðinəs/",
+      "pos": "noun",
+      "zh": "適航性",
+      "coll": "assess airworthiness",
+      "kind": "vocabulary",
+      "example": "Inspectors assessed the aircraft’s airworthiness before it returned to service.",
+      "exampleZh": "檢查人員在該機恢復營運前評估了它的適航性。"
+    }
+  ],
+  "day": 25,
+  "title": "Software Updates and Model Governance",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/a-new-tempo-for-defense-software",
+      "title": "A New Tempo for Defense Software – Shield"
+    }
+  ],
+  "audioReady": true
+}
