@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield is seeking to help South Korea build indigenous military AI capabilities by supplying software tools and training, company executive Eugene Choi told Yonhap News Agency. He spoke at the Korea International Army Defense Exhibition in Goyang, where Shield showcased its Hivemind AI software.",
+    "Under the proposal, South Korean partners would use the tools and training to develop their own AI pilots, Choi said. The partners would retain ownership of the technology they developed. Shield would provide the software tools, while the South Korean partners would develop the pilots themselves.",
+    "Choi said Hivemind could be deployed in an isolated, or air-gapped, environment. With that deployment option, customers could keep sensitive military data within their own systems, he said. They would be able to run the software without granting Shield access to the data.",
+    "Shield plans to open an office in Seoul in early 2027. The company’s proposal to help South Korea develop its own military AI capabilities comes against the backdrop of shrinking military manpower in the South and evolving threats from North Korea."
+  ],
+  "articleZh": [
+    "Shield 公司主管崔尤金（Eugene Choi）接受韓聯社採訪時表示，該公司希望透過提供軟體工具與培訓，協助南韓建立自主的軍事人工智慧能力。他是在高陽舉行的韓國國際陸軍防衛展上受訪，Shield 在展會上展示了旗下的 Hivemind 人工智慧軟體。",
+    "崔尤金表示，根據這項提案，南韓合作夥伴將運用這些工具與培訓，自行開發人工智慧飛行員，並保有所開發技術的所有權。Shield 將提供軟體工具，由南韓合作夥伴自行開發這些人工智慧飛行員。",
+    "崔尤金表示，Hivemind 可部署在隔離環境中，也就是與外部網路隔絕的環境。他說，採用這種部署方式，客戶可以將敏感軍事資料保留在自己的系統內，並在不授予 Shield 資料存取權的情況下運行這套軟體。",
+    "Shield 計畫於 2027 年初在首爾開設辦事處。該公司提出協助南韓發展自主軍事人工智慧能力的方案，背景是南韓軍事人力減少，以及北韓帶來的威脅不斷變化。"
+  ],
+  "takeaways": [
+    "Shield showcased Hivemind at a defense exhibition in Goyang.",
+    "Shield proposed providing tools and training so South Korean partners could develop and own their AI pilots.",
+    "Choi said an air-gapped deployment would let customers keep sensitive military data in their own systems without giving Shield access.",
+    "Shield plans to open a Seoul office in early 2027."
+  ],
+  "terms": [
+    {
+      "en": "indigenous",
+      "ipa": "/ɪnˈdɪdʒənəs/",
+      "pos": "adjective",
+      "zh": "本土自主發展的",
+      "coll": "indigenous technological capabilities",
+      "kind": "vocabulary",
+      "example": "The program supports the development of indigenous manufacturing capabilities.",
+      "exampleZh": "這項計畫支持本土自主製造能力的發展。"
+    },
+    {
+      "en": "showcase",
+      "ipa": "/ˈʃoʊˌkeɪs/",
+      "pos": "verb",
+      "zh": "展示；展出",
+      "coll": "showcase a prototype",
+      "kind": "vocabulary",
+      "example": "The design team showcased its prototype at an industry conference.",
+      "exampleZh": "設計團隊在一場產業研討會上展示了原型。"
+    },
+    {
+      "en": "under the proposal",
+      "ipa": "/ˈʌndɚ ðə prəˈpoʊzəl/",
+      "pos": "prepositional phrase",
+      "zh": "根據這項提案",
+      "coll": "be eligible under the proposal",
+      "kind": "prepositional phrase",
+      "example": "Under the proposal, public libraries would be eligible for additional funding.",
+      "exampleZh": "根據這項提案，公共圖書館將有資格獲得額外經費。"
+    },
+    {
+      "en": "retain ownership of",
+      "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp əv/",
+      "pos": "verb phrase",
+      "zh": "保有……的所有權",
+      "coll": "retain ownership of the original recordings",
+      "kind": "verb phrase",
+      "example": "The musicians retained ownership of the original recordings.",
+      "exampleZh": "音樂家保有原始錄音的所有權。"
+    },
+    {
+      "en": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "verb",
+      "zh": "部署；將系統投入使用",
+      "coll": "deploy a software update",
+      "kind": "vocabulary",
+      "example": "The hospital deployed a new scheduling system across its outpatient clinics.",
+      "exampleZh": "這家醫院在各門診部門部署了新的排程系統。"
+    },
+    {
+      "en": "air-gapped",
+      "ipa": "/ˈerˌɡæpt/",
+      "pos": "adjective",
+      "zh": "與外部網路隔絕的",
+      "coll": "an air-gapped workstation",
+      "kind": "vocabulary",
+      "example": "The archive stores its preservation copies on an air-gapped system.",
+      "exampleZh": "檔案館將保存用的副本存放在與外部網路隔絕的系統上。"
+    },
+    {
+      "en": "grant access to",
+      "ipa": "/ɡrænt ˈækˌsɛs tə/",
+      "pos": "verb phrase",
+      "zh": "授予……的存取權",
+      "coll": "grant temporary access to a database",
+      "kind": "verb phrase",
+      "example": "The museum granted researchers access to its digital catalog.",
+      "exampleZh": "博物館授予研究人員存取其數位目錄的權限。"
+    },
+    {
+      "en": "against the backdrop of",
+      "ipa": "/əˈɡɛnst ðə ˈbækˌdrɑp əv/",
+      "pos": "prepositional phrase",
+      "zh": "在……的背景下",
+      "coll": "against the backdrop of rising costs",
+      "kind": "prepositional phrase",
+      "example": "The budget talks took place against the backdrop of rising energy costs.",
+      "exampleZh": "預算協商是在能源成本上漲的背景下進行的。"
+    },
+    {
+      "en": "manpower",
+      "ipa": "/ˈmænˌpaʊɚ/",
+      "pos": "uncountable noun",
+      "zh": "人力；兵力",
+      "coll": "a manpower shortage",
+      "kind": "vocabulary",
+      "example": "The transit agency faced a manpower shortage during the summer.",
+      "exampleZh": "公共運輸機構在夏季面臨人力短缺。"
+    }
+  ],
+  "day": 22,
+  "title": "Air-Gapped AI and Sensitive Data",
+  "category": "Cybersecurity",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
