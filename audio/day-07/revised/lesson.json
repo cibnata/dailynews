@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "In an October 22, 2026, post on Shield AI’s blog, engineering fellow Chris Barngrover argued that engineers cannot test every situation an autonomous system might encounter. His piece sets out the company’s approach to evaluating autonomous decisions; it does not report a specific incident or present an independent safety assessment.",
+    "Rather than trying to predict every decision, Barngrover argues for structured evaluation. The aim is to establish where the system behaves reliably and identify where its performance begins to degrade. That evidence can support claims about the conditions evaluated, but it does not settle how the system will respond in untested circumstances.",
+    "Barngrover also distinguishes evaluation from the safeguards needed during use. Safety limits still have to be enforced while the system is operating, and performance should be reviewed afterward. On this account, testing informs the decision about what the system can be trusted to do, but it does not replace oversight once the system is in use.",
+    "For organizations assessing such systems, the distinction matters: evidence of reliability under specified conditions is not a blanket assurance. In governance terms, a separate question remains: who sets the limits on what the system may do, and who is accountable if it fails? Barngrover’s commentary does not resolve that question."
+  ],
+  "articleZh": [
+    "在 2026 年 10 月 22 日刊登於 Shield AI 部落格的文章中，該公司工程研究員克里斯・巴恩格羅弗指出，工程師不可能測試自主系統可能遇到的每一種情況。這篇文章闡述公司評估自主決策的方法，並非針對特定事件的報導，也不是獨立的安全評估。",
+    "巴恩格羅弗主張，與其試圖預測每一項決策，不如進行系統化評估。目的是確認系統在哪些情況下表現可靠，並找出其效能從何處開始下滑。這類證據可以支持針對已評估條件的判斷，卻無法確定系統在未經測試的情況下會如何反應。",
+    "巴恩格羅弗也將評估與使用期間所需的安全防護區分開來。系統運作時仍須落實安全限制，事後也應檢視其表現。依照這個觀點，測試有助於判斷哪些任務可以放心交由系統處理，但系統一旦投入使用，測試並不能取代監督。",
+    "對評估這類系統的機構而言，這項區別很重要：系統在特定條件下表現可靠的證據，並不構成全面保證。從治理角度來看，還有一個獨立的問題：誰來界定系統可以做什麼？若系統失效，又該由誰負責？巴恩格羅弗的評論並未回答這個問題。"
+  ],
+  "takeaways": [
+    "Shield AI’s post is company commentary, not an incident report or an independent safety assessment.",
+    "Structured evaluation identifies where performance is reliable and where it begins to deteriorate.",
+    "Testing does not replace enforcing safety limits during use or reviewing performance afterward.",
+    "Who sets the limits and who answers for failures remain separate governance questions."
+  ],
+  "terms": [
+    {
+      "en": "set out",
+      "ipa": "/sɛt aʊt/",
+      "pos": "phrasal verb",
+      "zh": "闡明；列出",
+      "coll": "set out the criteria",
+      "kind": "verb phrase",
+      "example": "The tender documents set out the criteria for selecting a supplier.",
+      "exampleZh": "招標文件列出了遴選供應商的標準。"
+    },
+    {
+      "en": "structured evaluation",
+      "ipa": "/ˈstrʌktʃɚd ɪˌvæljuˈeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "系統化評估",
+      "coll": "conduct a structured evaluation",
+      "kind": "vocabulary",
+      "example": "The hospital conducted a structured evaluation before adopting the scheduling platform.",
+      "exampleZh": "醫院在採用這套排班平台前，先進行了系統化評估。"
+    },
+    {
+      "en": "degrade",
+      "ipa": "/dɪˈɡreɪd/",
+      "pos": "verb",
+      "zh": "下降；劣化",
+      "coll": "performance begins to degrade",
+      "kind": "vocabulary",
+      "example": "Forecast accuracy began to degrade when several regional data feeds went offline.",
+      "exampleZh": "數個地區的資料來源中斷後，預測準確度開始下降。"
+    },
+    {
+      "en": "distinguish from",
+      "ipa": "/dɪˈstɪŋɡwɪʃ frəm/",
+      "pos": "verb phrase",
+      "zh": "將……與……區分開來",
+      "coll": "distinguish correlation from causation",
+      "kind": "verb phrase",
+      "example": "The analysts distinguished a temporary supply shortage from a lasting shift in demand.",
+      "exampleZh": "分析師區分了短期供應短缺與需求的長期變化。"
+    },
+    {
+      "en": "safeguard",
+      "ipa": "/ˈseɪfˌɡɑrd/",
+      "pos": "noun",
+      "zh": "防護措施；保障機制",
+      "coll": "introduce additional safeguards",
+      "kind": "vocabulary",
+      "example": "The pension board introduced a safeguard requiring two approvals for large transfers.",
+      "exampleZh": "退休基金委員會新增一項防護措施，規定大額轉帳須經兩人核准。"
+    },
+    {
+      "en": "oversight",
+      "ipa": "/ˈoʊvɚˌsaɪt/",
+      "pos": "noun",
+      "zh": "監督；監管",
+      "coll": "independent oversight",
+      "kind": "vocabulary",
+      "example": "An external committee provides independent oversight of research spending.",
+      "exampleZh": "一個外部委員會對研究支出進行獨立監督。"
+    },
+    {
+      "en": "under specified conditions",
+      "ipa": "/ˈʌndɚ ˈspɛsəˌfaɪd kənˈdɪʃənz/",
+      "pos": "prepositional phrase",
+      "zh": "在明定的條件下",
+      "coll": "operate under specified conditions",
+      "kind": "prepositional phrase",
+      "example": "The warranty covers the equipment only when it is operated under specified conditions.",
+      "exampleZh": "設備只有在明定的條件下操作，才適用保固。"
+    },
+    {
+      "en": "blanket assurance",
+      "ipa": "/ˈblæŋkət əˈʃʊrəns/",
+      "pos": "noun phrase",
+      "zh": "不分情況的全面保證",
+      "coll": "give a blanket assurance",
+      "kind": "vocabulary",
+      "example": "The auditor declined to give a blanket assurance about controls at branches she had not inspected.",
+      "exampleZh": "稽核員拒絕對尚未查核的分行內控制度作出全面保證。"
+    },
+    {
+      "en": "in governance terms",
+      "ipa": "/ɪn ˈɡʌvɚnəns tɝmz/",
+      "pos": "prepositional phrase",
+      "zh": "從治理的角度來看",
+      "coll": "assess a proposal in governance terms",
+      "kind": "prepositional phrase",
+      "example": "In governance terms, merging the two committees would shift final approval to the board.",
+      "exampleZh": "從治理的角度來看，合併這兩個委員會將使最終核准權轉移至董事會。"
+    }
+  ],
+  "day": 7,
+  "title": "Why Engineers Evaluate Autonomous Decisions",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    }
+  ],
+  "audioReady": true
+}
