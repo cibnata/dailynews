@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-09",
+  "sourceHeadline": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time",
+  "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+  "sourceLevel": "C1–C2 (estimated reading difficulty)",
+  "article": [
+    "Shield reported on November 9, 2026, that its Hivemind software had coordinated multiple U.S. Air Force Collaborative Combat Aircraft in flight for the first time. The October 26 demonstration followed a separate flight on October 8, when an airborne F-22 pilot gave high-level directions to a single uncrewed aircraft.",
+    "For the October 26 flight, Air & Space Forces Magazine quoted a Shield executive as saying that a ground operator gave high-level directions and that the threat was simulated. The two flights illustrate a distinction between setting objectives and coordinating flight: the former remained a human responsibility, while the software handled the latter in the multi-aircraft demonstration.",
+    "That division of responsibility matters for oversight. A person can set an objective without necessarily being able to intervene reliably if the software behaves unexpectedly. The release does not establish how reliably a human could intervene under those circumstances, nor whether the capability was ready for operational use.",
+    "For procurement officials, the distinction has a practical consequence: evidence that aircraft can coordinate in a demonstration cannot substitute for evidence that people can retain effective oversight when the software departs from expected behavior. Further testing would be needed to assess intervention and operational readiness."
+  ],
+  "articleZh": [
+    "Shield 於 2026 年 11 月 9 日宣布，其 Hivemind 軟體首次在飛行中協調多架美國空軍的「協同作戰飛機」（CCA）。這場展示於 10 月 26 日進行；在此前另一場於 10 月 8 日進行的飛行測試中，一名駕駛 F-22 升空的飛行員向一架無人飛機下達高層次指令。",
+    "關於 10 月 26 日的飛行，《Air & Space Forces Magazine》引述一名 Shield 主管指出，當天由地面操作員下達高層次指令，飛行中面對的威脅則是模擬的。這兩次飛行凸顯了設定目標與協調飛行之間的區別：前者仍由人員負責，後者則在多機展示中由軟體處理。",
+    "這樣的分工關乎監督能否發揮作用。人員能夠設定目標，不代表軟體出現非預期行為時，人員一定能可靠地介入。這份新聞稿並未證實在這類情況下人員能多可靠地介入，也未證實這項能力是否已可投入實際運用。",
+    "對採購主管而言，這項區別有實際意義：飛機能在展示中協同行動的證據，不能取代人員在軟體行為偏離預期時仍能有效監督的證據。能否介入及是否已具備實際運用的條件，仍需進一步測試評估。"
+  ],
+  "takeaways": [
+    "Shield announced the October 26 multi-aircraft demonstration on November 9, 2026.",
+    "The October 8 flight involved directions from an airborne pilot to one uncrewed aircraft. A Shield executive said a ground operator directed the October 26 test and that the threat was simulated.",
+    "Setting objectives and coordinating flight were distinct responsibilities.",
+    "The release did not establish reliable human intervention or readiness for operational use."
+  ],
+  "terms": [
+    {
+      "en": "uncrewed",
+      "ipa": "/ʌnˈkruːd/",
+      "pos": "adjective",
+      "zh": "無人員在機上或船上的",
+      "coll": "an uncrewed research vessel",
+      "kind": "vocabulary",
+      "example": "An uncrewed research vessel collected temperature readings along the coast.",
+      "exampleZh": "一艘無人研究船沿著海岸收集溫度數據。"
+    },
+    {
+      "en": "quote someone as saying",
+      "ipa": "/kwoʊt ˈsʌmˌwʌn əz ˈseɪɪŋ/",
+      "pos": "verb phrase",
+      "zh": "引述某人的話指出",
+      "coll": "quote a spokesperson as saying",
+      "kind": "verb phrase",
+      "example": "The newspaper quoted a spokesperson as saying that the library would reopen in June.",
+      "exampleZh": "該報引述一名發言人的話指出，圖書館將於六月重新開放。"
+    },
+    {
+      "en": "oversight",
+      "ipa": "/ˈoʊvərˌsaɪt/",
+      "pos": "noun",
+      "zh": "監督；監管",
+      "coll": "independent oversight",
+      "kind": "vocabulary",
+      "example": "The funding agreement calls for independent oversight of major expenditures.",
+      "exampleZh": "這份資助協議要求由獨立單位監督重大支出。"
+    },
+    {
+      "en": "intervene",
+      "ipa": "/ˌɪntərˈviːn/",
+      "pos": "verb",
+      "zh": "介入；干預",
+      "coll": "intervene in a dispute",
+      "kind": "vocabulary",
+      "example": "The mediator intervened when the discussion turned to personal accusations.",
+      "exampleZh": "當討論演變成相互指責時，調解人介入了。"
+    },
+    {
+      "en": "under those circumstances",
+      "ipa": "/ˈʌndər ðoʊz ˈsɝkəmˌstænsɪz/",
+      "pos": "prepositional phrase",
+      "zh": "在那些情況下",
+      "coll": "proceed under those circumstances",
+      "kind": "prepositional phrase",
+      "example": "With both auditors unavailable, the committee decided not to proceed under those circumstances.",
+      "exampleZh": "兩名稽核人員都無法到場，委員會決定在這種情況下不繼續進行。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement rules",
+      "kind": "vocabulary",
+      "example": "Public procurement rules require the agency to publish its selection criteria.",
+      "exampleZh": "公共採購規則要求該機構公布評選標準。"
+    },
+    {
+      "en": "substitute for",
+      "ipa": "/ˈsʌbstəˌtuːt fɔr/",
+      "pos": "verb phrase",
+      "zh": "取代；代替",
+      "coll": "substitute for direct observation",
+      "kind": "verb phrase",
+      "example": "An attendance record cannot substitute for direct observation of how trainees perform.",
+      "exampleZh": "出席紀錄無法取代對學員實際表現的直接觀察。"
+    },
+    {
+      "en": "depart from",
+      "ipa": "/dɪˈpɑrt frəm/",
+      "pos": "verb phrase",
+      "zh": "偏離；與……不同",
+      "coll": "depart from standard practice",
+      "kind": "verb phrase",
+      "example": "The review explains why the investigators departed from standard practice.",
+      "exampleZh": "這份審查報告說明了調查人員為何未依循標準做法。"
+    },
+    {
+      "en": "operational readiness",
+      "ipa": "/ˌɑpəˈreɪʃənəl ˈrɛdinəs/",
+      "pos": "noun phrase",
+      "zh": "投入實際運用的準備程度",
+      "coll": "assess operational readiness",
+      "kind": "vocabulary",
+      "example": "The hospital ran a weekend drill to assess the operational readiness of its new admissions system.",
+      "exampleZh": "醫院在週末舉行演練，評估新入院系統是否已準備好投入使用。"
+    }
+  ],
+  "day": 10,
+  "title": "Autonomous Aircraft and Human Oversight",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+      "title": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time – Shield"
+    }
+  ],
+  "audioReady": true
+}
