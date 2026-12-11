@@ -1,4 +1,4 @@
-name: Revise historical English news lessons
+name: Revise historical English news-only lessons
 on:
   workflow_dispatch:
   push:
@@ -32,7 +32,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           failed=0
           for day in $(seq 1 30); do
-            dir="audio/day-$(printf '%02d' "$day")/revised"
+            dir="audio/day-$(printf '%02d' "$day")/revised-v2"
             echo "::group::Day $day"
             git pull --rebase origin main
             ok=0
