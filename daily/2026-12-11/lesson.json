@@ -161,7 +161,7 @@
       "title": "Shield signs industrial participation agreement to strengthen collaboration with Netherlands Defence Technological and Industrial Base – Shield"
     }
   ],
-  "audioReady": false,
+  "audioReady": true,
   "articleZh": [
     "Shield AI 最近與荷蘭簽署的協議，說明國際國防科技合作可以超越傳統採購的範疇。",
     "這項協議並非僅著重於採購成品，而是為荷蘭組織創造參與技術研發與產業生產的機會。在地採購及研究合作是其主要目標之一。",
@@ -176,6 +176,5 @@
   "rightsType": "excerpt_only",
   "rightsUrl": "",
   "rightsNote": "Educational adaptation of the original news release.",
-  "sourceExcerpt": "",
-  "refreshArticleAudio": true
+  "sourceExcerpt": ""
 }
