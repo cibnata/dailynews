@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Does Your Simulation Capture the World Your Mission Requires?",
+  "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "In a Shield AI blog post published on November 10, 2026, Randall Toth argues that simulated sensor views can agree with one another and still misrepresent the same real-world conditions. The piece is company commentary on how to assess simulation evidence, not a report on a Hivemind test or an independent validation study.",
+    "Toth draws a distinction between internal consistency and fidelity to the world a simulator is intended to represent. Agreement among views may show that they tell a coherent story within the simulation; it does not establish that the story is accurate. He argues for checking both the underlying data and the resulting views against the real-world conditions the simulator is meant to represent.",
+    "For evaluators, the implication is that the weight given to simulation results should depend on the realism of the scenarios as well as their coverage. A review can spell out which conditions the scenarios represent and which remain untested. That distinction matters when a result from one set of scenarios is cited in support of a broader claim.",
+    "A related governance question is what real-world evidence would justify extrapolating beyond the simulator. Toth’s commentary provides a rationale for asking for that evidence; it does not establish how far any particular Hivemind result can be generalized."
+  ],
+  "articleZh": [
+    "蘭德爾・托特在 Shield AI 於 2026 年 11 月 10 日發布的部落格文章中指出，模擬產生的感測器畫面即使彼此吻合，仍可能以同樣的方式錯誤呈現現實條件。這是公司針對如何評估模擬證據發表的評論，並非 Hivemind 的測試報告，也不是獨立驗證研究。",
+    "托特區分了模擬的內部一致性，以及模擬是否忠實反映它要呈現的現實。各個畫面相互吻合，或許表示它們在模擬中呈現的情況前後一致，卻不能證明這些情況符合現實。他主張，應將底層資料與據此產生的畫面，一併對照模擬器所要呈現的真實條件。",
+    "對評估者而言，這意味著應根據情境的逼真程度和涵蓋範圍，決定給予模擬結果多少權重。審查時可以明確列出情境涵蓋了哪些條件，以及哪些條件尚未測試。當某一組情境得出的結果被用來支持範圍更廣的主張時，這項區分尤其重要。",
+    "另一個相關的治理問題是：需要哪些現實證據，才能合理地將模擬結論外推到模擬器之外？托特的評論說明了為何應要求這類證據，但並未證明任何一項 Hivemind 結果可以推廣到何種程度。"
+  ],
+  "takeaways": [
+    "Simulated sensor views can agree while misrepresenting reality in the same way.",
+    "Toth recommends checking both the underlying data and the resulting views against the conditions they are meant to represent.",
+    "Evaluators should distinguish scenario coverage from realism and identify what remains untested.",
+    "The post is company commentary, not evidence that any particular Hivemind result generalizes beyond the simulator."
+  ],
+  "terms": [
+    {
+      "en": "misrepresent",
+      "ipa": "/ˌmɪsˌrɛprɪˈzɛnt/",
+      "pos": "verb",
+      "zh": "不實呈現；使人誤解",
+      "coll": "misrepresent the findings",
+      "kind": "vocabulary",
+      "example": "A headline can misrepresent the findings even when the figures it quotes are correct.",
+      "exampleZh": "即使引用的數字正確，標題仍可能讓讀者誤解研究結果。"
+    },
+    {
+      "en": "internal consistency",
+      "ipa": "/ɪnˈtɝnəl kənˈsɪstənsi/",
+      "pos": "noun phrase",
+      "zh": "內部一致性",
+      "coll": "assess internal consistency",
+      "kind": "vocabulary",
+      "example": "The editors assessed the report’s internal consistency before verifying its claims.",
+      "exampleZh": "編輯先檢查報告是否前後一致，再查證其中的主張。"
+    },
+    {
+      "en": "fidelity",
+      "ipa": "/fɪˈdɛləti/",
+      "pos": "noun",
+      "zh": "忠實度；還原程度",
+      "coll": "fidelity to the original",
+      "kind": "vocabulary",
+      "example": "The conservator prioritized fidelity to the original over visual uniformity.",
+      "exampleZh": "修復師認為，忠實保留原作比追求視覺上的一致更重要。"
+    },
+    {
+      "en": "underlying data",
+      "ipa": "/ˌʌndɚˈlaɪɪŋ ˈdeɪtə/",
+      "pos": "noun phrase",
+      "zh": "底層資料；作為依據的資料",
+      "coll": "inspect the underlying data",
+      "kind": "vocabulary",
+      "example": "The auditors inspected the underlying data rather than relying on the dashboard summary.",
+      "exampleZh": "稽核人員檢查了底層資料，而不是只依賴儀表板上的摘要。"
+    },
+    {
+      "en": "draw a distinction between",
+      "ipa": "/drɔ ə dɪˈstɪŋkʃən bɪˈtwin/",
+      "pos": "verb phrase",
+      "zh": "區分；指出兩者的差別",
+      "coll": "draw a distinction between cost and value",
+      "kind": "verb phrase",
+      "example": "The policy draws a distinction between a late filing and a false declaration.",
+      "exampleZh": "這項政策將逾期申報與不實申報區別處理。"
+    },
+    {
+      "en": "spell out",
+      "ipa": "/spɛl aʊt/",
+      "pos": "phrasal verb",
+      "zh": "明確說明；詳列",
+      "coll": "spell out the requirements",
+      "kind": "verb phrase",
+      "example": "The lease should spell out who is responsible for emergency repairs.",
+      "exampleZh": "租約應明確說明由誰負責緊急維修。"
+    },
+    {
+      "en": "in support of",
+      "ipa": "/ɪn səˈpɔrt əv/",
+      "pos": "prepositional phrase",
+      "zh": "為支持……；用以佐證……",
+      "coll": "submit evidence in support of an appeal",
+      "kind": "prepositional phrase",
+      "example": "The tenant submitted dated photographs in support of the complaint.",
+      "exampleZh": "房客提交了標有日期的照片，作為申訴的佐證。"
+    },
+    {
+      "en": "extrapolate beyond",
+      "ipa": "/ɪkˈstræpəˌleɪt bɪˈjɑnd/",
+      "pos": "verb phrase",
+      "zh": "將結論外推至……以外",
+      "coll": "extrapolate beyond the observed range",
+      "kind": "verb phrase",
+      "example": "The economists declined to extrapolate beyond the period covered by the survey.",
+      "exampleZh": "經濟學家不願將結論外推到調查涵蓋期間之外。"
+    },
+    {
+      "en": "rationale",
+      "ipa": "/ˌræʃəˈnæl/",
+      "pos": "noun",
+      "zh": "理由；理據",
+      "coll": "explain the rationale for a decision",
+      "kind": "vocabulary",
+      "example": "The board published its rationale for postponing the vote.",
+      "exampleZh": "董事會公布了延後表決的理由。"
+    }
+  ],
+  "day": 6,
+  "title": "Hivemind, Simulation and Testing",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+      "title": "Does Your Simulation Capture the World Your Mission Requires? – Shield"
+    }
+  ],
+  "audioReady": true
+}
