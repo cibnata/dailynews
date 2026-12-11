@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Does Your Simulation Capture the World Your Mission Requires?",
+  "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "In a November 10, 2026, blog post for Shield AI, Randall Toth warned that a simulator can teach trainees to rely on cues they would not encounter in the real world. He used a hypothetical training scenario to show how a system can appear convincing on its own terms while preparing people for the wrong conditions.",
+    "The problem is not necessarily a discrepancy between simulated views. Those views can be internally consistent and still reflect a shared error. Their agreement shows that they align with one another; it does not, by itself, establish that they match real-world observations.",
+    "Toth’s example illustrates how misplaced confidence could arise, not how often it does. The post does not document an actual incident or quantify the prevalence of the problem. A plausible account of how training could go wrong is not evidence that it has already done so.",
+    "For organizations assessing simulators, the distinction matters when deciding what evidence to accept. Agreement across simulated views can support a claim about consistency. By contrast, a claim about fidelity to real-world conditions calls for evidence from outside the simulation. Keeping those claims separate makes it harder to mistake a useful check for proof that the training will transfer."
+  ],
+  "articleZh": [
+    "蘭德爾・托斯在 2026 年 11 月 10 日為 Shield AI 撰寫的部落格文章中警告，模擬器可能讓受訓者學會依賴在現實中不會遇到的線索。他以一個假設的訓練情境說明：一套系統按自身的設定看來可能很有說服力，卻讓受訓者為不符合現實的條件做準備。",
+    "問題不一定在於不同模擬視圖之間有落差。這些視圖可以彼此一致，卻仍反映同一個錯誤。它們相互吻合，只能說明彼此一致；單憑這一點，無法確立它們與現實觀測相符。",
+    "托斯的例子說明的是人們可能如何產生不當的信心，而不是這種情況有多常發生。文章並未記錄實際事件，也沒有量化問題的普遍程度。合理說明訓練可能如何出錯，並不等於有證據顯示錯誤已經發生。",
+    "對評估模擬器的機構而言，這項區別會影響哪些證據可被採信。不同模擬視圖彼此吻合，可以支持一致性的主張；相較之下，若要主張模擬忠實反映現實條件，就需要模擬之外的證據。把這兩種主張分開，就比較不會把一項有用的檢查誤當成訓練成果能應用於現實的證明。"
+  ],
+  "takeaways": [
+    "A simulator can reinforce reliance on cues that are absent in reality.",
+    "Agreement among simulated views does not rule out a shared error.",
+    "Toth offers a hypothetical example, not an incident report or an estimate of frequency.",
+    "Distinguish evidence of internal consistency from evidence of real-world fidelity."
+  ],
+  "terms": [
+    {
+      "en": "rely on cues",
+      "ipa": "/rɪˈlaɪ ɑn kjuz/",
+      "pos": "verb phrase",
+      "zh": "依賴線索作判斷",
+      "coll": "rely on visual cues",
+      "kind": "verb phrase",
+      "example": "New employees often rely on cues from colleagues to judge when an issue should be escalated.",
+      "exampleZh": "新進員工經常根據同事給出的線索，判斷何時該將問題向上呈報。"
+    },
+    {
+      "en": "on its own terms",
+      "ipa": "/ɑn ɪts oʊn tɝmz/",
+      "pos": "prepositional phrase",
+      "zh": "依其自身的標準或設定",
+      "coll": "evaluate a proposal on its own terms",
+      "kind": "prepositional phrase",
+      "example": "The proposal is persuasive on its own terms, but it does not address the board’s budget constraints.",
+      "exampleZh": "這項提案按其自身的設定來看頗具說服力，卻沒有處理董事會面臨的預算限制。"
+    },
+    {
+      "en": "discrepancy",
+      "ipa": "/dɪˈskrɛpənsi/",
+      "pos": "noun",
+      "zh": "差異；不一致之處",
+      "coll": "investigate a discrepancy",
+      "kind": "vocabulary",
+      "example": "The auditor investigated a discrepancy between the invoice and the payment record.",
+      "exampleZh": "稽核人員調查了發票與付款紀錄之間的一處出入。"
+    },
+    {
+      "en": "internally consistent",
+      "ipa": "/ɪnˈtɝnəli kənˈsɪstənt/",
+      "pos": "adjective phrase",
+      "zh": "內部一致的；前後不矛盾的",
+      "coll": "an internally consistent forecast",
+      "kind": "vocabulary",
+      "example": "The forecast is internally consistent, but its assumptions about demand are still untested.",
+      "exampleZh": "這份預測前後一致，但其中對需求的假設尚未經過檢驗。"
+    },
+    {
+      "en": "misplaced confidence",
+      "ipa": "/mɪsˈpleɪst ˈkɑnfədəns/",
+      "pos": "noun phrase",
+      "zh": "缺乏充分依據的信心",
+      "coll": "create misplaced confidence",
+      "kind": "vocabulary",
+      "example": "A precise-looking figure can create misplaced confidence when the underlying data are incomplete.",
+      "exampleZh": "當基礎資料不完整時，看似精確的數字可能讓人產生不當的信心。"
+    },
+    {
+      "en": "quantify the prevalence",
+      "ipa": "/ˈkwɑntəˌfaɪ ðə ˈprɛvələns/",
+      "pos": "verb phrase",
+      "zh": "量化普遍程度",
+      "coll": "quantify the prevalence of reporting errors",
+      "kind": "verb phrase",
+      "example": "The review identified several reporting errors but did not quantify the prevalence of such errors across departments.",
+      "exampleZh": "這次審查發現了幾處通報錯誤，但並未量化這類錯誤在各部門的普遍程度。"
+    },
+    {
+      "en": "by contrast",
+      "ipa": "/baɪ ˈkɑntræst/",
+      "pos": "prepositional phrase",
+      "zh": "相較之下；形成對比的是",
+      "coll": "by contrast, the other approach",
+      "kind": "prepositional phrase",
+      "example": "The pilot measured customer interest. By contrast, the follow-up study tracked actual purchases.",
+      "exampleZh": "試行計畫衡量的是顧客興趣；相較之下，後續研究追蹤的是實際購買行為。"
+    },
+    {
+      "en": "fidelity",
+      "ipa": "/fəˈdɛləti/",
+      "pos": "noun",
+      "zh": "逼真度；忠實呈現的程度",
+      "coll": "assess fidelity to actual conditions",
+      "kind": "vocabulary",
+      "example": "Reviewers assessed the model’s fidelity to observed traffic patterns rather than the polish of its graphics.",
+      "exampleZh": "審查人員評估的是模型對實際觀測到的車流型態的還原程度，而非圖像的精緻程度。"
+    },
+    {
+      "en": "calls for",
+      "ipa": "/kɔlz fɔr/",
+      "pos": "phrasal verb",
+      "zh": "需要；有必要採取",
+      "coll": "calls for independent review",
+      "kind": "verb phrase",
+      "example": "A decision of this scale calls for independent review before the contract is signed.",
+      "exampleZh": "如此重大的決策需要在簽約前接受獨立審查。"
+    }
+  ],
+  "day": 29,
+  "title": "Communicating Technical Risk in English",
+  "category": "Business",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+      "title": "Does Your Simulation Capture the World Your Mission Requires? – Shield"
+    }
+  ],
+  "audioReady": true
+}
