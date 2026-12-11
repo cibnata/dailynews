@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield wants to help South Korea develop its own military AI capabilities and plans to open an office in Seoul in early 2027, Eugene Choi, the company’s Northeast Asia managing director and South Korea country executive, said in an interview with Yonhap News Agency.",
+    "The interview took place at the Korea International Army Defense Exhibition in Goyang, where Shield showcased its Hivemind autonomy software alongside a V-BAT drone and a mock-up of its planned X-BAT aircraft.",
+    "Choi cited South Korea’s shrinking military manpower and evolving threats from North Korea as reasons for the company’s push. He drew a distinction between an AI pilot—the software that flies an aircraft without continuous human control—and the tools used to develop it.",
+    "Under Shield’s proposal, the company would supply a toolkit and provide training so that South Korean engineers could build their own AI pilots. The Korean company or government would retain ownership of the resulting software under an arrangement Shield calls “sovereign AI.”"
+  ],
+  "articleZh": [
+    "Shield 東北亞董事總經理兼南韓區主管 Eugene Choi 接受韓聯社專訪時表示，Shield 希望協助南韓發展自主軍事人工智慧能力，並計畫於 2027 年初在首爾設立辦事處。",
+    "專訪在高陽市舉行的韓國國際陸軍防務展上進行。Shield 在會場展示了 Hivemind 自主控制軟體、V-BAT 無人機，以及規劃中的 X-BAT 飛機模型。",
+    "Choi 指出，南韓軍事人力日益縮減，加上來自北韓的威脅不斷變化，是該公司推動這項計畫的原因。他區分了 AI 飛行員與開發這類軟體所用的工具：AI 飛行員是無須人類持續操控即可駕駛飛機的軟體。",
+    "依照 Shield 的提案，該公司將提供開發工具套件和培訓，讓南韓工程師能自行開發 AI 飛行員。開發完成的軟體將由韓方企業或政府保有所有權；Shield 將這種安排稱為「主權 AI」。"
+  ],
+  "takeaways": [
+    "Shield plans to open a Seoul office in early 2027.",
+    "Shield showcased its Hivemind software, a V-BAT drone and an X-BAT mock-up in Goyang.",
+    "Choi linked the initiative to shrinking South Korean military manpower and evolving threats from North Korea.",
+    "Shield’s proposal pairs development tools and training with Korean ownership of the resulting software."
+  ],
+  "terms": [
+    {
+      "en": "capabilities",
+      "ipa": "/ˌkeɪpəˈbɪlətiz/",
+      "pos": "plural noun",
+      "zh": "能力；具備的技術或功能",
+      "coll": "expand technical capabilities",
+      "kind": "vocabulary",
+      "example": "The grant helped the archive expand its digital preservation capabilities.",
+      "exampleZh": "這筆補助協助檔案館提升數位保存能力。"
+    },
+    {
+      "en": "showcased",
+      "ipa": "/ˈʃoʊˌkeɪst/",
+      "pos": "past-tense verb",
+      "zh": "展示；特別呈現",
+      "coll": "showcase a prototype",
+      "kind": "vocabulary",
+      "example": "The design studio showcased a prototype at the trade fair.",
+      "exampleZh": "該設計工作室在商展上展示了原型。"
+    },
+    {
+      "en": "alongside",
+      "ipa": "/əˌlɔŋˈsaɪd/",
+      "pos": "preposition",
+      "zh": "與……一起；在……旁邊",
+      "coll": "display something alongside earlier designs",
+      "kind": "vocabulary",
+      "example": "The museum displayed the original sketches alongside the finished paintings.",
+      "exampleZh": "博物館將原始草圖與完成的畫作一同展出。"
+    },
+    {
+      "en": "mock-up",
+      "ipa": "/ˈmɑkˌʌp/",
+      "pos": "countable noun",
+      "zh": "模型；模擬樣品",
+      "coll": "a full-scale mock-up",
+      "kind": "vocabulary",
+      "example": "The architects built a full-scale mock-up of the library entrance.",
+      "exampleZh": "建築師製作了圖書館入口的等比例模型。"
+    },
+    {
+      "en": "cited",
+      "ipa": "/ˈsaɪtɪd/",
+      "pos": "past-tense verb",
+      "zh": "援引；列舉為理由",
+      "coll": "cite rising costs as a reason",
+      "kind": "vocabulary",
+      "example": "The board cited rising costs as a reason for postponing the renovation.",
+      "exampleZh": "董事會指出，成本上漲是延後整修的原因之一。"
+    },
+    {
+      "en": "evolving threats",
+      "ipa": "/ɪˈvɑlvɪŋ θrɛts/",
+      "pos": "noun phrase",
+      "zh": "不斷變化的威脅",
+      "coll": "respond to evolving threats",
+      "kind": "vocabulary",
+      "example": "The conservation team revised its plan in response to evolving threats to coastal habitats.",
+      "exampleZh": "保育團隊修訂計畫，以因應沿海棲地面臨的不斷變化的威脅。"
+    },
+    {
+      "en": "drew a distinction",
+      "ipa": "/dru ə dɪˈstɪŋkʃən/",
+      "pos": "verb phrase",
+      "zh": "作出區分；指出差異",
+      "coll": "draw a distinction between two approaches",
+      "kind": "verb phrase",
+      "example": "The chair drew a distinction between postponing the vote and withdrawing the proposal.",
+      "exampleZh": "主席指出，延後表決與撤回提案是兩回事。"
+    },
+    {
+      "en": "under Shield’s proposal",
+      "ipa": "/ˈʌndɚ ʃildz prəˈpoʊzəl/",
+      "pos": "prepositional phrase",
+      "zh": "依照 Shield 的提案",
+      "coll": "under the committee’s proposal",
+      "kind": "prepositional phrase",
+      "example": "Under the committee’s proposal, the market would stay open on Sundays.",
+      "exampleZh": "依照委員會的提案，市場將在星期日照常營業。"
+    },
+    {
+      "en": "retain ownership",
+      "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp/",
+      "pos": "verb phrase",
+      "zh": "保有所有權",
+      "coll": "retain ownership of the land",
+      "kind": "verb phrase",
+      "example": "The university will retain ownership of the land after leasing it to the city.",
+      "exampleZh": "大學將土地出租給市政府後，仍會保有土地所有權。"
+    }
+  ],
+  "day": 11,
+  "title": "What Is an Autonomous AI Pilot?",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
