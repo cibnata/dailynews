@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-09-28",
+  "sourceHeadline": "Shield AI and Kraken Technology Group demonstrate Hivemind-enabled autonomous maritime teaming",
+  "url": "https://shield.ai/shield-ai-and-kraken-technology-group-demonstrate-hivemind-enabled-autonomous-maritime-teaming",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield AI and Kraken Technology Group announced on September 28, 2026, that they had demonstrated Shield AI’s Hivemind autonomy software on two Kraken K3 SCOUT uncrewed surface vessels in Portsmouth, U.K. Shield AI described the event as its first maritime autonomy demonstration in the country.",
+    "According to the companies, the two vessels shared sensor data and operated as a coordinated team while humans retained decision authority. The distinction matters: coordination between vessels is not the same as delegation of decision-making authority to software.",
+    "The press release is a primary source for the companies’ account, not an independent evaluation. It offers neither test criteria nor quantitative results, and it includes no independent assessment of how human oversight worked in practice. The announcement therefore does not establish whether communications and oversight would remain reliable across different operating conditions.",
+    "From a business standpoint, the demonstration illustrates how an autonomy software supplier and a vessel manufacturer can showcase an integrated product. For prospective customers, however, evidence of integration and evidence of reliability answer different questions. The announcement describes what the partners say they achieved in Portsmouth; judging whether that performance is repeatable would require evidence beyond the release."
+  ],
+  "articleZh": [
+    "Shield AI 與 Kraken Technology Group 於 2026 年 9 月 28 日宣布，兩家公司已在英國樸茨茅斯的兩艘 Kraken K3 SCOUT 無人水面艇上展示 Shield AI 的 Hivemind 自主控制軟體。Shield AI 表示，這是該公司首次在英國進行海上自主技術展示。",
+    "據兩家公司表示，兩艘船艇共享感測器資料並協同運作，決策權仍由人員掌握。這項區別很重要：船艇之間能夠協同運作，並不等於把決策權交給軟體。",
+    "這份新聞稿是了解兩家公司如何敘述此次展示的第一手資料，而非獨立評估。稿中未公布測試標準或量化結果，也未提供關於人員監督實際如何運作的獨立評估。因此，這項公告無法證實通訊與監督在不同運作條件下是否仍能維持可靠。",
+    "從商業角度來看，這次展示說明自主控制軟體供應商與船艇製造商如何攜手展示整合後的產品。不過，對潛在客戶而言，整合成功的證據與可靠性的證據回答的是不同的問題。公告說明了雙方自述在樸茨茅斯達成的成果；要判斷同樣的表現能否重現，仍需新聞稿以外的證據。"
+  ],
+  "takeaways": [
+    "The partners reported a two-vessel Hivemind demonstration in Portsmouth, Shield AI’s first maritime autonomy demonstration in the U.K.",
+    "The companies said the vessels coordinated while humans retained decision authority.",
+    "The release documents the companies’ account but provides no test criteria, quantitative results, or independent evaluation of oversight.",
+    "A reported integration demonstration does not establish reliability across operating conditions."
+  ],
+  "terms": [
+    {
+      "en": "retain decision authority",
+      "ipa": "/rɪˈteɪn dɪˈsɪʒən əˈθɔrəti/",
+      "pos": "verb phrase",
+      "zh": "保有決策權",
+      "coll": "retain final decision authority",
+      "kind": "verb phrase",
+      "example": "The review panel retained final decision authority after the agency introduced automated scoring.",
+      "exampleZh": "該機構導入自動評分後，審查小組仍保有最終決策權。"
+    },
+    {
+      "en": "delegation",
+      "ipa": "/ˌdɛləˈɡeɪʃən/",
+      "pos": "noun",
+      "zh": "授權；權限的下放",
+      "coll": "delegation of approval authority",
+      "kind": "vocabulary",
+      "example": "The new policy limits the delegation of approval authority to regional offices.",
+      "exampleZh": "新政策限制可下放給區域辦公室的核准權限。"
+    },
+    {
+      "en": "primary source",
+      "ipa": "/ˈpraɪˌmɛri sɔrs/",
+      "pos": "noun phrase",
+      "zh": "第一手資料",
+      "coll": "consult a primary source",
+      "kind": "vocabulary",
+      "example": "The reporter consulted the signed agreement as a primary source for the merger terms.",
+      "exampleZh": "記者查閱已簽署的協議，以此作為了解合併條款的第一手資料。"
+    },
+    {
+      "en": "quantitative results",
+      "ipa": "/ˈkwɑntəˌteɪtɪv rɪˈzʌlts/",
+      "pos": "noun phrase",
+      "zh": "量化結果",
+      "coll": "publish quantitative results",
+      "kind": "vocabulary",
+      "example": "The transit agency published quantitative results on changes in average waiting times.",
+      "exampleZh": "大眾運輸主管機關公布了平均候車時間變化的量化結果。"
+    },
+    {
+      "en": "human oversight",
+      "ipa": "/ˈhjumən ˈoʊvərˌsaɪt/",
+      "pos": "noun phrase",
+      "zh": "人員監督；人工監督",
+      "coll": "require human oversight",
+      "kind": "vocabulary",
+      "example": "The hospital requires human oversight for any software recommendation that changes a patient's appointment priority.",
+      "exampleZh": "若軟體建議更改病人的看診優先順序，醫院一律要求由人員監督。"
+    },
+    {
+      "en": "in practice",
+      "ipa": "/ɪn ˈpræktɪs/",
+      "pos": "prepositional phrase",
+      "zh": "在實務上；實際運作時",
+      "coll": "work in practice",
+      "kind": "prepositional phrase",
+      "example": "The appeals process looks straightforward on paper but can take months in practice.",
+      "exampleZh": "申訴程序在文件上看似簡單，實際辦理卻可能耗時數月。"
+    },
+    {
+      "en": "from a business standpoint",
+      "ipa": "/frəm ə ˈbɪznəs ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從商業角度來看",
+      "coll": "make sense from a business standpoint",
+      "kind": "prepositional phrase",
+      "example": "From a business standpoint, extending the lease makes sense only if demand holds up.",
+      "exampleZh": "從商業角度來看，只有在需求維持穩定的情況下，續租才合理。"
+    },
+    {
+      "en": "showcase an integrated product",
+      "ipa": "/ˈʃoʊˌkeɪs ən ˈɪntəˌɡreɪtɪd ˈprɑdəkt/",
+      "pos": "verb phrase",
+      "zh": "展示整合後的產品",
+      "coll": "showcase an integrated product at a trade fair",
+      "kind": "verb phrase",
+      "example": "The suppliers will showcase an integrated product that combines invoicing and inventory management.",
+      "exampleZh": "這些供應商將展示一款整合開立發票與庫存管理功能的產品。"
+    },
+    {
+      "en": "repeatable",
+      "ipa": "/rɪˈpitəbəl/",
+      "pos": "adjective",
+      "zh": "可重複的；可重現的",
+      "coll": "repeatable results",
+      "kind": "vocabulary",
+      "example": "The auditors checked whether the reconciliation process produced repeatable results across offices.",
+      "exampleZh": "稽核人員查核各辦公室使用這套對帳流程時，能否得到可重現的結果。"
+    }
+  ],
+  "day": 18,
+  "title": "Hivemind and Maritime Technology Partnerships",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-ai-and-kraken-technology-group-demonstrate-hivemind-enabled-autonomous-maritime-teaming",
+      "title": "Shield AI and Kraken Technology Group demonstrate Hivemind-enabled autonomous maritime teaming – Shield"
+    }
+  ],
+  "audioReady": true
+}
