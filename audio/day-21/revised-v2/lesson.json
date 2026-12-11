@@ -1,0 +1,130 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield is seeking to help South Korea develop its own military artificial intelligence capabilities under a model that would leave ownership of locally developed technology with South Korean customers. Shield executive Eugene Choi outlined the proposal in an interview with Yonhap News Agency at the Korea International Army Defense Exhibition (K-DEX) in Goyang.",
+    "Under what Choi called a “sovereign AI” model, Shield would supply a software development kit and train local engineers. The South Korean company or government customer would retain ownership of the intellectual property it developed using the kit.",
+    "Choi said customers could also keep sensitive data within their own systems without granting Shield access to it.",
+    "Shield showcased its Hivemind software at the exhibition and plans to open a Seoul office in early 2027. The company is also expanding ties with Korea Aerospace Industries, LIG Defense & Aerospace, and Hyundai Rotem.",
+    "Choi described the proposal as a way for South Korea to build its own military AI capabilities without starting from scratch. He pointed to evolving threats from North Korea and a decline in South Korea’s military personnel numbers."
+  ],
+  "articleZh": [
+    "Shield 正尋求協助南韓發展自主的軍事人工智慧能力。依照這項模式，在南韓本地開發的技術將由南韓客戶保有所有權。Shield 主管 Eugene Choi 在高陽舉行的韓國國際陸軍防務展（K-DEX）上接受韓聯社專訪時，說明了這項提案。",
+    "依照 Choi 所稱的「主權 AI」模式，Shield 將提供一套軟體開發工具組，並培訓當地工程師。南韓企業或政府客戶將保有運用該工具組所開發的智慧財產權。",
+    "Choi 表示，客戶也可將敏感資料保留在自己的系統內，無須授予 Shield 存取權限。",
+    "Shield 在展會上展示了 Hivemind 軟體，並計畫於 2027 年初在首爾設立辦事處。該公司也正擴展與韓國航空宇宙產業、LIG Defense & Aerospace 及現代 Rotem 的合作關係。",
+    "Choi 表示，這項提案可讓南韓不必從零開始，就能發展自主的軍事 AI 能力。他指出，來自北韓的威脅不斷變化，而南韓的軍事人員人數正在減少。"
+  ],
+  "takeaways": [
+    "Shield proposed supplying South Korean customers with a development kit and training local engineers.",
+    "Customers would own the intellectual property they developed using the kit and could keep sensitive data in their own systems.",
+    "Shield showcased Hivemind at K-DEX, plans to open a Seoul office in early 2027, and is expanding ties with three South Korean companies."
+  ],
+  "terms": [
+    {
+      "en": "outline",
+      "ipa": "/ˈaʊtˌlaɪn/",
+      "pos": "transitive verb",
+      "zh": "概述；扼要說明",
+      "coll": "outline a proposal",
+      "kind": "vocabulary",
+      "example": "The director outlined the proposal at the staff meeting.",
+      "exampleZh": "主管在員工會議上扼要說明了這項提案。"
+    },
+    {
+      "en": "under a model",
+      "ipa": "/ˈʌndɚ ə ˈmɑdəl/",
+      "pos": "prepositional phrase",
+      "zh": "依照某種模式",
+      "coll": "operate under a shared-governance model",
+      "kind": "prepositional phrase",
+      "example": "The libraries operate under a model that lets each branch set its own hours.",
+      "exampleZh": "這些圖書館採行一套讓各分館自行決定開放時間的模式。"
+    },
+    {
+      "en": "retain ownership",
+      "ipa": "/rɪˈteɪn ˈoʊnɚˌʃɪp/",
+      "pos": "verb phrase",
+      "zh": "保有所有權",
+      "coll": "retain ownership of the original recordings",
+      "kind": "verb phrase",
+      "example": "The musicians retained ownership of the original recordings.",
+      "exampleZh": "這些音樂家保有原始錄音的所有權。"
+    },
+    {
+      "en": "intellectual property",
+      "ipa": "/ˌɪntəˈlɛktʃuəl ˈprɑpɚti/",
+      "pos": "uncountable noun",
+      "zh": "智慧財產",
+      "coll": "license intellectual property",
+      "kind": "vocabulary",
+      "example": "The designers licensed their intellectual property to a furniture manufacturer.",
+      "exampleZh": "這些設計師授權一家家具製造商使用他們的智慧財產。"
+    },
+    {
+      "en": "grant access",
+      "ipa": "/ɡrænt ˈækˌsɛs/",
+      "pos": "verb phrase",
+      "zh": "授予存取權限；准許查閱",
+      "coll": "grant access to archived records",
+      "kind": "verb phrase",
+      "example": "The archive granted researchers access to the original letters.",
+      "exampleZh": "檔案館准許研究人員查閱信件原件。"
+    },
+    {
+      "en": "showcase",
+      "ipa": "/ˈʃoʊˌkeɪs/",
+      "pos": "transitive verb",
+      "zh": "公開展示",
+      "coll": "showcase a new design",
+      "kind": "vocabulary",
+      "example": "The studio showcased its new designs at the trade fair.",
+      "exampleZh": "這間工作室在商展上展示了新設計。"
+    },
+    {
+      "en": "expand ties",
+      "ipa": "/ɪkˈspænd taɪz/",
+      "pos": "verb phrase",
+      "zh": "擴展合作關係",
+      "coll": "expand ties with regional partners",
+      "kind": "verb phrase",
+      "example": "The museum is expanding ties with regional galleries through a joint exhibition program.",
+      "exampleZh": "這家博物館正透過聯合展覽計畫擴展與地區藝廊的合作關係。"
+    },
+    {
+      "en": "from scratch",
+      "ipa": "/frəm skrætʃ/",
+      "pos": "prepositional phrase",
+      "zh": "從零開始；從頭做起",
+      "coll": "build a database from scratch",
+      "kind": "prepositional phrase",
+      "example": "Rather than replace the database, the team decided to rebuild its search tool from scratch.",
+      "exampleZh": "團隊決定不更換資料庫，而是從零開始重建搜尋工具。"
+    },
+    {
+      "en": "a decline in",
+      "ipa": "/ə dɪˈklaɪn ɪn/",
+      "pos": "noun phrase with prepositional complement",
+      "zh": "某方面的下降或減少",
+      "coll": "a decline in enrollment",
+      "kind": "noun phrase",
+      "example": "The college recorded a decline in enrollment for the second consecutive year.",
+      "exampleZh": "這所學院的註冊人數連續第二年下降。"
+    }
+  ],
+  "day": 21,
+  "title": "AI Development Kits and Local Ownership",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
