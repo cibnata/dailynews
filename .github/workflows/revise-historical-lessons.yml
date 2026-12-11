@@ -31,7 +31,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           failed=0
-          for day in $(seq 1 30); do
+          node --check scripts/revise-historical-lessons.mjs
+          for day in 9 1 2 3 4 5 6 7 8 $(seq 10 30); do
             dir="audio/day-$(printf '%02d' "$day")/revised-v2"
             echo "::group::Day $day"
             git pull --rebase origin main
