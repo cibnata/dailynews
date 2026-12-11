@@ -1,0 +1,133 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "On October 22, 2026, Shield AI published a commentary by engineering fellow Chris Barngrover on what evidence would justify trusting an autonomous aircraft to make decisions. He frames the issue through an illustrative scenario in which communications are lost. The piece is not an account of a flight incident or an independent evaluation.",
+    "Barngrover describes testing across a range of conditions and monitoring to check whether the system can stay within safety limits. He also acknowledges that testing cannot cover every possible situation. The commentary describes how the company approaches safety but does not independently establish how reliably the system performs in the field.",
+    "That distinction matters because accuracy measures whether outputs are correct, not whether performance is consistent under stated conditions. The latter is a question of reliability. Robustness poses a different question: how does performance change when those conditions vary? A single accuracy figure cannot show how much performance varies across conditions.",
+    "For reviewers, traceability means being able to link a performance claim to a specific system version, the conditions of a test and its results. Safety requires a separate judgment about what harm could occur and whether safeguards can limit it. These are criteria for evaluating evidence, not findings of the Shield AI commentary."
+  ],
+  "articleZh": [
+    "2026 年 10 月 22 日，Shield AI 刊登工程研究員克里斯・巴恩格羅弗的一篇評論，探討什麼樣的證據足以讓人信任自主飛行器自行做決策。他以通訊中斷的假設情境帶出這個問題。這篇文章並非飛行事件紀錄，也不是獨立評估。",
+    "巴恩格羅弗說明，公司在多種條件下進行測試，並透過監測確認系統能否維持在安全界限內。他也承認，測試不可能涵蓋所有情況。這篇評論說明了公司的安全做法，但並未透過獨立驗證證明系統在實際環境中的表現有多可靠。",
+    "這項區別很重要，因為準確性衡量的是輸出是否正確，而不是系統在明定條件下的表現是否一致。後者是可靠性的問題。穩健性關注的則是：當這些條件改變時，表現會如何變化？單一準確率數字無法顯示系統表現在不同條件下有多大的差異。",
+    "對審查人員而言，可追溯性意味著能將一項效能主張對應到特定系統版本、測試條件與測試結果。至於安全性，則須另外判斷可能發生哪些傷害，以及防護措施能否限制這些傷害。這些是評估證據的準則，而不是 Shield AI 這篇評論得出的結論。"
+  ],
+  "takeaways": [
+    "Shield AI used a hypothetical communications loss to discuss trust, not to report a flight incident.",
+    "The commentary describes testing and safety monitoring but offers no independent verification of field reliability.",
+    "Reliability concerns consistency under stated conditions; robustness concerns how performance changes as conditions vary.",
+    "Traceability connects claims to test evidence, while safety assessment considers potential harm and safeguards."
+  ],
+  "terms": [
+    {
+      "en": "commentary",
+      "ipa": "/ˈkɑmənˌtɛri/",
+      "pos": "noun",
+      "zh": "評論；評論文章",
+      "coll": "publish a commentary",
+      "kind": "vocabulary",
+      "example": "The journal published a commentary on the evidentiary limits of industry benchmarks.",
+      "exampleZh": "該期刊刊登了一篇評論，探討產業基準測試作為證據的局限。"
+    },
+    {
+      "en": "illustrative scenario",
+      "ipa": "/ɪˈlʌstrətɪv səˈnɛrioʊ/",
+      "pos": "noun phrase",
+      "zh": "用來說明問題的情境",
+      "coll": "present an illustrative scenario",
+      "kind": "vocabulary",
+      "example": "The audit team presented an illustrative scenario to show how a delayed update could affect billing.",
+      "exampleZh": "稽核團隊提出一個示例情境，說明更新延遲可能如何影響帳務處理。"
+    },
+    {
+      "en": "stay within",
+      "ipa": "/steɪ wɪˈðɪn/",
+      "pos": "verb phrase",
+      "zh": "維持在……範圍內；不超出",
+      "coll": "stay within regulatory limits",
+      "kind": "verb phrase",
+      "example": "The utility revised its maintenance schedule to stay within regulatory limits on service interruptions.",
+      "exampleZh": "公用事業公司調整了維修時程，以免服務中斷超出法規限制。"
+    },
+    {
+      "en": "in the field",
+      "ipa": "/ɪn ðə fild/",
+      "pos": "prepositional phrase",
+      "zh": "在實際使用環境中；在現場",
+      "coll": "evaluate performance in the field",
+      "kind": "prepositional phrase",
+      "example": "The sensors met laboratory specifications, but the contract required them to be evaluated in the field.",
+      "exampleZh": "這些感測器符合實驗室規格，但合約要求在實際使用環境中進行評估。"
+    },
+    {
+      "en": "under stated conditions",
+      "ipa": "/ˈʌndɚ ˈsteɪtɪd kənˈdɪʃənz/",
+      "pos": "prepositional phrase",
+      "zh": "在明定條件下",
+      "coll": "validate a claim under stated conditions",
+      "kind": "prepositional phrase",
+      "example": "The warranty guarantees battery life only under stated conditions.",
+      "exampleZh": "這項保固僅在明定條件下保證電池續航力。"
+    },
+    {
+      "en": "reliability",
+      "ipa": "/rɪˌlaɪəˈbɪləti/",
+      "pos": "noun",
+      "zh": "可靠性；在既定條件下維持一致表現的能力",
+      "coll": "assess long-term reliability",
+      "kind": "vocabulary",
+      "example": "The procurement team assessed long-term reliability by comparing failure rates across successive production batches.",
+      "exampleZh": "採購團隊比較各批次產品的故障率，以評估長期可靠性。"
+    },
+    {
+      "en": "robustness",
+      "ipa": "/roʊˈbʌstnəs/",
+      "pos": "noun",
+      "zh": "穩健性；在條件變動時維持表現的能力",
+      "coll": "test robustness to missing data",
+      "kind": "vocabulary",
+      "example": "The analysts tested the forecast's robustness by rerunning it with incomplete sales data.",
+      "exampleZh": "分析人員以不完整的銷售資料重新執行預測，藉此測試其穩健性。"
+    },
+    {
+      "en": "traceability",
+      "ipa": "/ˌtreɪsəˈbɪləti/",
+      "pos": "noun",
+      "zh": "可追溯性",
+      "coll": "ensure end-to-end traceability",
+      "kind": "vocabulary",
+      "example": "Linking every reported figure to its source record improved traceability during the audit.",
+      "exampleZh": "將每個申報數字與其原始紀錄相連，提高了稽核過程中的可追溯性。"
+    },
+    {
+      "en": "safeguards",
+      "ipa": "/ˈseɪfˌɡɑrdz/",
+      "pos": "plural noun",
+      "zh": "防護措施；保障機制",
+      "coll": "put safeguards in place",
+      "kind": "vocabulary",
+      "example": "The agency put safeguards in place to prevent automated notices from being sent before human review.",
+      "exampleZh": "該機構設立防護機制，避免自動通知在人工審查前發送。"
+    }
+  ],
+  "day": 19,
+  "title": "Trustworthy AI: Testing Beyond Accuracy",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf?source=download",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+    }
+  ],
+  "audioReady": true
+}
