@@ -1,0 +1,129 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield wants to provide South Korean defense companies with development tools and training so they can build their own AI pilots and retain the resulting intellectual property, executive Eugene Choi told Yonhap News Agency. The interview took place on December 9 at the Korea International Army Defense Exhibition in Goyang and was published the following day.",
+    "Shield described the proposal as “sovereign AI.” In this context, the term refers to who would own the software developed with Shield’s tools, not to the degree of independence the software would have in flight. Yonhap reported the plan as a company proposal, not as confirmation that a locally developed AI pilot had been deployed.",
+    "An autonomous AI pilot is software, not the aircraft itself. It can make some flight decisions without waiting for a person to issue each command. That does not mean it makes every decision independently: the scope of its autonomy depends on which decisions are delegated to the software and which remain under human control.",
+    "From a governance standpoint, the distinction matters because ownership alone does not establish who has the authority to make a given decision or who is accountable for it. Shield’s proposal addresses who would retain the rights to software developed with its tools; it does not, by itself, settle how decision-making authority would be allocated."
+  ],
+  "articleZh": [
+    "Shield 高階主管 Eugene Choi 接受韓聯社採訪時表示，公司希望為南韓國防企業提供開發工具與培訓，讓這些企業能自行開發 AI 飛行員，並保有所產生的智慧財產權。這場訪談於 12 月 9 日在高陽舉行的韓國國際陸軍防務展上進行，報導於隔天刊出。",
+    "Shield 將這項提案稱為「主權 AI」。在此脈絡下，這個詞指的是使用 Shield 工具開發的軟體將由誰擁有，而不是軟體在飛行中能有多大程度的獨立性。韓聯社報導的是該公司的提案，並未證實南韓本土開發的 AI 飛行員已經部署。",
+    "自主 AI 飛行員是軟體，而非飛機本身。它不必等人逐一下達指令，就能自行做出部分飛行決策。但這不代表它能獨立做出所有決策：自主權的範圍取決於哪些決策交由軟體處理，以及哪些仍由人掌控。",
+    "從治理角度來看，這項區別很重要，因為僅憑所有權，無法確定誰有權做出某項決策，或誰該為該決策負責。Shield 的提案談的是誰將保有使用其工具所開發軟體的權利；提案本身並未決定決策權將如何分配。"
+  ],
+  "takeaways": [
+    "Shield proposed tools and training that would let South Korean defense companies develop AI pilots and retain the resulting intellectual property.",
+    "Yonhap reported a proposal, not a confirmed deployment.",
+    "Autonomy concerns what software can decide on its own; Shield’s use of sovereignty concerns who owns it.",
+    "Software ownership alone does not determine decision-making authority or accountability."
+  ],
+  "terms": [
+    {
+      "en": "retain",
+      "ipa": "/rɪˈteɪn/",
+      "pos": "verb",
+      "zh": "保留；保有",
+      "coll": "retain ownership",
+      "kind": "vocabulary",
+      "example": "The publisher will retain ownership of the original illustrations.",
+      "exampleZh": "出版社將保有原始插圖的所有權。"
+    },
+    {
+      "en": "intellectual property",
+      "ipa": "/ˌɪntəˈlɛktʃuəl ˈprɑpɚti/",
+      "pos": "noun phrase",
+      "zh": "智慧財產；智慧財產權",
+      "coll": "protect intellectual property",
+      "kind": "vocabulary",
+      "example": "The agreement clarifies how each partner will protect its intellectual property.",
+      "exampleZh": "這份協議釐清各合作夥伴將如何保護自己的智慧財產。"
+    },
+    {
+      "en": "in this context",
+      "ipa": "/ɪn ðɪs ˈkɑntɛkst/",
+      "pos": "prepositional phrase",
+      "zh": "在此脈絡下；在這個情境中",
+      "coll": "be understood in this context",
+      "kind": "prepositional phrase",
+      "example": "In this context, approval means permission to begin a trial, not permission to sell the product.",
+      "exampleZh": "在此脈絡下，核准是指獲准開始試驗，而不是獲准銷售產品。"
+    },
+    {
+      "en": "deployed",
+      "ipa": "/dɪˈplɔɪd/",
+      "pos": "verb (past participle)",
+      "zh": "已部署；已投入使用",
+      "coll": "be deployed across multiple sites",
+      "kind": "vocabulary",
+      "example": "The scheduling system was deployed across three clinics after a limited trial.",
+      "exampleZh": "這套排程系統經過小規模試用後，已在三家診所上線。"
+    },
+    {
+      "en": "scope",
+      "ipa": "/skoʊp/",
+      "pos": "noun",
+      "zh": "範圍；涵蓋界線",
+      "coll": "define the scope of a review",
+      "kind": "vocabulary",
+      "example": "The board defined the scope of the review before appointing an auditor.",
+      "exampleZh": "董事會先界定審查範圍，再委任稽核人員。"
+    },
+    {
+      "en": "delegated to",
+      "ipa": "/ˈdɛləˌɡeɪtɪd tə/",
+      "pos": "verb phrase (passive participial form)",
+      "zh": "交由……處理；授權給……",
+      "coll": "routine decisions delegated to local managers",
+      "kind": "verb phrase",
+      "example": "Refund decisions below a set amount are delegated to regional managers.",
+      "exampleZh": "低於規定金額的退款決定，由區域經理負責。"
+    },
+    {
+      "en": "from a governance standpoint",
+      "ipa": "/frəm ə ˈɡʌvɚnəns ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從治理角度來看",
+      "coll": "assess a proposal from a governance standpoint",
+      "kind": "prepositional phrase",
+      "example": "From a governance standpoint, the merger agreement should specify who can approve exceptions.",
+      "exampleZh": "從治理角度來看，合併協議應明定誰有權批准例外情況。"
+    },
+    {
+      "en": "is accountable for",
+      "ipa": "/ɪz əˈkaʊntəbəl fɔr/",
+      "pos": "verb phrase (linking verb with adjective complement)",
+      "zh": "對……負責；須為……承擔責任",
+      "coll": "is accountable for the final decision",
+      "kind": "verb phrase",
+      "example": "The audit committee is accountable for ensuring that conflicts of interest are disclosed.",
+      "exampleZh": "稽核委員會有責任確保利害衝突獲得揭露。"
+    },
+    {
+      "en": "decision-making authority",
+      "ipa": "/dɪˈsɪʒən ˌmeɪkɪŋ əˈθɔrəti/",
+      "pos": "noun phrase",
+      "zh": "決策權",
+      "coll": "allocate decision-making authority",
+      "kind": "vocabulary",
+      "example": "The revised charter gives local teams decision-making authority over routine purchases.",
+      "exampleZh": "修訂後的章程賦予地方團隊日常採購的決策權。"
+    }
+  ],
+  "day": 11,
+  "title": "What Is an Autonomous AI Pilot?",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
