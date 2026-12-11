@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-10-19",
+  "sourceHeadline": "Sovereignty in Simulation",
+  "url": "https://shield.ai/sovereignty-in-simulation",
+  "sourceLevel": "C1 (estimated)",
+  "article": [
+    "Shield AI examined who controls the data used to update training simulators in an installment of its simulation series. Using a hypothetical training center, the company asked whether staff could use their own sensitive data to update a simulator without sending the data off-site or waiting for the supplier.",
+    "The company cited Aechelon’s on-site systems as an example of how customers can retain control of their data. Shield AI said the systems allow customers to restrict access to authorized users and simulators.",
+    "For joint exercises, Shield AI argued that each participating nation should decide for itself which data to share. The company said each nation should retain control of the rest while making the data it chooses to share available for the exercise.",
+    "Shield AI also called for independent verification before a simulator purchase. It said a program should establish which changes its own staff can make and validate and which still require supplier support. The distinction, the company argued, should be drawn before the program buys the simulator."
+  ],
+  "articleZh": [
+    "Shield AI 在其模擬技術系列的一篇文章中，探討用於更新訓練模擬器的資料由誰掌控。該公司以一座假想的訓練中心為例，詢問工作人員能否使用自己的敏感資料更新模擬器，而不必將資料傳往場外或等待供應商。",
+    "該公司以 Aechelon 的現場部署系統為例，說明客戶如何保有對自身資料的控制權。Shield AI 表示，這些系統可讓客戶將資料的存取權限限定於獲授權的使用者和模擬器。",
+    "對於聯合演習，Shield AI 主張，各參與國應自行決定要分享哪些資料。該公司表示，各國應將選擇分享的資料提供給演習使用，同時保有對其餘資料的控制權。",
+    "Shield AI 也主張在採購模擬器之前進行獨立驗證。該公司表示，專案團隊應釐清哪些變更可由自己的工作人員執行並驗證，哪些仍需供應商支援。該公司主張，這項區分應在專案團隊購買模擬器之前釐清。"
+  ],
+  "takeaways": [
+    "Shield AI used a hypothetical training center to examine whether staff could update a simulator without transferring sensitive data off-site or waiting for the supplier.",
+    "The company cited Aechelon’s on-site systems as an example of customer control over data access.",
+    "Shield AI argued that each nation in a joint exercise should decide what to share and retain control of the rest.",
+    "The company recommended establishing before purchase which changes staff can make and validate without supplier support."
+  ],
+  "terms": [
+    {
+      "en": "installment",
+      "ipa": "/ɪnˈstɔlmənt/",
+      "pos": "noun",
+      "zh": "系列中的一篇或一期",
+      "coll": "the latest installment of a series",
+      "kind": "vocabulary",
+      "example": "The latest installment of the series focuses on public procurement.",
+      "exampleZh": "該系列的最新一篇聚焦於公共採購。"
+    },
+    {
+      "en": "hypothetical",
+      "ipa": "/ˌhaɪpəˈθɛtɪkəl/",
+      "pos": "adjective",
+      "zh": "假設的；假想的",
+      "coll": "a hypothetical scenario",
+      "kind": "vocabulary",
+      "example": "The researchers used a hypothetical scenario to compare two policies.",
+      "exampleZh": "研究人員用一個假設情境比較兩項政策。"
+    },
+    {
+      "en": "off-site",
+      "ipa": "/ˌɔfˈsaɪt/",
+      "pos": "adverb",
+      "zh": "在場外；往場外",
+      "coll": "store records off-site",
+      "kind": "vocabulary",
+      "example": "The library stores duplicate records off-site.",
+      "exampleZh": "圖書館將紀錄副本存放在館外。"
+    },
+    {
+      "en": "retain control of",
+      "ipa": "/rɪˈteɪn kənˈtroʊl əv/",
+      "pos": "verb phrase",
+      "zh": "保有對……的控制權",
+      "coll": "retain control of project records",
+      "kind": "verb phrase",
+      "example": "The museum retained control of its digital collection after hiring a contractor.",
+      "exampleZh": "博物館聘用承包商後，仍保有對其數位館藏的控制權。"
+    },
+    {
+      "en": "restrict access to",
+      "ipa": "/rɪˈstrɪkt ˈækˌsɛs tə/",
+      "pos": "verb phrase",
+      "zh": "限制對……的存取；將存取權限限定於……",
+      "coll": "restrict access to approved staff",
+      "kind": "verb phrase",
+      "example": "The archive restricts access to personnel files.",
+      "exampleZh": "檔案室限制人事檔案的存取。"
+    },
+    {
+      "en": "for itself",
+      "ipa": "/fɔr ɪtˈsɛlf/",
+      "pos": "prepositional phrase",
+      "zh": "由自己；自行",
+      "coll": "decide for itself",
+      "kind": "prepositional phrase",
+      "example": "Each branch can decide for itself how to schedule staff training.",
+      "exampleZh": "各分部可自行決定如何安排員工訓練。"
+    },
+    {
+      "en": "called for",
+      "ipa": "/ˈkɔld fɔr/",
+      "pos": "verb phrase (past tense)",
+      "zh": "呼籲；主張",
+      "coll": "call for an external review",
+      "kind": "verb phrase",
+      "example": "The board called for an external review of its hiring procedures.",
+      "exampleZh": "董事會呼籲對聘用程序進行外部審查。"
+    },
+    {
+      "en": "independent verification",
+      "ipa": "/ˌɪndɪˈpɛndənt ˌvɛrəfəˈkeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "獨立驗證",
+      "coll": "require independent verification",
+      "kind": "noun phrase",
+      "example": "The grant application requires independent verification of the cost estimates.",
+      "exampleZh": "這項補助申請要求對成本估算進行獨立驗證。"
+    },
+    {
+      "en": "validate",
+      "ipa": "/ˈvæləˌdeɪt/",
+      "pos": "verb",
+      "zh": "驗證；確認有效性",
+      "coll": "validate test results",
+      "kind": "vocabulary",
+      "example": "The auditors used a separate set of records to validate the figures.",
+      "exampleZh": "稽核人員使用另一套紀錄來驗證這些數字。"
+    }
+  ],
+  "day": 17,
+  "title": "Simulation Sovereignty and Data Control",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/sovereignty-in-simulation",
+      "title": "Sovereignty in Simulation – Shield"
+    }
+  ],
+  "audioReady": true
+}
