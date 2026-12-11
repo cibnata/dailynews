@@ -1,0 +1,131 @@
+{
+  "source": "Shield AI",
+  "sourceDate": "2026-10-19",
+  "sourceHeadline": "Sovereignty in Simulation",
+  "url": "https://shield.ai/sovereignty-in-simulation",
+  "sourceLevel": "Estimated CEFR C1–C2",
+  "article": [
+    "In an October 19, 2026 post, Shield AI argued that customers should retain control over sensitive data used in simulators and settle key questions about supplier dependence before buying. The company made its case through an illustrative training-center scenario rather than by reporting an actual test or deployment.",
+    "Shield AI distinguishes between granting access to sensitive inputs and deciding what to disclose to partners. A customer that can restrict access within the simulator still has a separate decision to make about which information, if any, it is willing to share outside the organization.",
+    "The post also recommends spelling out before purchase which simulator updates customer staff can make and validate without the supplier. For procurement teams, this suggests that a general promise of autonomy is less useful than a clear account of what staff can do independently under the terms of the agreement.",
+    "That distinction matters when buyers assess what they can verify. Independent validation of an update is not the same as independent scrutiny of the results a simulator produces. The post addresses the former; it does not document an independent audit of results or establish who owns the outputs.",
+    "Read as procurement guidance, the post points to three questions worth keeping separate: who owns the test data, who can access the simulator, and who can independently check the results. An answer to one does not settle the others."
+  ],
+  "articleZh": [
+    "Shield AI 在 2026 年 10 月 19 日發表的文章中主張，客戶應保有對模擬器所用敏感資料的控制權，並在採購前釐清對供應商依賴程度的關鍵問題。該公司以一個假設性的訓練中心情境闡述觀點，並非報導實際測試或部署。",
+    "Shield AI 將授予敏感輸入資料的存取權，與決定向合作夥伴揭露哪些資訊，視為兩回事。即使客戶能限制模擬器內的存取，仍須另行決定是否願意與組織外部分享資訊，以及願意分享哪些資訊。",
+    "文章也建議在採購前明確列出，哪些模擬器更新可由客戶方人員在不依賴供應商的情況下自行執行與驗證。對採購團隊而言，這意味著，與其接受籠統的自主性承諾，不如弄清楚依照合約條款，人員究竟能獨立完成哪些工作。",
+    "買方在評估自己能驗證哪些事項時，這項區別很重要。獨立驗證更新，不等於獨立審查模擬器產出的結果。該文談的是前者，既未記載曾對結果進行獨立稽核，也未確立輸出資料的所有權歸屬。",
+    "若將這篇文章視為採購指南，可以從中引申出三個值得分開看待的問題：測試資料歸誰所有、誰可以存取模擬器，以及誰能獨立查核結果。回答其中一項，並不能解決其餘兩項。"
+  ],
+  "takeaways": [
+    "Shield AI illustrated its argument with a hypothetical scenario, not an actual test or deployment.",
+    "The post recommends keeping control over sensitive inputs and deciding what to share with partners.",
+    "Buyers should clarify before purchase which updates their staff can make and validate without the supplier.",
+    "Update validation is distinct from auditing results; the post documents no independent audit and does not establish output ownership."
+  ],
+  "terms": [
+    {
+      "en": "retain control over",
+      "ipa": "/rɪˈteɪn kənˈtroʊl ˈoʊvɚ/",
+      "pos": "verb phrase",
+      "zh": "保有對……的控制權",
+      "coll": "retain control over access permissions",
+      "kind": "verb phrase",
+      "example": "The university retained control over access permissions after moving its archives to a hosted platform.",
+      "exampleZh": "大學將檔案遷移至託管平台後，仍保有對存取權限的控制權。"
+    },
+    {
+      "en": "illustrative",
+      "ipa": "/ɪˈlʌstrətɪv/",
+      "pos": "adjective",
+      "zh": "用於說明的；示例性的",
+      "coll": "an illustrative scenario",
+      "kind": "vocabulary",
+      "example": "The report uses an illustrative scenario to explain how the approval policy would work.",
+      "exampleZh": "報告以一個示例情境說明審批政策將如何運作。"
+    },
+    {
+      "en": "grant access to",
+      "ipa": "/ɡrænt ˈækˌsɛs tə/",
+      "pos": "verb phrase",
+      "zh": "授予……的存取權",
+      "coll": "grant access to confidential records",
+      "kind": "verb phrase",
+      "example": "The records office grants access to confidential files only after verifying the applicant’s authorization.",
+      "exampleZh": "檔案管理部門確認申請人已獲授權後，才會授予機密檔案的存取權。"
+    },
+    {
+      "en": "disclose",
+      "ipa": "/dɪˈskloʊz/",
+      "pos": "verb",
+      "zh": "揭露；披露",
+      "coll": "disclose a conflict of interest",
+      "kind": "vocabulary",
+      "example": "Panel members must disclose any conflict of interest before reviewing bids.",
+      "exampleZh": "評審委員必須在審查投標案之前揭露任何利益衝突。"
+    },
+    {
+      "en": "spell out",
+      "ipa": "/spɛl aʊt/",
+      "pos": "phrasal verb",
+      "zh": "明確說明；逐項列明",
+      "coll": "spell out approval criteria",
+      "kind": "verb phrase",
+      "example": "The revised policy spells out the criteria for approving an exception.",
+      "exampleZh": "修訂後的政策明確列出核准例外情況的標準。"
+    },
+    {
+      "en": "autonomy",
+      "ipa": "/ɔˈtɑnəmi/",
+      "pos": "noun",
+      "zh": "自主權；自主性",
+      "coll": "operational autonomy",
+      "kind": "vocabulary",
+      "example": "Regional offices gained operational autonomy while remaining subject to the same reporting requirements.",
+      "exampleZh": "各區域辦事處取得營運自主權，但仍須遵守相同的報告規定。"
+    },
+    {
+      "en": "under the terms of",
+      "ipa": "/ˈʌndɚ ðə tɝmz əv/",
+      "pos": "prepositional phrase",
+      "zh": "依照……的條款",
+      "coll": "under the terms of the lease",
+      "kind": "prepositional phrase",
+      "example": "Under the terms of the lease, the landlord must give written notice before entering the premises.",
+      "exampleZh": "依照租約條款，房東進入租賃場所前必須發出書面通知。"
+    },
+    {
+      "en": "scrutiny",
+      "ipa": "/ˈskrutəni/",
+      "pos": "noun",
+      "zh": "仔細審查；嚴格檢視",
+      "coll": "face independent scrutiny",
+      "kind": "vocabulary",
+      "example": "The cost projections faced independent scrutiny before the board approved the expansion.",
+      "exampleZh": "董事會核准擴張計畫前，相關成本估算經過了獨立審查。"
+    },
+    {
+      "en": "the former",
+      "ipa": "/ðə ˈfɔrmɚ/",
+      "pos": "noun phrase",
+      "zh": "前者",
+      "coll": "focus on the former",
+      "kind": "vocabulary",
+      "example": "The committee considered licensing fees and renewal terms but focused on the former.",
+      "exampleZh": "委員會同時考量授權費用與續約條款，但重點放在前者。"
+    }
+  ],
+  "day": 17,
+  "title": "Simulation Sovereignty and Data Control",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/sovereignty-in-simulation",
+      "title": "Sovereignty in Simulation – Shield"
+    }
+  ],
+  "audioReady": true
+}
