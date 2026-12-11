@@ -1,0 +1,131 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-09-24",
+  "sourceHeadline": "A New Tempo for Defense Software",
+  "url": "https://shield.ai/a-new-tempo-for-defense-software",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield AI says its Hivemind software flew on three test flights in March 2026 as part of the U.S. Air Force’s Collaborative Combat Aircraft program. In a September 24 company post, Tim Fuhrman, Shield AI’s senior director of strategic systems, drew on that experience to make the case for a repeatable software release process.",
+    "Fuhrman argues that release decisions should draw on evidence from simulation, lab testing and flights while retaining safety and airworthiness reviews. The proposal does not cast those reviews as obstacles to faster updates; it treats them as part of the process that determines whether a change is ready for release.",
+    "For teams overseeing software updates, the case illustrates why traceability matters. A record that ties test results to the version under review lets reviewers distinguish evidence for that release from evidence for an earlier one. A change log can then document what has changed, while regression tests can help assess whether previously validated behavior still holds.",
+    "Those safeguards are governance implications, not practices the post verifies at Shield AI. Nor do the three flights, on their own, establish that the proposed process can sustain a faster release cadence.",
+    "The distinction matters for the Air Force as well: the post sets out a supplier’s recommendations, not an adopted service policy."
+  ],
+  "articleZh": [
+    "Shield AI 表示，旗下 Hivemind 軟體於 2026 年 3 月隨美國空軍的「協同作戰飛機」計畫執行了三次試飛。在 9 月 24 日發布的公司文章中，Shield AI 戰略系統資深總監蒂姆・富爾曼以這段經驗為依據，主張建立一套可重複執行的軟體發布流程。",
+    "富爾曼主張，發布決策應參考模擬、實驗室測試及飛行取得的證據，同時保留安全與適航審查。這項提議並未將這些審查視為加快更新的障礙，而是將它們納入判定變更是否已可發布的流程。",
+    "對負責監督軟體更新的團隊而言，這個案例說明了可追溯性的重要。若有紀錄將測試結果與送審版本連結起來，審查人員就能分辨哪些證據適用於這次發布，哪些只適用於較早的版本。變更紀錄可用來記載改了什麼，而迴歸測試則有助於評估先前驗證過的行為是否仍然成立。",
+    "這些保障措施是由案例推導出的治理考量，並非該文章證實 Shield AI 已採行的做法。僅憑三次試飛，也不足以證明所提議的流程能持續維持較快的發布頻率。",
+    "這項區別對美國空軍也很重要：該文提出的是供應商的建議，而不是空軍已採納的政策。"
+  ],
+  "takeaways": [
+    "Shield AI reports three Hivemind test flights in March 2026 under the Air Force’s Collaborative Combat Aircraft program.",
+    "Fuhrman advocates drawing on multiple sources of test evidence without dropping safety or airworthiness reviews.",
+    "Version tracking, change logs and regression testing are governance implications, not practices confirmed by the post.",
+    "The flights do not establish a sustainable release pace, and the post does not announce Air Force policy."
+  ],
+  "terms": [
+    {
+      "en": "as part of",
+      "ipa": "/æz ˈpɑɹt əv/",
+      "pos": "prepositional phrase",
+      "zh": "作為……的一環",
+      "coll": "as part of an annual audit",
+      "kind": "prepositional phrase",
+      "example": "The team reviewed access permissions as part of its annual audit.",
+      "exampleZh": "團隊將存取權限列為年度稽核的一環。"
+    },
+    {
+      "en": "make the case for",
+      "ipa": "/meɪk ðə ˈkeɪs fɔɹ/",
+      "pos": "verb phrase",
+      "zh": "提出理由以支持……",
+      "coll": "make the case for additional funding",
+      "kind": "verb phrase",
+      "example": "The director used customer feedback to make the case for a simpler billing system.",
+      "exampleZh": "主管以客戶回饋為依據，說明為何有必要簡化帳務系統。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/ˈdɹɔ ɑn/",
+      "pos": "phrasal verb",
+      "zh": "利用；參考；借助",
+      "coll": "draw on independent assessments",
+      "kind": "verb phrase",
+      "example": "The panel will draw on independent assessments before issuing its recommendation.",
+      "exampleZh": "委員會將在提出建議前參考獨立評估。"
+    },
+    {
+      "en": "airworthiness",
+      "ipa": "/ˈɛɹˌwɝðinəs/",
+      "pos": "noun",
+      "zh": "適航性",
+      "coll": "airworthiness review",
+      "kind": "vocabulary",
+      "example": "The committee requested additional documentation for the airworthiness review.",
+      "exampleZh": "委員會要求提供更多文件，以供適航審查使用。"
+    },
+    {
+      "en": "traceability",
+      "ipa": "/ˌtɹeɪsəˈbɪləti/",
+      "pos": "noun",
+      "zh": "可追溯性",
+      "coll": "ensure end-to-end traceability",
+      "kind": "vocabulary",
+      "example": "Unique identifiers improve traceability when records move between systems.",
+      "exampleZh": "紀錄在系統之間移轉時，唯一識別碼可提高可追溯性。"
+    },
+    {
+      "en": "under review",
+      "ipa": "/ˌʌndɚ ɹɪˈvju/",
+      "pos": "prepositional phrase",
+      "zh": "正在審查中",
+      "coll": "remain under review",
+      "kind": "prepositional phrase",
+      "example": "The revised contract remains under review by the legal team.",
+      "exampleZh": "修訂後的合約仍由法務團隊審查中。"
+    },
+    {
+      "en": "change log",
+      "ipa": "/ˈtʃeɪndʒ ˌlɑɡ/",
+      "pos": "noun phrase",
+      "zh": "變更紀錄",
+      "coll": "maintain a change log",
+      "kind": "vocabulary",
+      "example": "The change log records when the team revised each reporting rule.",
+      "exampleZh": "變更紀錄載明團隊修改各項報表規則的時間。"
+    },
+    {
+      "en": "regression tests",
+      "ipa": "/ɹɪˈɡɹɛʃən ˌtɛsts/",
+      "pos": "plural noun phrase",
+      "zh": "迴歸測試",
+      "coll": "run regression tests",
+      "kind": "vocabulary",
+      "example": "The team ran regression tests to check that existing reports still displayed correctly.",
+      "exampleZh": "團隊執行了迴歸測試，以確認既有報表仍能正確顯示。"
+    },
+    {
+      "en": "release cadence",
+      "ipa": "/ɹɪˈlis ˈkeɪdəns/",
+      "pos": "noun phrase",
+      "zh": "發布節奏；發布頻率",
+      "coll": "maintain a predictable release cadence",
+      "kind": "vocabulary",
+      "example": "A predictable release cadence helps customers schedule staff training.",
+      "exampleZh": "可預期的發布節奏有助於客戶安排員工訓練。"
+    }
+  ],
+  "day": 25,
+  "title": "Software Updates and Model Governance",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/a-new-tempo-for-defense-software",
+      "title": "A New Tempo for Defense Software – Shield"
+    }
+  ],
+  "audioReady": true
+}
