@@ -26,7 +26,7 @@ async function wordsFor(file){
 }
 const jobs=[];
 if(fs.existsSync('daily/index.json'))for(const d of JSON.parse(fs.readFileSync('daily/index.json','utf8'))){if(process.env.SCOPE==='today'&&d.date!==today)continue;const p='daily/'+d.date;const file=p+'/lesson.json';if(fs.existsSync(file))jobs.push([p,JSON.parse(fs.readFileSync(file,'utf8')).article])}
-if(process.env.SCOPE!=='today')for(const d of lessons){const p='audio/day-'+String(d.day).padStart(2,'0');jobs.push([p,articleParts(d)]);const f=p+'/revised/lesson.json';if(fs.existsSync(f)){const x=JSON.parse(fs.readFileSync(f,'utf8'));if(x.audioReady&&Array.isArray(x.article))jobs.push([p+'/revised',x.article])}}
+if(process.env.SCOPE!=='today')for(const d of lessons){const p='audio/day-'+String(d.day).padStart(2,'0');jobs.push([p,articleParts(d)]);for(const rev of ['revised','revised-v2']){const f=p+'/'+rev+'/lesson.json';if(fs.existsSync(f)){const x=JSON.parse(fs.readFileSync(f,'utf8'));if(x.audioReady&&Array.isArray(x.article))jobs.push([p+'/'+rev,x.article])}}}
 const expanded=jobs.filter(([dir])=>!process.env.LESSON_DIR||dir===process.env.LESSON_DIR);
 for(const [dir,parts] of expanded)for(const name of ['article-slow','article-natural']){
  const file=dir+'/'+name+'.mp3',out=dir+'/'+name+'.timing.json',wordOut=dir+'/'+name+'.words.json';
