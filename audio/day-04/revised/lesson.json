@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-09",
+  "sourceHeadline": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time",
+  "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+  "sourceLevel": "Estimated C1–C2 (advanced professional news analysis)",
+  "article": [
+    "Shield said on November 9, 2026, that its Hivemind software had, for the first time, coordinated multiple aircraft in the U.S. Air Force’s Collaborative Combat Aircraft program. In the October 26 demonstration, the aircraft flew in formation and maneuvered as a team, the company reported.",
+    "Air & Space Forces Magazine, which covered the test on the same day as Shield’s announcement, identified the aircraft as two Anduril-built FQ-44As. Citing an interview with a Shield engineer, the magazine reported that a human operator provided high-level direction. The reported coordination should not, therefore, be read as evidence that humans were absent from the decision-making process.",
+    "The significance of the demonstration lies in the distinction between flying together and merely sharing airspace. Aircraft can operate independently in the same airspace without pursuing a shared objective. Shield’s account describes coordinated autonomy: the software enabled the aircraft to act as a team rather than simply operate alongside each other.",
+    "For the Air Force, the demonstration offers a concrete but limited basis for assessing what the software can do. It shows coordinated flight in a test, not operational readiness. Nor does the operator’s reported role settle the broader governance questions of how much oversight is appropriate and where accountability should lie if the software’s actions diverge from human intent."
+  ],
+  "articleZh": [
+    "Shield 於 2026 年 11 月 9 日表示，其 Hivemind 軟體首次協調了美國空軍「協同作戰飛機」計畫中的多架飛機。該公司指出，在 10 月 26 日的飛行展示中，這些飛機以編隊飛行，並以團隊方式機動。",
+    "《Air & Space Forces Magazine》在 Shield 發布消息當天也報導了這次測試，指出參與的是兩架由 Anduril 製造的 FQ-44A。該雜誌援引對一名 Shield 工程師的訪談，報導指出，一名人類操作員負責下達較高層級的指示。因此，不能將報導中的協同行動視為人類未參與決策過程的證據。",
+    "這次展示的意義，在於區分協同飛行與僅僅共用空域。飛機可以在同一空域各自運作，而不必追求共同目標。Shield 的說法描述的是協同自主：軟體使這些飛機能以團隊方式行動，而不只是並行運作。",
+    "對美國空軍而言，這次展示為評估軟體能力提供了具體但有限的依據。它展示了測試中的協同飛行，卻不能證明已具備作戰就緒能力。報導所述的操作員角色，也無法解答更廣泛的治理問題：監督應做到什麼程度，以及軟體的行動若偏離人的意圖，責任應由誰承擔。"
+  ],
+  "takeaways": [
+    "Shield announced the October 26 flight demonstration on November 9, 2026.",
+    "Separate reporting identified two Anduril-built FQ-44As and attributed the account of human direction to a Shield engineer.",
+    "Coordinated autonomy means acting toward a shared objective, not merely operating in the same airspace.",
+    "The test did not establish operational readiness or resolve questions of oversight and accountability."
+  ],
+  "terms": [
+    {
+      "en": "in formation",
+      "ipa": "/ɪn fɔrˈmeɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "以隊形；成編隊",
+      "coll": "move in formation",
+      "kind": "prepositional phrase",
+      "example": "The dancers moved in formation across the stage.",
+      "exampleZh": "舞者以整齊的隊形穿越舞台。"
+    },
+    {
+      "en": "high-level direction",
+      "ipa": "/ˌhaɪ ˈlɛvəl dəˈrɛkʃən/",
+      "pos": "noun phrase",
+      "zh": "高層級指示；總體方針",
+      "coll": "provide high-level direction",
+      "kind": "vocabulary",
+      "example": "The board provided high-level direction but left scheduling to the project team.",
+      "exampleZh": "董事會提供了總體方針，但把時程安排交給專案團隊。"
+    },
+    {
+      "en": "be read as",
+      "ipa": "/bi rɛd æz/",
+      "pos": "verb phrase",
+      "zh": "被解讀為",
+      "coll": "be read as an endorsement",
+      "kind": "verb phrase",
+      "example": "The committee’s silence should not be read as approval of the proposal.",
+      "exampleZh": "不應將委員會的沉默解讀為對該提案的認可。"
+    },
+    {
+      "en": "lies in the distinction between",
+      "ipa": "/laɪz ɪn ðə dɪˈstɪŋkʃən bɪˈtwin/",
+      "pos": "verb phrase",
+      "zh": "關鍵在於區分……",
+      "coll": "the answer lies in the distinction between",
+      "kind": "verb phrase",
+      "example": "The answer lies in the distinction between a legal obligation and a voluntary commitment.",
+      "exampleZh": "答案的關鍵在於區分法律義務與自願承諾。"
+    },
+    {
+      "en": "operate alongside",
+      "ipa": "/ˈɑpəˌreɪt əˌlɔŋˈsaɪd/",
+      "pos": "verb phrase",
+      "zh": "與……並行運作",
+      "coll": "operate alongside an existing service",
+      "kind": "verb phrase",
+      "example": "The new booking platform will operate alongside the telephone service during the transition.",
+      "exampleZh": "在過渡期間，新的預約平台將與電話服務並行運作。"
+    },
+    {
+      "en": "operational readiness",
+      "ipa": "/ˌɑpəˈreɪʃənəl ˈrɛdinəs/",
+      "pos": "noun phrase",
+      "zh": "運作就緒程度；作戰就緒能力",
+      "coll": "assess operational readiness",
+      "kind": "vocabulary",
+      "example": "The hospital assessed operational readiness before opening the new wing.",
+      "exampleZh": "醫院在啟用新院區前評估了各項運作準備是否到位。"
+    },
+    {
+      "en": "oversight",
+      "ipa": "/ˈoʊvərˌsaɪt/",
+      "pos": "noun",
+      "zh": "監督；監管",
+      "coll": "independent oversight",
+      "kind": "vocabulary",
+      "example": "The new rules require independent oversight of how customer data is handled.",
+      "exampleZh": "新規定要求由獨立機構監督客戶資料的處理方式。"
+    },
+    {
+      "en": "accountability",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "pos": "noun",
+      "zh": "問責；對決策或行為負責的義務",
+      "coll": "ensure accountability",
+      "kind": "vocabulary",
+      "example": "Publishing the reasons for each decision helps ensure accountability.",
+      "exampleZh": "公開每項決策的理由，有助於確保相關人員承擔責任。"
+    },
+    {
+      "en": "diverge from",
+      "ipa": "/daɪˈvɝdʒ frəm/",
+      "pos": "verb phrase",
+      "zh": "偏離；與……出現分歧",
+      "coll": "diverge from expectations",
+      "kind": "verb phrase",
+      "example": "If spending patterns diverge from the forecast, the finance team will revise the budget.",
+      "exampleZh": "如果支出型態偏離預測，財務團隊將修訂預算。"
+    }
+  ],
+  "day": 4,
+  "title": "Hivemind and Coordinated Aircraft",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shields-hivemind-flies-multiple-air-force-ccas-as-a-coordinated-team-for-the-first-time",
+      "title": "Shield’s Hivemind flies multiple Air Force CCAs as a coordinated team for the first time – Shield"
+    }
+  ],
+  "audioReady": true
+}
