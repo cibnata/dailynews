@@ -1,0 +1,129 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-11-04",
+  "sourceHeadline": "We Built the First X-BAT Prototype in One Year. Now We Put it to the Test.",
+  "url": "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test",
+  "sourceLevel": "C1–C2 (estimated reading difficulty)",
+  "article": [
+    "Shield AI said it had completed its first full-scale X-BAT prototype about a year after publicly sharing the design. In a November 4, 2026, newsroom post, Armor Harris, the company’s senior vice president of aircraft engineering, said the prototype was in transit to Shield’s flight-test facility. He identified testing as the next phase.",
+    "The milestone marks a change in what Shield can point to publicly: its account now describes a completed aircraft rather than a design alone. The one-year interval, however, measures the time since the design was made public. It does not establish when engineering work began or how long the entire development effort took.",
+    "The announcement did not report a completed first flight. At the time of publication, Shield described the prototype’s transfer to the facility, not the outcome of any flight test. The post therefore documents the company’s reported progress toward testing but provides no flight-test results to substantiate a claim of operational readiness.",
+    "For industry observers, the distinction matters when weighing schedule claims. Completing a prototype closes one stage of work, but the pace of that stage is not a reliable basis for forecasting the next one. In the absence of reported test results, the announcement is more informative about what Shield says it has built than about what the aircraft has demonstrated."
+  ],
+  "articleZh": [
+    "Shield AI 表示，在公開 X-BAT 設計約一年後，公司已完成首架全尺寸原型機。該公司航空器工程資深副總裁 Armor Harris 在 2026 年 11 月 4 日發布的新聞室文章中表示，原型機正在運往 Shield 的飛行測試設施，並指出下一階段將是測試。",
+    "這項里程碑改變了 Shield 能公開說明的進展：如今，公司談的是一架已完成的原型機，而不再只是一項設計。不過，這一年的起點是設計公開之時，並不能據此確定工程工作何時開始，或整個開發過程究竟歷時多久。",
+    "這則公告並未報導原型機已完成首飛。文章發布時，Shield 說明的是原型機正在移送至測試設施，而非任何飛行測試的結果。因此，這篇文章記錄了公司所稱的測試前進展，卻未提供可佐證原型機已達到可投入運用狀態的飛測結果。",
+    "對產業觀察者而言，評估時程說法時，這項區別很重要。完成原型機代表一個工作階段告一段落，但這一階段的進度並非預測下一階段時程的可靠依據。在尚無已公布測試結果的情況下，這則公告較能說明 Shield 表示自己造出了什麼，而不是這架原型機已展現哪些能力。"
+  ],
+  "takeaways": [
+    "Shield reported completing its first full-scale X-BAT prototype about a year after publicly sharing the design.",
+    "At publication, the prototype was on its way to the flight-test facility, with testing identified as the next phase.",
+    "The post reported neither a completed first flight nor flight-test results establishing operational readiness.",
+    "The one-year interval runs from public disclosure, not necessarily from the start of development."
+  ],
+  "terms": [
+    {
+      "en": "full-scale",
+      "ipa": "/ˌfʊl ˈskeɪl/",
+      "pos": "adjective",
+      "zh": "全尺寸的；與實物等大的",
+      "coll": "a full-scale mock-up",
+      "kind": "vocabulary",
+      "example": "The architects built a full-scale mock-up of the reception desk to check whether it was accessible to wheelchair users.",
+      "exampleZh": "建築師製作了接待櫃檯的全尺寸模型，以確認輪椅使用者能否方便使用。"
+    },
+    {
+      "en": "in transit",
+      "ipa": "/ɪn ˈtrænzɪt/",
+      "pos": "prepositional phrase",
+      "zh": "在運送途中",
+      "coll": "damaged in transit",
+      "kind": "prepositional phrase",
+      "example": "Two display cases were damaged in transit and had to be replaced before the exhibition opened.",
+      "exampleZh": "兩座展示櫃在運送途中受損，必須在展覽開幕前更換。"
+    },
+    {
+      "en": "milestone",
+      "ipa": "/ˈmaɪlˌstoʊn/",
+      "pos": "noun",
+      "zh": "里程碑；重要階段性成果",
+      "coll": "reach a major milestone",
+      "kind": "vocabulary",
+      "example": "The digitization project reached a major milestone when the library made its oldest newspapers searchable online.",
+      "exampleZh": "圖書館讓館藏中年代最久遠的報紙可供線上搜尋，數位化專案因此達成一項重要里程碑。"
+    },
+    {
+      "en": "point to",
+      "ipa": "/ˈpɔɪnt tu/",
+      "pos": "verb phrase",
+      "zh": "援引；指出可作為佐證的事物",
+      "coll": "point to independent evidence",
+      "kind": "verb phrase",
+      "example": "The council could point to independent evidence that the new bus route had shortened commutes.",
+      "exampleZh": "市議會可援引獨立證據，證明新公車路線縮短了通勤時間。"
+    },
+    {
+      "en": "at the time of publication",
+      "ipa": "/æt ðə ˈtaɪm əv ˌpʌbləˈkeɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "在發布時；截至刊出當時",
+      "coll": "available at the time of publication",
+      "kind": "prepositional phrase",
+      "example": "The analysis uses only the figures available at the time of publication.",
+      "exampleZh": "這份分析僅採用發布當時可取得的數據。"
+    },
+    {
+      "en": "substantiate",
+      "ipa": "/səbˈstænʃiˌeɪt/",
+      "pos": "transitive verb",
+      "zh": "以證據佐證；證實",
+      "coll": "substantiate an allegation",
+      "kind": "vocabulary",
+      "example": "The auditors found no records to substantiate the allegation of duplicate payments.",
+      "exampleZh": "稽核人員沒有找到可佐證重複付款指控的紀錄。"
+    },
+    {
+      "en": "operational readiness",
+      "ipa": "/ˌɑpəˈreɪʃənəl ˈrɛdinəs/",
+      "pos": "noun phrase",
+      "zh": "可投入實際運用的準備狀態",
+      "coll": "assess operational readiness",
+      "kind": "vocabulary",
+      "example": "The hospital assessed the new scheduling system’s operational readiness before retiring its old software.",
+      "exampleZh": "醫院在停用舊軟體前，先評估新排程系統是否已可投入實際運作。"
+    },
+    {
+      "en": "weighing schedule claims",
+      "ipa": "/ˈweɪɪŋ ˈskɛdʒuːl kleɪmz/",
+      "pos": "verb phrase (present participle)",
+      "zh": "審慎評估有關時程的說法",
+      "coll": "weigh schedule claims against documented progress",
+      "kind": "verb phrase",
+      "example": "When weighing schedule claims from bidders, the board checked whether their proposed opening dates allowed time for inspections.",
+      "exampleZh": "董事會在評估投標方的時程說法時，查核他們提出的啟用日期是否預留了檢查時間。"
+    },
+    {
+      "en": "in the absence of",
+      "ipa": "/ɪn ði ˈæbsəns əv/",
+      "pos": "prepositional phrase",
+      "zh": "在缺乏……的情況下",
+      "coll": "in the absence of independent verification",
+      "kind": "prepositional phrase",
+      "example": "In the absence of independent verification, the editors attributed the estimate to the company.",
+      "exampleZh": "由於缺乏獨立查證，編輯明確註明該估算出自這家公司。"
+    }
+  ],
+  "day": 13,
+  "title": "X-BAT: From Prototype to Testing",
+  "category": "Industry",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test",
+      "title": "We Built the First X-BAT Prototype in One Year. Now We Put it to the Test. – Shield"
+    }
+  ],
+  "audioReady": true
+}
