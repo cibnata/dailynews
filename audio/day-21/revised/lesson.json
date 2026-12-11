@@ -1,0 +1,128 @@
+{
+  "source": "Yonhap News Agency",
+  "sourceDate": "2026-12-10",
+  "sourceHeadline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
+  "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+  "sourceLevel": "C1–C2 (estimated reading difficulty)",
+  "article": [
+    "Shield proposed supplying a software development kit and training South Korean engineers to help the country build its own military AI capabilities, Yonhap News Agency reported on December 10, 2026. Shield executive Eugene Choi outlined the approach in an interview on the sidelines of the Korea International Army Defense Exhibition in Goyang.",
+    "Choi described the proposal as a model for “sovereign AI.” Under the proposal, the South Korean organization that developed software using the kit would retain the intellectual property in that software. Yonhap’s interview described the proposed arrangement; it did not establish the terms of a signed licensing agreement.",
+    "For procurement teams, the distinction is between ownership of the software and access to the tools used to build it. The first concerns who holds rights in the finished product; the second concerns what the developer can do with the vendor’s kit, and for how long.",
+    "Continuity could hinge on contractual terms that the interview did not spell out. In particular, it did not establish what rights the South Korean developer would have to modify or maintain its software if access to the kit ended. The ownership provision addresses who would hold the intellectual property, but it does not answer that longer-term question."
+  ],
+  "articleZh": [
+    "韓聯社於 2026 年 12 月 10 日報導，Shield 提議提供一套軟體開發工具套件，並培訓南韓工程師，協助南韓建立自主的軍事人工智慧能力。Shield 高階主管 Eugene Choi 在高陽舉行的韓國國際陸軍防衛展期間，於場邊接受採訪並說明這項構想。",
+    "Choi 將這項提案形容為一種「主權 AI」模式。依照提案，使用該工具套件開發軟體的南韓機構，將保有該軟體的智慧財產權。韓聯社的專訪描述了擬議中的安排，但並未證實任何已簽署授權協議的條款。",
+    "對採購團隊而言，關鍵是區分軟體所有權與開發工具的使用權。前者涉及誰對成品享有權利；後者則涉及開發方可以如何使用供應商的工具套件，以及可以使用多久。",
+    "軟體能否持續維護，可能取決於專訪未詳述的合約條款。尤其是，如果工具套件的使用權終止，南韓開發方還有哪些權利可以修改或維護其軟體，專訪並未確認。提案中的權利歸屬安排說明了誰將持有智慧財產權，卻沒有回答這個較長遠的問題。"
+  ],
+  "takeaways": [
+    "Shield proposed providing a development kit and training while leaving ownership of the resulting software with the South Korean developer.",
+    "Yonhap reported a proposal, not the terms of a signed licensing agreement.",
+    "Owning the software does not settle what rights the developer would have to modify or maintain it after access to the kit ends."
+  ],
+  "terms": [
+    {
+      "en": "on the sidelines of",
+      "ipa": "/ɑn ðə ˈsaɪdˌlaɪnz əv/",
+      "pos": "prepositional phrase",
+      "zh": "在某活動的場邊；在正式議程之外",
+      "coll": "meet on the sidelines of a summit",
+      "kind": "prepositional phrase",
+      "example": "The regulators met on the sidelines of the conference to discuss a joint statement.",
+      "exampleZh": "監管機關代表在會議場邊會面，討論聯合聲明。"
+    },
+    {
+      "en": "under the proposal",
+      "ipa": "/ˈʌndɚ ðə prəˈpoʊzəl/",
+      "pos": "prepositional phrase",
+      "zh": "依照這項提案",
+      "coll": "qualify under the proposal",
+      "kind": "prepositional phrase",
+      "example": "Under the proposal, small clinics would have an additional year to meet the reporting requirements.",
+      "exampleZh": "依照這項提案，小型診所將多一年時間達到通報要求。"
+    },
+    {
+      "en": "retain",
+      "ipa": "/rɪˈteɪn/",
+      "pos": "verb",
+      "zh": "保留；繼續持有",
+      "coll": "retain ownership",
+      "kind": "vocabulary",
+      "example": "The publisher will retain the right to distribute the digital edition.",
+      "exampleZh": "出版商將保留發行電子版的權利。"
+    },
+    {
+      "en": "intellectual property",
+      "ipa": "/ˌɪntəˈlɛktʃuəl ˈprɑpɚti/",
+      "pos": "noun phrase",
+      "zh": "智慧財產；指權利歸屬時常譯為智慧財產權",
+      "coll": "protect intellectual property",
+      "kind": "vocabulary",
+      "example": "The partnership agreement specifies who owns the intellectual property created during the project.",
+      "exampleZh": "合作協議明訂專案期間產生的智慧財產權歸誰所有。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement rules",
+      "kind": "vocabulary",
+      "example": "The city revised its procurement rules to make bid evaluations easier to audit.",
+      "exampleZh": "市政府修訂採購規則，讓投標評選過程更容易查核。"
+    },
+    {
+      "en": "continuity",
+      "ipa": "/ˌkɑntəˈnuəti/",
+      "pos": "noun",
+      "zh": "持續性；不中斷",
+      "coll": "ensure continuity of service",
+      "kind": "vocabulary",
+      "example": "The hospital arranged temporary staffing to ensure continuity of care during the transition.",
+      "exampleZh": "醫院安排臨時人力，確保過渡期間的照護不中斷。"
+    },
+    {
+      "en": "hinge on",
+      "ipa": "/hɪndʒ ɑn/",
+      "pos": "verb phrase",
+      "zh": "取決於；以……為關鍵",
+      "coll": "hinge on regulatory approval",
+      "kind": "verb phrase",
+      "example": "The merger will hinge on whether regulators accept the companies’ proposed safeguards.",
+      "exampleZh": "合併能否完成，將取決於監管機關是否接受兩家公司提出的保障措施。"
+    },
+    {
+      "en": "contractual",
+      "ipa": "/kənˈtræktʃuəl/",
+      "pos": "adjective",
+      "zh": "合約的；由合約規定的",
+      "coll": "contractual obligations",
+      "kind": "vocabulary",
+      "example": "The audit found that the supplier had met its contractual obligations despite the delay.",
+      "exampleZh": "查核結果顯示，供應商雖然有所延誤，仍履行了合約義務。"
+    },
+    {
+      "en": "spell out",
+      "ipa": "/spɛl aʊt/",
+      "pos": "phrasal verb",
+      "zh": "明確說明；逐項列明",
+      "coll": "spell out the conditions",
+      "kind": "verb phrase",
+      "example": "The revised policy spells out when employees can appeal a decision.",
+      "exampleZh": "修訂後的政策明確說明員工在何種情況下可以對決定提出申訴。"
+    }
+  ],
+  "day": 21,
+  "title": "AI Development Kits and Local Ownership",
+  "category": "Governance",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261210002800320",
+      "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities | Yonhap News Agency"
+    }
+  ],
+  "audioReady": true
+}
