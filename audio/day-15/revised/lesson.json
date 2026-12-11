@@ -1,0 +1,135 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-10-28",
+  "sourceHeadline": "Leonardo selects Shield to further its rotary-wing autonomy development",
+  "url": "https://shield.ai/leonardo-selects-shield-to-further-its-rotary-wing-autonomy-development",
+  "sourceLevel": "Estimated CEFR C1–C2",
+  "article": [
+    "Shield announced an agreement for Leonardo to use its Hivemind software development kit to develop additional autonomy capabilities for Proteus, Leonardo’s uncrewed rotorcraft demonstrator. The release was published on October 28, 2026, according to Shield’s newsroom, although it carries a London dateline of October 29.",
+    "Under the agreement, Leonardo will use the toolkit to develop capabilities for planned integration into Proteus. Shield describes testing as one of the toolkit’s functions, but the release does not report that Hivemind was validated on the aircraft.",
+    "The announcement points to Proteus’s earlier maiden flight and credits it to Leonardo-designed autonomy. That milestone establishes that Proteus had already flown with Leonardo’s own autonomy technology; it does not establish that Hivemind contributed to the flight. Shield did not report a Hivemind flight test on Proteus.",
+    "From an industry standpoint, Leonardo’s choice shows how a manufacturer can bring in an external development tool while building on work it has already done in-house. The agreement does not, in itself, indicate that the supplier’s software will replace Leonardo’s existing autonomy technology.",
+    "The distinction matters when assessing the commercial significance of the selection. The agreement identifies a role for Shield’s toolkit in Leonardo’s development plans, but any assessment of Hivemind’s performance on Proteus would require evidence beyond what the release provides."
+  ],
+  "articleZh": [
+    "Shield 宣布與 Leonardo 達成協議，Leonardo 將使用 Shield 的 Hivemind 軟體開發套件，為自家的 Proteus 無人旋翼示範機開發額外的自主功能。Shield 新聞中心顯示，這則新聞稿於 2026 年 10 月 28 日發布，但稿首標註的發稿地與日期為倫敦、10 月 29 日。",
+    "依照協議，Leonardo 將使用這套工具開發預計整合至 Proteus 的功能。Shield 將測試列為這套工具的功能之一，但新聞稿並未指出 Hivemind 已在該機上完成驗證。",
+    "這項公告提及 Proteus 先前完成的首飛，並將首飛歸功於 Leonardo 自行設計的自主系統。這項里程碑證實，Proteus 先前已搭載 Leonardo 自家的自主技術飛行，但不能據此認定 Hivemind 參與了那次飛行。Shield 並未公布 Hivemind 在 Proteus 上進行飛行測試的消息。",
+    "從產業角度來看，Leonardo 的選擇顯示，製造商可以在延續既有內部研發成果的同時，引進外部開發工具。但協議本身並不意味著供應商的軟體將取代 Leonardo 現有的自主技術。",
+    "在評估這項選擇的商業意義時，這項區別很重要。協議說明了 Shield 的工具套件在 Leonardo 開發計畫中的角色，但要評估 Hivemind 在 Proteus 上的表現，仍需新聞稿以外的證據。"
+  ],
+  "takeaways": [
+    "Leonardo selected Hivemind to develop additional autonomy capabilities for planned integration into Proteus.",
+    "The release describes the toolkit’s testing capability, not completed validation on Proteus.",
+    "Proteus’s earlier maiden flight used Leonardo-designed autonomy; the release reports no Hivemind flight test on the aircraft.",
+    "Shield displays October 28, 2026 as the publication date, while the release carries an October 29 London dateline."
+  ],
+  "terms": [
+    {
+      "en": "demonstrator",
+      "ipa": "/ˈdɛmənˌstreɪtɚ/",
+      "pos": "noun",
+      "zh": "技術示範機；驗證用原型",
+      "coll": "technology demonstrator",
+      "kind": "vocabulary",
+      "example": "The rail company used a technology demonstrator to evaluate its new passenger information system.",
+      "exampleZh": "這家鐵路公司使用技術示範原型來評估新的旅客資訊系統。"
+    },
+    {
+      "en": "carry a dateline",
+      "ipa": "/ˈkæri ə ˈdeɪtˌlaɪn/",
+      "pos": "verb phrase",
+      "zh": "標註發稿地與日期",
+      "coll": "carry a London dateline",
+      "kind": "verb phrase",
+      "example": "The statement carries a Toronto dateline even though it was posted by the Vancouver office.",
+      "exampleZh": "這份聲明雖由溫哥華辦事處發布，稿首卻標註多倫多為發稿地。"
+    },
+    {
+      "en": "under the agreement",
+      "ipa": "/ˈʌndɚ ði əˈɡrimənt/",
+      "pos": "prepositional phrase",
+      "zh": "依照協議；根據協議條款",
+      "coll": "obligations under the agreement",
+      "kind": "prepositional phrase",
+      "example": "Under the agreement, the publisher retains the right to distribute the print edition.",
+      "exampleZh": "依照協議，出版商保留發行紙本版的權利。"
+    },
+    {
+      "en": "validate",
+      "ipa": "/ˈvæləˌdeɪt/",
+      "pos": "verb",
+      "zh": "驗證；確認符合預定要求",
+      "coll": "validate a model against independent data",
+      "kind": "vocabulary",
+      "example": "The analysts validated the forecasting model against independent sales data.",
+      "exampleZh": "分析師使用獨立的銷售資料驗證了預測模型。"
+    },
+    {
+      "en": "credit something to",
+      "ipa": "/ˈkrɛdɪt ˈsʌmθɪŋ tə/",
+      "pos": "verb phrase",
+      "zh": "將某項成果歸功於",
+      "coll": "credit the improvement to better training",
+      "kind": "verb phrase",
+      "example": "The hospital credited the decline in missed appointments to clearer reminders.",
+      "exampleZh": "院方將患者未依約就診的情況減少歸功於更清楚的提醒。"
+    },
+    {
+      "en": "milestone",
+      "ipa": "/ˈmaɪlˌstoʊn/",
+      "pos": "noun",
+      "zh": "里程碑；重要階段性成果",
+      "coll": "reach a major milestone",
+      "kind": "vocabulary",
+      "example": "The digitization project reached a major milestone when the last newspaper archive became searchable.",
+      "exampleZh": "最後一批報紙檔案開放搜尋時，數位化計畫達成了一項重要里程碑。"
+    },
+    {
+      "en": "from an industry standpoint",
+      "ipa": "/frəm ən ˈɪndəstri ˈstændˌpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從產業角度來看",
+      "coll": "view the proposal from an industry standpoint",
+      "kind": "prepositional phrase",
+      "example": "From an industry standpoint, a common reporting standard could cut compliance costs.",
+      "exampleZh": "從產業角度來看，統一的申報標準可能降低法規遵循成本。"
+    },
+    {
+      "en": "build on",
+      "ipa": "/ˈbɪld ɑn/",
+      "pos": "phrasal verb",
+      "zh": "以既有成果為基礎繼續發展",
+      "coll": "build on earlier findings",
+      "kind": "verb phrase",
+      "example": "The new survey builds on earlier findings about how commuters choose between buses and trains.",
+      "exampleZh": "這項新調查以先前關於通勤者如何在公車與火車之間做選擇的研究結果為基礎。"
+    },
+    {
+      "en": "in itself",
+      "ipa": "/ɪn ɪtˈsɛlf/",
+      "pos": "prepositional phrase",
+      "zh": "本身；就其本身而言",
+      "coll": "not sufficient in itself",
+      "kind": "prepositional phrase",
+      "example": "A rise in website traffic is not, in itself, evidence that the campaign increased sales.",
+      "exampleZh": "網站流量上升本身並不能證明這場行銷活動帶動了銷售成長。"
+    }
+  ],
+  "day": 15,
+  "title": "Rotary-Wing Autonomy with Leonardo",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/leonardo-selects-shield-to-further-its-rotary-wing-autonomy-development",
+      "title": "Leonardo selects Shield to further its rotary-wing autonomy development – Shield"
+    },
+    {
+      "url": "https://shield.ai/newsroom/?category=press-release",
+      "title": "Newsroom – Shield"
+    }
+  ],
+  "audioReady": true
+}
