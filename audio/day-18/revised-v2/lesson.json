@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-09-28",
+  "sourceHeadline": "Shield AI and Kraken Technology Group demonstrate Hivemind-enabled autonomous maritime teaming",
+  "url": "https://shield.ai/shield-ai-and-kraken-technology-group-demonstrate-hivemind-enabled-autonomous-maritime-teaming",
+  "sourceLevel": "C1 (estimated)",
+  "article": [
+    "Shield AI and Kraken Technology Group reported that two uncrewed surface vessels operated as a coordinated team during a demonstration in Portsmouth, U.K. Both vessels were Kraken K3 SCOUTs equipped with Shield AI’s Hivemind software.",
+    "The companies said the two vessels pooled sensor data to build a shared picture of their surroundings. The vessels operated under human oversight, with operators retaining decision-making authority and setting the parameters for autonomous operation.",
+    "Shield AI’s Christian Gutierrez said Hivemind was designed to ease the workload on operators. Mal Crease, Kraken’s founder and chief executive, said the software integration demonstrated the K3 SCOUT’s modularity and interoperability.",
+    "Shield AI described the Portsmouth event as its first maritime autonomy demonstration in the U.K. The company shared a video of the demonstration and said it planned further joint trials with Kraken and partners from the U.K. and NATO."
+  ],
+  "articleZh": [
+    "Shield AI 與 Kraken Technology Group 表示，兩艘無人水面艇在英國樸次茅斯的一場展示中協同運作。兩艘艇均為 Kraken K3 SCOUT，搭載 Shield AI 的 Hivemind 軟體。",
+    "兩家公司表示，兩艘艇匯集感測器資料，以建立對周遭環境的一致掌握。船艇在人員監督下運作，決策權仍由操作人員掌握，自主運作的參數也由操作人員設定。",
+    "Shield AI 的克里斯蒂安・古鐵雷斯表示，Hivemind 的設計目的是減輕操作人員的工作負擔。Kraken 創辦人兼執行長馬爾・克里斯則表示，這次軟體整合展現了 K3 SCOUT 的模組化特性與互通性。",
+    "Shield AI 表示，樸次茅斯這場活動是該公司首次在英國展示海上自主運作技術。該公司分享了展示影片，並表示計畫與 Kraken 以及英國和北約的合作夥伴進一步展開聯合試驗。"
+  ],
+  "takeaways": [
+    "Two Hivemind-equipped Kraken K3 SCOUT vessels operated as a team in Portsmouth.",
+    "The vessels shared sensor data, while human operators kept decision-making authority and set operating parameters.",
+    "Shield AI said Hivemind was designed to reduce operator workload; Kraken’s CEO highlighted the vessel’s modularity and interoperability.",
+    "Shield AI called the event its first U.K. maritime autonomy demonstration and said further joint trials were planned."
+  ],
+  "terms": [
+    {
+      "en": "uncrewed surface vessel",
+      "ipa": "/ʌnˈkrud ˈsɝfəs ˈvɛsəl/",
+      "pos": "noun phrase",
+      "zh": "無人水面艇",
+      "coll": "an uncrewed surface vessel for survey work",
+      "kind": "Vocabulary",
+      "example": "The research institute used an uncrewed surface vessel to survey a shallow lake.",
+      "exampleZh": "研究機構使用一艘無人水面艇勘測一座淺水湖。"
+    },
+    {
+      "en": "pool sensor data",
+      "ipa": "/pul ˈsɛnsɚ ˈdeɪtə/",
+      "pos": "verb phrase",
+      "zh": "匯集感測器資料",
+      "coll": "pool sensor data from multiple sites",
+      "kind": "Verb phrase",
+      "example": "The utility pools sensor data from several pumping stations to track changes in demand.",
+      "exampleZh": "公用事業公司匯集多座抽水站的感測器資料，以追蹤用水需求的變化。"
+    },
+    {
+      "en": "under human oversight",
+      "ipa": "/ˈʌndɚ ˈhjumən ˈoʊvɚˌsaɪt/",
+      "pos": "prepositional phrase",
+      "zh": "在人員監督下",
+      "coll": "operate under human oversight",
+      "kind": "Prepositional phrase",
+      "example": "The automated review system operates under human oversight.",
+      "exampleZh": "這套自動審查系統在人員監督下運作。"
+    },
+    {
+      "en": "decision-making authority",
+      "ipa": "/dɪˈsɪʒən ˌmeɪkɪŋ əˈθɔrəti/",
+      "pos": "noun phrase",
+      "zh": "決策權",
+      "coll": "retain final decision-making authority",
+      "kind": "Vocabulary",
+      "example": "The board delegated budget reviews but retained final decision-making authority.",
+      "exampleZh": "董事會將預算審查工作交由他人處理，但保留最終決策權。"
+    },
+    {
+      "en": "set the parameters",
+      "ipa": "/sɛt ðə pəˈræmətɚz/",
+      "pos": "verb phrase",
+      "zh": "設定參數；界定範圍",
+      "coll": "set the parameters for an inquiry",
+      "kind": "Verb phrase",
+      "example": "The committee set the parameters for the inquiry before interviewing witnesses.",
+      "exampleZh": "委員會在訪談證人之前先界定了調查範圍。"
+    },
+    {
+      "en": "ease the workload",
+      "ipa": "/iz ðə ˈwɝkˌloʊd/",
+      "pos": "verb phrase",
+      "zh": "減輕工作負擔",
+      "coll": "ease the workload on support staff",
+      "kind": "Verb phrase",
+      "example": "A shared booking system eased the workload on reception staff.",
+      "exampleZh": "共用預約系統減輕了接待人員的工作負擔。"
+    },
+    {
+      "en": "modularity",
+      "ipa": "/ˌmɑdʒəˈlærəti/",
+      "pos": "noun",
+      "zh": "模組化特性",
+      "coll": "design for modularity",
+      "kind": "Vocabulary",
+      "example": "The design team prioritized modularity so that individual components could be replaced without rebuilding the entire unit.",
+      "exampleZh": "設計團隊優先考量模組化，讓個別零件可以更換，而不必重製整台裝置。"
+    },
+    {
+      "en": "interoperability",
+      "ipa": "/ˌɪntɚˌɑpərəˈbɪləti/",
+      "pos": "noun",
+      "zh": "互通性；互操作性",
+      "coll": "ensure interoperability across platforms",
+      "kind": "Vocabulary",
+      "example": "The libraries adopted a common data standard to improve interoperability between their catalog systems.",
+      "exampleZh": "各圖書館採用共同的資料標準，以提升各自館藏目錄系統之間的互通性。"
+    },
+    {
+      "en": "joint trials",
+      "ipa": "/dʒɔɪnt ˈtraɪəlz/",
+      "pos": "plural noun phrase",
+      "zh": "聯合試驗",
+      "coll": "conduct joint trials",
+      "kind": "Vocabulary",
+      "example": "Two rail operators conducted joint trials of a new ticketing system.",
+      "exampleZh": "兩家鐵路營運商對一套新的票務系統進行了聯合試驗。"
+    }
+  ],
+  "day": 18,
+  "title": "Hivemind and Maritime Technology Partnerships",
+  "category": "Autonomy",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-ai-and-kraken-technology-group-demonstrate-hivemind-enabled-autonomous-maritime-teaming",
+      "title": "Shield AI and Kraken Technology Group demonstrate Hivemind-enabled autonomous maritime teaming – Shield"
+    }
+  ],
+  "audioReady": true
+}
