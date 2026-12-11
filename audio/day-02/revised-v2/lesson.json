@@ -1,0 +1,129 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-12-08",
+  "sourceHeadline": "Shield signs industrial participation agreement to strengthen collaboration with Netherlands Defence Technological and Industrial Base",
+  "url": "https://shield.ai/shield-signs-industrial-participation-agreement-to-strengthen-collaboration-with-netherlands-defence-technological-and-industrial-base",
+  "sourceLevel": "Estimated C1–C2",
+  "article": [
+    "Shield announced its first formal industrial participation agreement with the Commissariat for Military Production at the Netherlands Ministry of Economic Affairs and Climate Policy. The agreement is intended to strengthen the Dutch defense industrial base through technology transfer and collaboration with local partners.",
+    "The initial projects include plans to source V-BAT components in the Netherlands and develop new component technologies. Shield also plans to evaluate its Hivemind software with Dutch research institutes TNO and NLR and to begin joint research and testing under the X-BAT program.",
+    "Shield’s Tim Tietgen said the agreement would strengthen both the company’s partnership with the Netherlands and NATO’s industrial base. Jan Christian Dicke, the Dutch commissioner for military production, emphasized the importance of giving Dutch companies a role in the defense sector while retaining national control over the systems the military relies on.",
+    "According to Shield, the projects support the Netherlands’ 2025–2029 Defence Strategy for Industry and Innovation. The announcement followed the Netherlands’ purchase of V-BAT systems in July 2025 and came ahead of the opening of Shield’s office in the Netherlands."
+  ],
+  "articleZh": [
+    "Shield 宣布，已與荷蘭經濟事務暨氣候政策部轄下的軍事生產專責機構簽署首份正式的產業參與協議。這項協議旨在透過技術移轉與在地夥伴合作，強化荷蘭的國防產業基礎。",
+    "首批專案包括在荷蘭採購 V-BAT 零組件，以及開發新的零組件技術。Shield 也計畫與荷蘭研究機構 TNO 和 NLR 共同評估其 Hivemind 軟體，並在 X-BAT 計畫下啟動聯合研究與測試。",
+    "Shield 的提姆・蒂特根表示，這項協議將深化公司與荷蘭的夥伴關係，並強化北約的產業基礎。荷蘭軍事生產專員揚・克里斯蒂安・迪克強調，讓荷蘭企業參與國防產業，同時讓國家保有對軍方所仰賴系統的控制權，十分重要。",
+    "Shield 表示，這些專案支持荷蘭的《2025–2029 年國防工業與創新戰略》。這項消息是在荷蘭於 2025 年 7 月採購 V-BAT 系統之後、Shield 的荷蘭辦事處開設之前公布的。"
+  ],
+  "takeaways": [
+    "Shield’s first formal industrial participation agreement with the Dutch commissariat focuses on technology transfer and local collaboration.",
+    "Initial projects cover Dutch component sourcing, software evaluation with TNO and NLR, and joint research and testing.",
+    "Tietgen highlighted NATO’s industrial base; Dicke stressed Dutch industry participation and national control.",
+    "Shield said the projects support the Netherlands’ 2025–2029 defense industry and innovation strategy."
+  ],
+  "terms": [
+    {
+      "en": "industrial participation agreement",
+      "ipa": "/ɪnˈdʌstriəl pɑrˌtɪsəˈpeɪʃən əˈɡrimənt/",
+      "pos": "noun phrase",
+      "zh": "產業參與協議",
+      "coll": "sign an industrial participation agreement",
+      "kind": "vocabulary",
+      "example": "The manufacturer signed an industrial participation agreement that included a training program for local suppliers.",
+      "exampleZh": "這家製造商簽署了一項產業參與協議，其中包含為在地供應商提供的培訓計畫。"
+    },
+    {
+      "en": "industrial base",
+      "ipa": "/ɪnˈdʌstriəl beɪs/",
+      "pos": "noun phrase",
+      "zh": "產業基礎",
+      "coll": "strengthen the industrial base",
+      "kind": "vocabulary",
+      "example": "Investment in regional suppliers helped broaden the country’s industrial base.",
+      "exampleZh": "對區域供應商的投資有助於擴大該國的產業基礎。"
+    },
+    {
+      "en": "technology transfer",
+      "ipa": "/tɛkˈnɑlədʒi ˈtrænsfɝ/",
+      "pos": "noun phrase",
+      "zh": "技術移轉",
+      "coll": "facilitate technology transfer",
+      "kind": "vocabulary",
+      "example": "The university opened a licensing office to facilitate technology transfer to small businesses.",
+      "exampleZh": "該大學設立授權辦公室，以促進技術移轉給小型企業。"
+    },
+    {
+      "en": "be intended to",
+      "ipa": "/bi ɪnˈtɛndɪd tə/",
+      "pos": "verb phrase",
+      "zh": "旨在；用意是",
+      "coll": "be intended to reduce delays",
+      "kind": "verb phrase",
+      "example": "The revised approval process is intended to reduce delays for new applicants.",
+      "exampleZh": "修訂後的審核流程旨在減少新申請人遇到的延誤。"
+    },
+    {
+      "en": "source",
+      "ipa": "/sɔrs/",
+      "pos": "transitive verb",
+      "zh": "尋找供應來源並採購",
+      "coll": "source materials locally",
+      "kind": "vocabulary",
+      "example": "The furniture maker sources most of its timber from regional mills.",
+      "exampleZh": "這家家具製造商大部分的木材都採購自區域內的製材廠。"
+    },
+    {
+      "en": "retaining national control over",
+      "ipa": "/rɪˈteɪnɪŋ ˈnæʃənəl kənˈtroʊl ˈoʊvɚ/",
+      "pos": "verb phrase",
+      "zh": "保留國家對……的控制權",
+      "coll": "retain national control over infrastructure",
+      "kind": "verb phrase",
+      "example": "The government expanded cross-border rail cooperation while retaining national control over its rail network.",
+      "exampleZh": "政府擴大跨境鐵路合作，同時保留對本國鐵路網的控制權。"
+    },
+    {
+      "en": "relies on",
+      "ipa": "/rɪˈlaɪz ɑn/",
+      "pos": "verb phrase",
+      "zh": "依賴；仰賴",
+      "coll": "rely on external suppliers",
+      "kind": "verb phrase",
+      "example": "The laboratory relies on a regional distributor for replacement parts.",
+      "exampleZh": "這間實驗室仰賴一家區域經銷商供應替換零件。"
+    },
+    {
+      "en": "according to",
+      "ipa": "/əˈkɔrdɪŋ tə/",
+      "pos": "compound preposition",
+      "zh": "根據；據……所述",
+      "coll": "according to the annual report",
+      "kind": "prepositional phrase",
+      "example": "According to the annual report, the cooperative added three distribution centers.",
+      "exampleZh": "根據年度報告，該合作社新增了三座配送中心。"
+    },
+    {
+      "en": "ahead of",
+      "ipa": "/əˈhɛd əv/",
+      "pos": "compound preposition",
+      "zh": "在……之前",
+      "coll": "ahead of the opening",
+      "kind": "prepositional phrase",
+      "example": "The museum hired additional staff ahead of the opening of its new wing.",
+      "exampleZh": "博物館在新展館開幕前增聘了人員。"
+    }
+  ],
+  "day": 2,
+  "title": "Industrial Collaboration in the Netherlands",
+  "category": "Shield AI",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-signs-industrial-participation-agreement-to-strengthen-collaboration-with-netherlands-defence-technological-and-industrial-base",
+      "title": "Shield signs industrial participation agreement to strengthen collaboration with Netherlands Defence Technological and Industrial Base – Shield"
+    }
+  ],
+  "audioReady": true
+}
