@@ -1,0 +1,129 @@
+{
+  "source": "Shield",
+  "sourceDate": "2026-11-04",
+  "sourceHeadline": "We Built the First X-BAT Prototype in One Year. Now We Put it to the Test.",
+  "url": "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "Shield completed its first full-scale X-BAT prototype about a year after publicly unveiling the aircraft’s design, according to Armor Harris, the company’s senior vice president of aircraft engineering.",
+    "The prototype was in transit from Shield’s development facility in Frisco, Texas, to its flight-test facility in Newton, Kansas, where the company planned to carry out the next phase of testing.",
+    "Harris credited Shield’s engineering team with completing the build. He also described earlier work with U.S. government partners to address technical risks during development.",
+    "The upcoming tests would assess whether the prototype could take off and land vertically. Shield was targeting a flight in 2028 and production in 2029."
+  ],
+  "articleZh": [
+    "Shield 飛機工程資深副總裁阿莫爾・哈里斯表示，該公司在公開展示 X-BAT 的設計後約一年，完成了首架全尺寸原型機。",
+    "這架原型機當時正從 Shield 位於德州弗里斯科的研發設施運往堪薩斯州牛頓的飛行測試設施。該公司計畫在當地進行下一階段的測試。",
+    "哈里斯將原型機的完工歸功於 Shield 的工程團隊。他也談到公司先前如何與美國政府合作夥伴攜手，因應研發過程中的技術風險。",
+    "接下來的測試將評估原型機能否垂直起降。Shield 的目標是在 2028 年進行飛行，並於 2029 年投產。"
+  ],
+  "takeaways": [
+    "Shield completed its first full-scale X-BAT prototype about a year after making the design public.",
+    "The prototype was being transported from Frisco, Texas, to Newton, Kansas, for testing.",
+    "The next tests would assess the prototype’s ability to take off and land vertically.",
+    "Shield targeted a flight in 2028 and production in 2029."
+  ],
+  "terms": [
+    {
+      "en": "full-scale",
+      "ipa": "/ˌfʊl ˈskeɪl/",
+      "pos": "adjective",
+      "zh": "全尺寸的；與實物等大的",
+      "coll": "a full-scale mock-up",
+      "kind": "vocabulary",
+      "example": "The architects built a full-scale mock-up of the hospital room to check its layout.",
+      "exampleZh": "建築師搭建了一間與實際尺寸相同的病房模型，以檢查其格局。"
+    },
+    {
+      "en": "prototype",
+      "ipa": "/ˈproʊtəˌtaɪp/",
+      "pos": "noun",
+      "zh": "原型；原型機",
+      "coll": "demonstrate a working prototype",
+      "kind": "vocabulary",
+      "example": "The designers demonstrated a working prototype of the new ticket machine.",
+      "exampleZh": "設計團隊展示了可運作的新售票機原型。"
+    },
+    {
+      "en": "unveil",
+      "ipa": "/ʌnˈveɪl/",
+      "pos": "verb",
+      "zh": "公開展示；首次公布",
+      "coll": "unveil a revised design",
+      "kind": "vocabulary",
+      "example": "The museum unveiled its revised design for the main entrance.",
+      "exampleZh": "博物館公布了正門的修訂設計。"
+    },
+    {
+      "en": "in transit",
+      "ipa": "/ɪn ˈtrænzɪt/",
+      "pos": "prepositional phrase",
+      "zh": "在運送途中",
+      "coll": "be damaged in transit",
+      "kind": "prepositional phrase",
+      "example": "Two of the framed prints were damaged in transit.",
+      "exampleZh": "其中兩幅裝框版畫在運送途中受損。"
+    },
+    {
+      "en": "carry out",
+      "ipa": "/ˈkæri ˈaʊt/",
+      "pos": "phrasal verb",
+      "zh": "執行；進行",
+      "coll": "carry out an independent review",
+      "kind": "verb phrase",
+      "example": "The board hired an external auditor to carry out an independent review.",
+      "exampleZh": "董事會聘請外部稽核人員進行獨立審查。"
+    },
+    {
+      "en": "credit someone with",
+      "ipa": "/ˈkrɛdɪt ˈsʌmwʌn wɪð/",
+      "pos": "verb phrase",
+      "zh": "把某項成就歸功於某人",
+      "coll": "credit the team with resolving a problem",
+      "kind": "verb phrase",
+      "example": "The director credited the volunteers with keeping the library open on weekends.",
+      "exampleZh": "館長把圖書館能在週末維持開放歸功於志工。"
+    },
+    {
+      "en": "address technical risks",
+      "ipa": "/əˈdrɛs ˈtɛknɪkəl rɪsks/",
+      "pos": "verb phrase",
+      "zh": "因應技術風險",
+      "coll": "address technical risks early",
+      "kind": "verb phrase",
+      "example": "The software team added a pilot phase to address technical risks before the rollout.",
+      "exampleZh": "軟體團隊增設了試行階段，以便在正式推出前因應技術風險。"
+    },
+    {
+      "en": "assess",
+      "ipa": "/əˈsɛs/",
+      "pos": "verb",
+      "zh": "評估；判斷",
+      "coll": "assess whether a system meets requirements",
+      "kind": "vocabulary",
+      "example": "The trial will assess whether the booking system can handle peak demand.",
+      "exampleZh": "這項試驗將評估預約系統能否應付尖峰需求。"
+    },
+    {
+      "en": "target",
+      "ipa": "/ˈtɑrɡət/",
+      "pos": "verb",
+      "zh": "把某個時間或成果定為目標",
+      "coll": "target a September launch",
+      "kind": "vocabulary",
+      "example": "The publisher is targeting a September release for the revised edition.",
+      "exampleZh": "出版社的目標是在九月推出修訂版。"
+    }
+  ],
+  "day": 13,
+  "title": "X-BAT: From Prototype to Testing",
+  "category": "Industry",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test",
+      "title": "We Built the First X-BAT Prototype in One Year. Now We Put it to the Test. – Shield"
+    }
+  ],
+  "audioReady": true
+}
