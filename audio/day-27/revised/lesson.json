@@ -1,0 +1,135 @@
+{
+  "source": "Shield Newsroom",
+  "sourceDate": "2026-11-11",
+  "sourceHeadline": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan",
+  "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+  "sourceLevel": "Estimated C1 (not a formal CEFR rating)",
+  "article": [
+    "Shield said it had signed a contract with NIPPI Corporation to provide maintenance, repair and overhaul for its V-BAT aircraft in Japan. Under the agreement, NIPPI was to become Shield’s primary local provider for those services and for training.",
+    "Shield’s newsroom listing and the release header both show November 11, 2026, while the release itself bears a Tokyo dateline of November 12. Shield did not explain the one-day discrepancy.",
+    "The company cited shorter repair times as an expected benefit of the arrangement. That is a projected improvement, not a measured result. Nor does the release establish whether faster repairs are backed by a contractual commitment.",
+    "For procurement teams, the announcement illustrates why the aircraft and the support package should be assessed separately. A local provider tells buyers where some services will be available, but not which maintenance and training services are included or what response times buyers can hold the supplier to.",
+    "A fair comparison would apply the same criteria to every supplier: which services are included, where they are available, what response times are contractually guaranteed, and how much the aircraft and its support will cost over its service life. Shield’s announcement describes a support arrangement in Japan; it does not establish that Shield offers better value than its competitors."
+  ],
+  "articleZh": [
+    "Shield 表示，已與 NIPPI Corporation 簽訂合約，由後者在日本為其 V-BAT 飛行器提供維護、修理與大修服務。依照協議，NIPPI 將成為 Shield 在當地提供上述服務及訓練的主要業者。",
+    "Shield 新聞室的列表與新聞稿頁首都標示 2026 年 11 月 11 日，但新聞稿正文的發稿地與日期則標為東京、11 月 12 日。Shield 並未說明為何相差一天。",
+    "Shield 將縮短維修時間列為這項安排的預期效益。這是預估的改善，並非實測結果。新聞稿也未交代，是否有合約承諾保障更快的維修速度。",
+    "對採購團隊而言，這項公告說明了為什麼應將飛行器本身與配套支援分開評估。有當地業者提供支援，能讓買方知道部分服務將在哪裡提供，卻不能據此得知涵蓋哪些維護與訓練項目，或買方能要求供應商遵守哪些回應時限。",
+    "公平的比較應對每家供應商採用相同標準：涵蓋哪些服務、在哪裡提供、合約保證哪些回應時限，以及飛行器與配套支援在整個使用年限內的總成本。Shield 的公告說明了日本的支援安排，但不能證明 Shield 比競爭對手更具成本效益。"
+  ],
+  "takeaways": [
+    "NIPPI was designated as Shield’s primary local provider for V-BAT maintenance, repair, overhaul and training in Japan.",
+    "The newsroom date is November 11, 2026; the Tokyo dateline is November 12. Shield did not explain the difference.",
+    "Shorter repair times were an expectation, not a demonstrated result.",
+    "Compare aircraft separately from support, using the same criteria for service scope, location, contractual response times and lifecycle cost."
+  ],
+  "terms": [
+    {
+      "en": "overhaul",
+      "ipa": "/ˈoʊvərˌhɔl/",
+      "pos": "noun",
+      "zh": "大修；徹底檢修",
+      "coll": "a scheduled overhaul",
+      "kind": "vocabulary",
+      "example": "The factory scheduled a full overhaul of its packaging equipment for August.",
+      "exampleZh": "工廠預定於八月對包裝設備進行全面大修。"
+    },
+    {
+      "en": "under the agreement",
+      "ipa": "/ˈʌndər ði əˈɡrimənt/",
+      "pos": "prepositional phrase",
+      "zh": "依照協議；根據協議條款",
+      "coll": "obligations under the agreement",
+      "kind": "prepositional phrase",
+      "example": "Under the agreement, the landlord is responsible for replacing the heating system.",
+      "exampleZh": "依照協議，房東有責任更換暖氣系統。"
+    },
+    {
+      "en": "dateline",
+      "ipa": "/ˈdeɪtˌlaɪn/",
+      "pos": "noun",
+      "zh": "新聞稿或報導的發稿地與日期標記",
+      "coll": "carry a dateline",
+      "kind": "vocabulary",
+      "example": "The dispatch carried a Chicago dateline, although several interviews took place by phone.",
+      "exampleZh": "這則報導的發稿地標為芝加哥，不過有幾場採訪是透過電話進行的。"
+    },
+    {
+      "en": "discrepancy",
+      "ipa": "/dɪˈskrɛpənsi/",
+      "pos": "noun",
+      "zh": "差異；不一致之處",
+      "coll": "explain a discrepancy",
+      "kind": "vocabulary",
+      "example": "The auditor found a discrepancy between the invoice and the purchase order.",
+      "exampleZh": "稽核人員發現發票與採購單有一處不符。"
+    },
+    {
+      "en": "projected",
+      "ipa": "/prəˈdʒɛktɪd/",
+      "pos": "adjective",
+      "zh": "預估的；預測的",
+      "coll": "projected savings",
+      "kind": "vocabulary",
+      "example": "The projected savings assume that subscription prices stay unchanged.",
+      "exampleZh": "這項節省金額的預估是以訂閱價格維持不變為前提。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement rules",
+      "kind": "vocabulary",
+      "example": "The hospital revised its procurement rules to account for the cost of replacement parts.",
+      "exampleZh": "醫院修訂了採購規則，將替換零件的成本納入考量。"
+    },
+    {
+      "en": "hold the supplier to",
+      "ipa": "/hoʊld ðə səˈplaɪər tu/",
+      "pos": "verb phrase",
+      "zh": "要求供應商遵守（條款或承諾）",
+      "coll": "hold the supplier to the agreed deadline",
+      "kind": "verb phrase",
+      "example": "The retailer held the supplier to the original delivery schedule after the proposed delay threatened its launch.",
+      "exampleZh": "由於供應商提出的延後交貨方案可能影響新品上市，零售商要求對方遵守原定交貨時程。"
+    },
+    {
+      "en": "contractually guaranteed",
+      "ipa": "/kənˈtræktʃuəli ˌɡɛrənˈtid/",
+      "pos": "adjective phrase",
+      "zh": "由合約保證的",
+      "coll": "a contractually guaranteed response time",
+      "kind": "vocabulary",
+      "example": "The quoted rate was contractually guaranteed for the first two years.",
+      "exampleZh": "合約保證前兩年適用報價所列的費率。"
+    },
+    {
+      "en": "over its service life",
+      "ipa": "/ˈoʊvər ɪts ˈsɝvɪs laɪf/",
+      "pos": "prepositional phrase",
+      "zh": "在其整個使用年限內",
+      "coll": "cost less over its service life",
+      "kind": "prepositional phrase",
+      "example": "The more expensive elevator may cost less to maintain over its service life.",
+      "exampleZh": "那部售價較高的電梯，在整個使用年限內的維護費用可能反而較低。"
+    }
+  ],
+  "day": 27,
+  "title": "Comparing Drone Companies Fairly",
+  "category": "Business",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/shield-and-nippi-corporation-to-establish-local-maintenance-and-training-support-for-v-bat-in-japan",
+      "title": "Shield and NIPPI Corporation to establish local maintenance and training support for V-BAT in Japan – Shield"
+    },
+    {
+      "url": "https://shield.ai/newsroom",
+      "title": "Newsroom – Shield"
+    }
+  ],
+  "audioReady": true
+}
