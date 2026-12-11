@@ -1,0 +1,139 @@
+{
+  "source": "Shield AI Newsroom",
+  "sourceDate": "2026-10-22",
+  "sourceHeadline": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next?",
+  "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "In the second installment of Shield AI’s series on autonomy, engineering fellow Chris Barngrover argued that trust in an autonomous aircraft does not depend on predicting every decision it will make. He opened with an illustrative scenario in which an uncrewed aircraft loses contact with its operator.",
+    "Barngrover said trust rests on evidence that the system performs as intended under changing conditions and operates within established safety limits. He described three ways of building that evidence, spanning the period before deployment, the system’s time in operation and the review that precedes reuse.",
+    "Before deployment, Barngrover described testing in three settings: in simulation, in the laboratory and in the real world. During operation, he called for safety limits to be enforced independently so that the system stays within those limits even as it adapts.",
+    "The third step was to review operational data and retest software changes before putting the revised software back into use. Barngrover linked what the system had done in operation to the evidence used to evaluate subsequent changes."
+  ],
+  "articleZh": [
+    "在 Shield AI 自主系統系列的第二篇文章中，工程研究員克里斯・巴恩格羅弗指出，信任自主飛行器，並不取決於能否預測它將做出的每一項決定。他在開頭舉了一個例子：一架無人飛行器與操作員失去聯繫。",
+    "巴恩格羅弗表示，信任有賴於證據，證明系統在條件變動時仍能按預期運作，並遵守既定的安全限制。他介紹了三種建立這類證據的做法，分別涵蓋部署前、系統運作期間，以及再次使用前的審查。",
+    "巴恩格羅弗談到，部署前應在三種環境下進行測試：模擬環境、實驗室和真實環境。他主張在運作期間獨立執行安全限制，讓系統即使調整自身行為，也不會超出限制。",
+    "第三步是檢視運作資料，並在修改後的軟體重新投入使用前，對改動進行複測。巴恩格羅弗將系統在運作期間的實際行為，與評估後續改動所用的證據連結起來。"
+  ],
+  "takeaways": [
+    "Barngrover argued that trust depends on evidence of dependable performance, not on predicting every decision.",
+    "He described predeployment testing in simulation, in the laboratory and in real-world settings.",
+    "He called for independent enforcement of safety limits during operation.",
+    "His third step was to review operational data and retest software changes before reuse."
+  ],
+  "terms": [
+    {
+      "en": "installment",
+      "ipa": "/ɪnˈstɔlmənt/",
+      "pos": "noun",
+      "zh": "系列作品的一篇或一期",
+      "coll": "the latest installment in a series",
+      "kind": "vocabulary",
+      "example": "The latest installment in the series examines how cities maintain aging bridges.",
+      "exampleZh": "該系列的最新一篇探討城市如何維護老舊橋梁。"
+    },
+    {
+      "en": "illustrative scenario",
+      "ipa": "/ɪˈlʌstrətɪv səˈnɛrioʊ/",
+      "pos": "noun phrase",
+      "zh": "用於說明的情境",
+      "coll": "present an illustrative scenario",
+      "kind": "vocabulary",
+      "example": "The auditor presented an illustrative scenario in which two invoices carried the same reference number.",
+      "exampleZh": "稽核員舉了一個例子來說明：兩張發票使用了相同的參考編號。"
+    },
+    {
+      "en": "rests on",
+      "ipa": "/rɛsts ɑn/",
+      "pos": "verb phrase",
+      "zh": "以……為基礎；有賴於",
+      "coll": "rests on a central assumption",
+      "kind": "verb phrase",
+      "example": "The forecast rests on the assumption that demand will remain steady through winter.",
+      "exampleZh": "這項預測以需求在整個冬季保持穩定為前提。"
+    },
+    {
+      "en": "performs as intended",
+      "ipa": "/pɚˈfɔrmz æz ɪnˈtɛndɪd/",
+      "pos": "verb phrase",
+      "zh": "按預期運作",
+      "coll": "verify that a device performs as intended",
+      "kind": "verb phrase",
+      "example": "An independent team verified that the revised checkout system performs as intended.",
+      "exampleZh": "一個獨立團隊確認，改版後的結帳系統能按預期運作。"
+    },
+    {
+      "en": "under changing conditions",
+      "ipa": "/ˈʌndɚ ˈtʃeɪndʒɪŋ kənˈdɪʃənz/",
+      "pos": "prepositional phrase",
+      "zh": "在條件變動的情況下",
+      "coll": "remain reliable under changing conditions",
+      "kind": "prepositional phrase",
+      "example": "The irrigation controller remained reliable under changing conditions throughout the growing season.",
+      "exampleZh": "在整個生長季中，即使條件不斷變化，灌溉控制器仍能可靠運作。"
+    },
+    {
+      "en": "within established safety limits",
+      "ipa": "/wɪˈðɪn ɪˈstæblɪʃt ˈseɪfti ˈlɪməts/",
+      "pos": "prepositional phrase",
+      "zh": "在既定的安全限制範圍內",
+      "coll": "remain within established safety limits",
+      "kind": "prepositional phrase",
+      "example": "Inspectors checked that the elevator remained within established safety limits at full capacity.",
+      "exampleZh": "檢查人員確認電梯在滿載時仍符合既定的安全限制。"
+    },
+    {
+      "en": "before deployment",
+      "ipa": "/bɪˈfɔr dɪˈplɔɪmənt/",
+      "pos": "prepositional phrase",
+      "zh": "在部署之前；在正式上線之前",
+      "coll": "conduct a final review before deployment",
+      "kind": "prepositional phrase",
+      "example": "The library tested the new catalog with a small group of patrons before deployment.",
+      "exampleZh": "圖書館在新目錄正式上線前，先請少數讀者試用。"
+    },
+    {
+      "en": "enforced independently",
+      "ipa": "/ɪnˈfɔrst ˌɪndɪˈpɛndəntli/",
+      "pos": "passive verb phrase",
+      "zh": "由獨立機制或單位執行",
+      "coll": "rules enforced independently of management",
+      "kind": "verb phrase",
+      "example": "The appeals rules are enforced independently of the department that issued the original decision.",
+      "exampleZh": "申訴規則由獨立於原裁決部門的單位執行。"
+    },
+    {
+      "en": "review operational data",
+      "ipa": "/rɪˈvju ˌɑpəˈreɪʃənəl ˈdeɪtə/",
+      "pos": "verb phrase",
+      "zh": "檢視運作資料",
+      "coll": "review operational data for recurring faults",
+      "kind": "verb phrase",
+      "example": "Technicians review operational data to identify recurring faults in the building’s ventilation system.",
+      "exampleZh": "技術人員檢視運作資料，以找出大樓通風系統反覆出現的故障。"
+    },
+    {
+      "en": "subsequent changes",
+      "ipa": "/ˈsʌbsəkwənt ˈtʃeɪndʒɪz/",
+      "pos": "noun phrase",
+      "zh": "後續改動",
+      "coll": "document subsequent changes",
+      "kind": "vocabulary",
+      "example": "The research team documented all subsequent changes to the survey questions.",
+      "exampleZh": "研究團隊記錄了問卷題目的所有後續改動。"
+    }
+  ],
+  "day": 19,
+  "title": "Trustworthy AI: Testing Beyond Accuracy",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/the-mind-behind-the-mission-can-you-trust-autonomy-to-decide-what-happens-next",
+      "title": "The Mind Behind the Mission: Can You Trust Autonomy to Decide What Happens Next? – Shield"
+    }
+  ],
+  "audioReady": true
+}
