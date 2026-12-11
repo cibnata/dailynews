@@ -148,7 +148,7 @@
       "title": "Shield signs industrial participation agreement to strengthen collaboration with Netherlands Defence Technological and Industrial Base – Shield"
     }
   ],
-  "audioReady": false,
+  "audioReady": true,
   "articleZh": [
     "Shield AI 已與荷蘭簽署其首份正式的產業參與協議。該公司於 2026 年 12 月宣布與荷蘭經濟事務及氣候政策部下轄的軍事生產委員會達成這項協議。",
     "這項合作將讓荷蘭企業參與 Shield 的製造與研究活動。初期專案包括向在地供應商採購 V-BAT 零組件，以及開發新的零組件技術。Shield 也將與荷蘭研究機構 TNO 和 NLR 合作評測其 Hivemind 軟體。",
@@ -160,6 +160,5 @@
   "rightsType": "excerpt_only",
   "rightsUrl": "",
   "rightsNote": "Educational adaptation of the original news release.",
-  "sourceExcerpt": "",
-  "refreshArticleAudio": true
+  "sourceExcerpt": ""
 }
