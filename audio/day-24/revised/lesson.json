@@ -1,0 +1,131 @@
+{
+  "source": "Shield",
+  "sourceDate": "2026-11-10",
+  "sourceHeadline": "Does Your Simulation Capture the World Your Mission Requires?",
+  "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+  "sourceLevel": "C1–C2 (estimated)",
+  "article": [
+    "In a November 10, 2026, post for Shield’s Newsroom, Randall Toth used a training example to illustrate a flaw that can escape notice even when a simulator appears coherent. An exercise can teach participants to rely on cues they would not encounter in the conditions it is meant to represent.",
+    "The problem is not necessarily a discrepancy between simulated views. They can agree because they share the same underlying error. That agreement establishes internal consistency, but it does not show that the cues participants learn to use will carry over to real conditions.",
+    "Toth argues for checking both the underlying data and what the simulator actually shows against the conditions the exercise is designed to represent. Reviewing the data in isolation would leave a separate question unanswered: whether the cues presented to participants match what they could observe outside the simulator.",
+    "For AI evaluation, the implication is that realism depends on the behavior under scrutiny. A simulation need not reproduce every feature of an environment, but a mismatch in the conditions that shape the behavior being measured can undermine the interpretation of a result.",
+    "An evaluation team should therefore be wary of accepting a result on the strength of agreement among simulated views alone. That is an application of Toth’s argument, not a finding from an AI benchmark or an account of a real-world incident."
+  ],
+  "articleZh": [
+    "蘭德爾・托思於 2026 年 11 月 10 日在 Shield 新聞中心發表文章，以一個訓練案例說明，即使模擬器看起來前後一致，某些缺陷仍可能不易察覺。一項演練可能讓參與者養成依賴特定線索的習慣，但在演練要重現的條件下，他們其實不會遇到這些線索。",
+    "問題不一定在於不同的模擬視圖彼此不符。它們可能正是因為帶有相同的根本錯誤，才會得出一致的呈現。這種一致只能證明模擬在內部自洽，卻不能證明參與者學會運用的線索在真實條件下也適用。",
+    "托思主張，應以演練旨在重現的條件為基準，同時核對基礎資料與模擬器實際呈現的內容。若只審查資料，另一個問題仍無法回答：參與者在模擬器中看到的線索，是否與他們在模擬器之外能觀察到的線索相符。",
+    "應用到人工智慧評估，這意味著模擬是否夠真實，取決於要評估的是哪種行為。模擬不必重現環境的每項特徵；然而，如果會影響受測行為的條件與現實不符，評估結果的解讀就可能失去依據。",
+    "因此，評估團隊不宜只憑不同模擬視圖彼此一致，就採信評估結果。這是對托思論點的延伸應用，並非人工智慧基準測試的發現，也不是對真實事件的紀錄。"
+  ],
+  "takeaways": [
+    "Training can reinforce reliance on cues that are absent in real conditions.",
+    "Simulated views can agree because they share the same error.",
+    "Check both source data and displayed cues against the conditions the exercise represents.",
+    "For AI evaluation, prioritize conditions that shape the behavior being measured."
+  ],
+  "terms": [
+    {
+      "en": "coherent",
+      "ipa": "/koʊˈhɪrənt/",
+      "pos": "adjective",
+      "zh": "連貫的；前後一致的",
+      "coll": "a coherent explanation",
+      "kind": "vocabulary",
+      "example": "The audit team offered a coherent explanation for the missed deadline.",
+      "exampleZh": "稽核團隊對未能如期完成一事提出了前後一致的解釋。"
+    },
+    {
+      "en": "discrepancy",
+      "ipa": "/dɪˈskrɛpənsi/",
+      "pos": "noun",
+      "zh": "差異；不一致之處",
+      "coll": "reconcile a discrepancy",
+      "kind": "vocabulary",
+      "example": "The accountant reconciled a discrepancy between the invoice and the payment record.",
+      "exampleZh": "會計人員查明了發票與付款紀錄不一致的原因，並完成核對。"
+    },
+    {
+      "en": "internal consistency",
+      "ipa": "/ɪnˈtɝnəl kənˈsɪstənsi/",
+      "pos": "noun phrase",
+      "zh": "內部一致性",
+      "coll": "assess internal consistency",
+      "kind": "vocabulary",
+      "example": "The editor assessed the report’s internal consistency before commissioning a separate fact-check.",
+      "exampleZh": "編輯先檢查報告在內部是否一致，再委託他人另行查核事實。"
+    },
+    {
+      "en": "carry over",
+      "ipa": "/ˌkæri ˈoʊvɚ/",
+      "pos": "phrasal verb",
+      "zh": "延續；轉用到其他情境",
+      "coll": "carry over to a new setting",
+      "kind": "verb phrase",
+      "example": "Skills learned in a workshop do not always carry over to a busy workplace.",
+      "exampleZh": "在工作坊學到的技能，不一定能用在忙碌的職場上。"
+    },
+    {
+      "en": "be wary of",
+      "ipa": "/bi ˈwɛri əv/",
+      "pos": "verb phrase",
+      "zh": "對⋯⋯保持警覺；審慎看待",
+      "coll": "be wary of broad conclusions",
+      "kind": "verb phrase",
+      "example": "Analysts should be wary of drawing broad conclusions from a small sample.",
+      "exampleZh": "分析人員不宜根據少量樣本就得出廣泛的結論。"
+    },
+    {
+      "en": "in isolation",
+      "ipa": "/ɪn ˌaɪsəˈleɪʃən/",
+      "pos": "prepositional phrase",
+      "zh": "孤立地；不考慮其他因素地",
+      "coll": "interpret a figure in isolation",
+      "kind": "prepositional phrase",
+      "example": "The monthly figure looks alarming if interpreted in isolation.",
+      "exampleZh": "如果只看這個月的數字，情況似乎令人憂心。"
+    },
+    {
+      "en": "under scrutiny",
+      "ipa": "/ˈʌndɚ ˈskrutəni/",
+      "pos": "prepositional phrase",
+      "zh": "受到仔細審查",
+      "coll": "come under scrutiny",
+      "kind": "prepositional phrase",
+      "example": "The hiring policy came under scrutiny after staff raised concerns about its wording.",
+      "exampleZh": "在員工對招聘政策的措辭提出疑慮後，該政策受到仔細審查。"
+    },
+    {
+      "en": "undermine",
+      "ipa": "/ˌʌndɚˈmaɪn/",
+      "pos": "verb",
+      "zh": "削弱；損害",
+      "coll": "undermine confidence in a finding",
+      "kind": "vocabulary",
+      "example": "Poor documentation can undermine confidence in an otherwise careful analysis.",
+      "exampleZh": "紀錄不完整可能削弱人們對一項原本相當嚴謹的分析的信心。"
+    },
+    {
+      "en": "on the strength of",
+      "ipa": "/ɑn ðə ˈstrɛŋθ əv/",
+      "pos": "prepositional phrase",
+      "zh": "憑藉；以⋯⋯為依據",
+      "coll": "hire someone on the strength of a recommendation",
+      "kind": "prepositional phrase",
+      "example": "The editor commissioned a second essay on the strength of the writer’s first submission.",
+      "exampleZh": "編輯看過作者的第一篇投稿後，便邀請對方再寫一篇文章。"
+    }
+  ],
+  "day": 24,
+  "title": "Realistic Scenarios for AI Evaluation",
+  "category": "Evaluation",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "sources": [
+    {
+      "url": "https://shield.ai/does-your-simulation-capture-the-world-your-mission-requires",
+      "title": "Does Your Simulation Capture the World Your Mission Requires? – Shield"
+    }
+  ],
+  "audioReady": true
+}
