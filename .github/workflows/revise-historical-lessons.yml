@@ -1,0 +1,63 @@
+name: Revise historical English news lessons
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/revise-historical-lessons.yml'
+permissions:
+  contents: write
+concurrency:
+  group: revise-historical-english
+  cancel-in-progress: false
+jobs:
+  revise:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify sources, revise, translate and narrate each historical article
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL || 'gpt-6.2-sol' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          failed=0
+          for day in $(seq 1 30); do
+            dir="audio/day-$(printf '%02d' "$day")/revised"
+            echo "::group::Day $day"
+            git pull --rebase origin main
+            ok=0
+            for try in 1 2 3; do
+              if DAY="$day" node scripts/revise-historical-lessons.mjs; then ok=1; break; fi
+              sleep 10
+            done
+            if [[ "$ok" == 1 ]]; then
+              LESSON_DIR="$dir" node scripts/align-audio.mjs || true
+            else
+              echo "Historical lesson $day did not complete; keeping previous published reading."
+              failed=1
+            fi
+            if [[ -d "$dir" ]]; then
+              git add "$dir"
+              if ! git diff --cached --quiet; then
+                git commit -m "Revise historical English lesson $day"
+                for attempt in 1 2 3; do
+                  git pull --rebase origin main
+                  if git push origin HEAD:main; then break; fi
+                  if [[ "$attempt" == 3 ]]; then exit 1; fi
+                  sleep 5
+                done
+              fi
+            fi
+            echo "::endgroup::"
+          done
+          exit "$failed"
