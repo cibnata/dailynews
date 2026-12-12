@@ -1,0 +1,184 @@
+{
+  "title": "AI can write code, but it can’t build these developer skills",
+  "category": "Career & Job Search",
+  "source": "TechRadar Pro — Perspectives (Opinion), by Alexia Pedersen, SVP International at O’Reilly",
+  "sourceDate": "2026-12-09",
+  "sourceLevel": "Estimated C1 Advanced based on the extended metaphor, complex conditionals, and software-development vocabulary; the publisher does not assign a CEFR level.",
+  "sourceHeadline": "AI can write code, but it can’t build these developer skills",
+  "url": "https://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills",
+  "articleMode": "faithful_adaptation",
+  "rightsUrl": "",
+  "rightsNote": "Educational paraphrase of Alexia Pedersen’s TechRadar Pro opinion article; no qualifying reuse licence was verified.",
+  "sourceExcerpt": "Generating code is no longer the job in itself.",
+  "rightsType": "excerpt_only",
+  "article": [
+    "Alexia Pedersen calls it “fundamentals debt”: if AI increasingly handles routine coding, developers may get less practice making the judgments they’ll need when deciding whether code is ready to go live. She points to a shift in learning habits on O’Reilly’s platform. Between the first quarters of 2025 and 2026, UK engagement with programming fundamentals fell by 73%. Over the same period, usage rose by 51% for AI and machine learning, 117% for natural language processing and 89% for generative AI.",
+    "An AI assistant can explain a stretch of unfamiliar code or propose a fix while a developer is still working on it. In Pedersen’s view, that puts more weight on reviewing what the tool produces, debugging it and deciding how the system should be designed. The shift could matter particularly for junior developers: routine assignments have traditionally given them a chance to catch mistakes and work out why code behaves the way it does.",
+    "Pedersen advocates developing AI fluency alongside deliberate practice in testing, code review and system design. For employers, she recommends pairing formal training with peer learning and giving developers a chance to apply what they learn on real development tasks. The speed at which code can be produced, she argues, doesn’t change who is responsible for explaining, testing and maintaining it."
+  ],
+  "articleZh": [
+    "亞歷克西婭・佩德森將這種風險稱為「基礎能力債」：如果 AI 承擔愈來愈多例行的程式撰寫工作，開發人員可能就更少有機會練習如何判斷程式碼是否已經可以上線。她指出，O’Reilly 平台上的學習習慣出現了變化。從 2025 年第一季到 2026 年第一季，英國使用者對程式設計基礎內容的參與度下降了 73%。同一期間，AI 與機器學習內容的使用量增加了 51%，自然語言處理增加了 117%，生成式 AI 則增加了 89%。",
+    "開發人員還在處理一段不熟悉的程式碼時，AI 助理就能解釋那段程式碼，或提出修正方式。佩德森認為，這使得審查工具產出的程式碼、進行除錯，以及決定系統應如何設計變得更重要。這種轉變對初階開發人員可能尤其值得留意：以往，例行任務讓他們有機會找出錯誤，並弄清楚程式碼為什麼會有那樣的行為。",
+    "佩德森主張，在培養熟練運用 AI 的能力時，也應有目的地練習測試、程式碼審查和系統設計。她建議雇主將正式訓練與同儕學習結合，並讓開發人員有機會把所學用於實際的開發任務。她認為，程式碼產出的速度再快，也不會改變由誰負責解釋、測試和維護它。"
+  ],
+  "takeaways": [
+    "O’Reilly’s UK platform figures show a shift in learning activity, while Pedersen’s idea of fundamentals debt describes a risk to how developers gain experience.",
+    "When AI handles routine coding, the developer’s role shifts toward evaluating the result and making decisions about the system.",
+    "For junior developers, a routine assignment can be practice in tracing a problem, not just a piece of work to finish.",
+    "Pedersen recommends combining AI fluency with deliberate practice and giving developers real tasks on which to apply what they learn."
+  ],
+  "terms": [
+    {
+      "en": "fundamentals debt",
+      "ipa": "/ˌfʌndəˈmɛntəlz dɛt/",
+      "pos": "noun phrase",
+      "zh": "基礎能力債；因缺少基礎練習而累積的能力缺口",
+      "coll": "accumulate fundamentals debt",
+      "kind": "Vocabulary",
+      "example": "A team can accumulate fundamentals debt if junior developers rarely have to explain why their solutions work.",
+      "exampleZh": "如果初階開發人員很少需要解釋自己的解法為何有效，團隊就可能累積基礎能力債。"
+    },
+    {
+      "en": "go live",
+      "ipa": "/ɡoʊ ˈlaɪv/",
+      "pos": "verb phrase",
+      "zh": "正式上線",
+      "coll": "be ready to go live",
+      "kind": "Verb phrase",
+      "example": "Before the feature goes live, I want someone outside our team to test the new workflow.",
+      "exampleZh": "在這項功能正式上線前，我希望請團隊以外的人測試新的操作流程。"
+    },
+    {
+      "en": "engagement",
+      "ipa": "/ɪnˈɡeɪdʒmənt/",
+      "pos": "noun",
+      "zh": "參與度；投入程度",
+      "coll": "track engagement with course materials",
+      "kind": "Vocabulary",
+      "example": "We tracked engagement with course materials separately from performance on the final assignment.",
+      "exampleZh": "我們分別追蹤學員對教材的參與度與他們在期末作業中的表現。"
+    },
+    {
+      "en": "natural language processing",
+      "ipa": "/ˌnætʃərəl ˈlæŋɡwɪdʒ ˈprɑsɛsɪŋ/",
+      "pos": "noun phrase",
+      "zh": "自然語言處理",
+      "coll": "apply natural language processing to text classification",
+      "kind": "Vocabulary",
+      "example": "The team used natural language processing to group customer feedback by theme before reviewing the comments in detail.",
+      "exampleZh": "團隊先用自然語言處理技術按主題將顧客回饋分組，再仔細審閱各則意見。"
+    },
+    {
+      "en": "generative AI",
+      "ipa": "/ˈdʒɛnərətɪv ˌeɪ ˈaɪ/",
+      "pos": "noun phrase",
+      "zh": "生成式 AI；生成式人工智慧",
+      "coll": "use generative AI to draft documentation",
+      "kind": "Vocabulary",
+      "example": "We use generative AI to draft documentation, but the engineers who built the feature verify each example.",
+      "exampleZh": "我們用生成式 AI 草擬文件，但每個範例都由開發該功能的工程師確認。"
+    },
+    {
+      "en": "debugging",
+      "ipa": "/diˈbʌɡɪŋ/",
+      "pos": "noun",
+      "zh": "除錯；找出並修正程式錯誤",
+      "coll": "a systematic approach to debugging",
+      "kind": "Vocabulary",
+      "example": "A systematic approach to debugging helped us trace the incorrect totals to a rounding error.",
+      "exampleZh": "有系統的除錯方式幫助我們查出，總額不正確是由四捨五入的錯誤造成的。"
+    },
+    {
+      "en": "AI fluency",
+      "ipa": "/ˌeɪ ˈaɪ ˈfluənsi/",
+      "pos": "noun phrase",
+      "zh": "熟練運用 AI 的能力",
+      "coll": "develop AI fluency",
+      "kind": "Vocabulary",
+      "example": "To develop AI fluency, she practised evaluating the tool’s suggestions rather than simply choosing the first one.",
+      "exampleZh": "為了熟練運用 AI，她練習評估工具提出的建議，而不是直接採用第一個。"
+    },
+    {
+      "en": "deliberate practice",
+      "ipa": "/dɪˈlɪbərət ˈpræktɪs/",
+      "pos": "noun phrase",
+      "zh": "刻意練習；針對特定能力的有目的練習",
+      "coll": "build expertise through deliberate practice",
+      "kind": "Vocabulary",
+      "example": "Through deliberate practice, he learned to write tests that isolate a single cause of failure.",
+      "exampleZh": "透過刻意練習，他學會撰寫能單獨檢驗某個失敗原因的測試。"
+    },
+    {
+      "en": "code review",
+      "ipa": "/ˈkoʊd rɪˌvju/",
+      "pos": "noun phrase",
+      "zh": "程式碼審查",
+      "coll": "conduct a code review",
+      "kind": "Vocabulary",
+      "example": "During code review, I asked the author to explain why the simpler implementation had been ruled out.",
+      "exampleZh": "在程式碼審查時，我請作者解釋為什麼排除了較簡單的實作方式。"
+    },
+    {
+      "en": "peer learning",
+      "ipa": "/ˈpɪr ˌlɝnɪŋ/",
+      "pos": "noun phrase",
+      "zh": "同儕學習",
+      "coll": "make time for peer learning",
+      "kind": "Vocabulary",
+      "example": "The team made time for peer learning by having developers compare how they had tested the same feature.",
+      "exampleZh": "團隊安排了同儕學習的時間，讓開發人員比較彼此如何測試同一項功能。"
+    }
+  ],
+  "shadow": [
+    "The patch is small, but I still want to understand why it works.",
+    "What would persuade you that this change is ready to go live?",
+    "I can follow the code; it’s the design choice I’m questioning.",
+    "Let’s use the review to compare the two approaches.",
+    "Once you’ve traced the error, explain why the first fix didn’t work.",
+    "I’d rather maintain a simple solution than inherit a clever one I can’t explain."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "The assistant suggested a fix for the incorrect totals. The tests pass now, but I’m not sure I could explain why."
+    },
+    {
+      "speaker": "Jon",
+      "line": "Let’s pick one example and trace how the old version calculated the total."
+    },
+    {
+      "speaker": "Maya",
+      "line": "It rounded each item before adding them. The new version rounds only after it adds them up."
+    },
+    {
+      "speaker": "Jon",
+      "line": "Right. Which of those does the requirement actually call for?"
+    },
+    {
+      "speaker": "Maya",
+      "line": "Rounding the final total. I’ll add a test with amounts that give different results under the two approaches."
+    },
+    {
+      "speaker": "Jon",
+      "line": "Good. That’ll show why the change matters, not just that the calculation returns a number."
+    },
+    {
+      "speaker": "Maya",
+      "line": "I’ll put the example in the review notes so the next person doesn’t have to work it out from scratch."
+    },
+    {
+      "speaker": "Jon",
+      "line": "Perfect. Send me the review when you’re ready, and I’ll check it against the requirement."
+    }
+  ],
+  "interview": "If you were designing an onboarding programme for junior developers who use AI coding assistants, which tasks would you ask them to do without AI at first, and how would you tell when they were ready to use it independently?",
+  "date": "2026-12-12",
+  "level": "c1",
+  "sources": [
+    {
+      "url": "https://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills",
+      "title": "AI can write code, but it can’t build these developer skills | TechRadar"
+    }
+  ],
+  "audioReady": true
+}
