@@ -1,5 +1,5 @@
 // Cloud library: no server credentials or AI API keys are used here.
-import { firebaseConfig } from './firebase-video-config.js';
+import { firebaseConfig } from './firebase-video-config.js?v=20261213-fb1';
 const $=id=>document.getElementById(id), bridge=window.videoLibraryBridge;
 const legacy='videoLessonsV1', shelf=uid=>'videoLessonsCloudV1:'+uid, allowed=uid=>'videoCloudAuthorizedV1:'+uid;
 const state=msg=>$('cloudState').textContent=msg;
