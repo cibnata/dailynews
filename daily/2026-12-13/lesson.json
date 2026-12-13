@@ -1,0 +1,180 @@
+{
+  "title": "GlobalFoundries and U.S. Department of Commerce agree $300 M R&D award to advance silicon photonics",
+  "category": "Technology Industry",
+  "source": "optics.org (SPIE)",
+  "sourceDate": "2026-12-10",
+  "sourceLevel": "C1 Advanced (estimated from the dense syntax and specialist photonics vocabulary; no CEFR level stated by the publisher).",
+  "sourceHeadline": "GlobalFoundries and U.S. Department of Commerce agree $300 M R&D award to advance silicon photonics",
+  "url": "https://www.optics.org/news/globalfoundries-and-u.s.-department-of-commerce-agree-300-m-randd-award-to-advance-silicon-photonics",
+  "articleMode": "faithful_adaptation",
+  "rightsUrl": "",
+  "rightsNote": "Educational adaptation of reporting by optics.org (SPIE); no permission for republication or audio adaptation was verified.",
+  "sourceExcerpt": "The award is expected to accelerate GF’s development",
+  "rightsType": "excerpt_only",
+  "article": [
+    "On December 9, the U.S. Department of Commerce confirmed that it had finalized a CHIPS Act research and development award for GlobalFoundries to establish the U.S. Photonics Technology Center. GlobalFoundries says it is eligible for up to US$300 million over five years, subject to milestones.",
+    "For GlobalFoundries, the silicon photonics work centers on how to manufacture optical connections at scale for AI data centers and high-performance computing. Gregg Bartlett, the company’s chief technology officer, said the award would help develop the materials, wafer technologies and packaging needed for high-volume production. The company is targeting greater bandwidth and energy efficiency five times that of current technology.",
+    "Separately, GlobalFoundries and PsiQuantum extended their seven-year collaboration by three years. PsiQuantum expects its total investment in the joint program, which includes development and manufacturing in upstate New York, to reach about US$360 million by the end of 2029.",
+    "In 2022, the partners consolidated 300 mm photonic wafer manufacturing in Malta, New York. PsiQuantum went on to announce its Omega chipset in 2025. Under the expanded agreement, the partners plan to produce circuits for test systems in California and Illinois. Those systems are intended to support a future utility-scale quantum computer in Queensland, Australia."
+  ],
+  "articleZh": [
+    "12 月 9 日，美國商務部證實，已敲定依據《晶片法》向格芯（GlobalFoundries）提供的研發補助，以設立美國光子技術中心。格芯表示，該公司可在五年內獲得最高 3 億美元的補助，條件是達成各項里程碑。",
+    "格芯的矽光子研發重點，在於如何為人工智慧資料中心與高效能運算大規模製造光學互連元件。格芯技術長葛雷格・巴特利特（Gregg Bartlett）表示，這筆補助將有助於開發大量生產所需的材料、晶圓技術與封裝技術。該公司的目標是提高頻寬，並將能源效率提升至現有技術的五倍。",
+    "另外，格芯與 PsiQuantum 將雙方已持續七年的合作再延長三年。PsiQuantum 預計，到 2029 年底，其在這項共同計畫中的總投資將達約 3.6 億美元；計畫涵蓋在紐約州北部進行的開發與製造。",
+    "2022 年，兩家公司將 300 毫米光子晶圓的製造業務整合至紐約州馬爾他。PsiQuantum 隨後於 2025 年發布了 Omega 晶片組。根據擴大後的協議，雙方計畫為加州與伊利諾州的測試系統生產電路。這些系統旨在支援未來於澳洲昆士蘭州設置的一部公用事業規模量子電腦。"
+  ],
+  "takeaways": [
+    "The federal R&D award ties up to US$300 million in funding over five years to milestones.",
+    "GlobalFoundries aims to bring optical connections into high-volume production while increasing bandwidth and targeting five times the energy efficiency of current technology.",
+    "The roughly US$360 million figure is PsiQuantum’s projected total investment in its joint program with GlobalFoundries by the end of 2029.",
+    "The extended quantum partnership links planned test systems in California and Illinois to a future utility-scale computer in Queensland."
+  ],
+  "terms": [
+    {
+      "en": "silicon photonics",
+      "ipa": "/ˈsɪlɪkən foʊˈtɑnɪks/",
+      "pos": "noun",
+      "zh": "矽光子學；矽光子技術",
+      "coll": "silicon photonics platform",
+      "kind": "Vocabulary",
+      "example": "Before committing to a silicon photonics platform, the team assessed whether it could meet the project’s manufacturing requirements.",
+      "exampleZh": "在決定採用矽光子平台之前，團隊先評估該平台能否符合專案的製造要求。"
+    },
+    {
+      "en": "subject to",
+      "ipa": "/ˈsʌbdʒɪkt tə/",
+      "pos": "prepositional phrase",
+      "zh": "以……為條件；須經……",
+      "coll": "subject to regulatory approval",
+      "kind": "Prepositional phrase",
+      "example": "The revised timetable is subject to approval, even though the partners have agreed on the scope of the work.",
+      "exampleZh": "儘管合作夥伴已就工作範圍達成共識，修訂後的時程仍須獲得核准。"
+    },
+    {
+      "en": "at scale",
+      "ipa": "/ət ˈskeɪl/",
+      "pos": "prepositional phrase",
+      "zh": "大規模地",
+      "coll": "manufacture at scale",
+      "kind": "Prepositional phrase",
+      "example": "A component that performs well in the lab can still take years to manufacture at scale.",
+      "exampleZh": "即使某個元件在實驗室中表現良好，也可能要花上數年才能實現大規模製造。"
+    },
+    {
+      "en": "high-performance computing",
+      "ipa": "/ˌhaɪ pɚˈfɔrməns kəmˈpjutɪŋ/",
+      "pos": "noun",
+      "zh": "高效能運算",
+      "coll": "high-performance computing workloads",
+      "kind": "Vocabulary",
+      "example": "The research team scheduled its most demanding high-performance computing workloads for periods when more capacity was available.",
+      "exampleZh": "研究團隊將資源需求最高的高效能運算工作安排在可用算力較多的時段。"
+    },
+    {
+      "en": "wafer",
+      "ipa": "/ˈweɪfɚ/",
+      "pos": "noun",
+      "zh": "晶圓",
+      "coll": "wafer fabrication",
+      "kind": "Vocabulary",
+      "example": "The engineers reviewed the defects found during wafer fabrication before deciding whether to change the process.",
+      "exampleZh": "工程師先檢視晶圓製造過程中發現的缺陷，再決定是否調整製程。"
+    },
+    {
+      "en": "packaging",
+      "ipa": "/ˈpækɪdʒɪŋ/",
+      "pos": "noun",
+      "zh": "封裝；封裝技術",
+      "coll": "advanced chip packaging",
+      "kind": "Vocabulary",
+      "example": "The designers revised the packaging so that the finished component would fit into the existing assembly.",
+      "exampleZh": "設計人員修改了封裝方式，以便將完成的元件裝入現有的組件。"
+    },
+    {
+      "en": "bandwidth",
+      "ipa": "/ˈbændwɪdθ/",
+      "pos": "noun",
+      "zh": "頻寬",
+      "coll": "increase available bandwidth",
+      "kind": "Vocabulary",
+      "example": "The upgrade increased available bandwidth, allowing the team to transfer larger datasets without extending the testing window.",
+      "exampleZh": "升級後，可用頻寬增加，讓團隊不必延長測試時段就能傳輸更大的資料集。"
+    },
+    {
+      "en": "consolidate",
+      "ipa": "/kənˈsɑləˌdeɪt/",
+      "pos": "verb",
+      "zh": "整合；集中",
+      "coll": "consolidate manufacturing operations",
+      "kind": "Vocabulary",
+      "example": "By consolidating manufacturing operations at one site, the company reduced the need to move equipment between facilities.",
+      "exampleZh": "公司將製造業務集中於同一據點，因而減少了在各廠區之間搬運設備的需求。"
+    },
+    {
+      "en": "utility-scale",
+      "ipa": "/ˈjuːˌtɪləti skeɪl/",
+      "pos": "adjective",
+      "zh": "公用事業規模的；可支援大規模實際應用的",
+      "coll": "utility-scale quantum computer",
+      "kind": "Vocabulary",
+      "example": "The proposal distinguishes between building a test system and developing a utility-scale quantum computer.",
+      "exampleZh": "這項提案將建置測試系統與開發公用事業規模的量子電腦區分開來。"
+    }
+  ],
+  "shadow": [
+    "The funding is subject to milestones.",
+    "The challenge is to manufacture optical connections at scale.",
+    "The company is targeting a fivefold gain in energy efficiency.",
+    "The projection covers the entire joint program.",
+    "The partners consolidated wafer manufacturing at one site.",
+    "The circuits are destined for two test systems."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "I’m leading the briefing with the CHIPS Act award. Is ‘up to $300 million over five years’ the right wording?"
+    },
+    {
+      "speaker": "Evan",
+      "line": "Yes. I’d put ‘subject to milestones’ in the same sentence so the funding terms are clear."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Then I’ll explain what GlobalFoundries wants to achieve: producing optical connections at scale."
+    },
+    {
+      "speaker": "Evan",
+      "line": "That’s a good place to bring in Bartlett’s point about materials, wafer technologies and packaging."
+    },
+    {
+      "speaker": "Maya",
+      "line": "I’ll also say the company is targeting higher bandwidth and five times the energy efficiency of current technology."
+    },
+    {
+      "speaker": "Evan",
+      "line": "Then give the PsiQuantum extension its own slide. The $360 million is PsiQuantum’s projection for its total investment in the joint program."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Right. I’ll close with the plans for circuits for the California and Illinois test systems."
+    },
+    {
+      "speaker": "Evan",
+      "line": "And tie those systems back to their purpose: supporting a future utility-scale quantum computer in Queensland."
+    }
+  ],
+  "interview": "How would you brief a non-specialist colleague on the two GlobalFoundries agreements while keeping the federal funding conditions, the manufacturing targets and PsiQuantum’s investment projection distinct?",
+  "date": "2026-12-13",
+  "level": "c1",
+  "sources": [
+    {
+      "url": "https://www.optics.org/news/globalfoundries-and-u.s.-department-of-commerce-agree-300-m-randd-award-to-advance-silicon-photonics",
+      "title": "GlobalFoundries and U.S. Department of Commerce agree $300 M R&D award to advance silicon photonics | optics.org"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries",
+      "title": "Department of Commerce Announces Finalization of CHIPS R&D Award with GlobalFoundries | NIST"
+    }
+  ],
+  "audioReady": true
+}
