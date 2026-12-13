@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email == 'REPLACE_WITH_OWNER_EMAIL';
+    }
+    function validVideo(videoId) {
+      return videoId.matches('^[A-Za-z0-9_-]{11}$')
+        && request.resource.data.keys().hasOnly(['title','addedAt'])
+        && request.resource.data.keys().hasAll(['title','addedAt'])
+        && request.resource.data.title is string
+        && request.resource.data.title.size() <= 500
+        && (request.resource.data.addedAt == null ||
+          (request.resource.data.addedAt is string &&
+           request.resource.data.addedAt.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$')));
+    }
+    match /users/{uid}/videos/{videoId} {
+      allow read: if owner(uid);
+      allow create, update: if owner(uid) && validVideo(videoId);
+      allow delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}
