@@ -10,7 +10,7 @@
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "sourceLevel": "",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "On December 11, 2026, the National Institute of Standards and Technology (NIST) published two preliminary documents under its new AI security initiative. The publications aim to help organizations address the increasingly complex cybersecurity and privacy challenges associated with advanced AI systems.",
     "The initiative builds on the established NIST SP 800-53 framework, adapting existing safeguards to address risks that are specific to AI. Its methodology helps organizations define the scope of their assessments, identify relevant risks, map those risks to appropriate controls, and tailor security measures to their operational environments.",
