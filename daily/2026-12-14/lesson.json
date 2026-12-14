@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-14",
+  "title": "Announcing Tacit Labs’ Series A",
+  "category": "Technology Industry / AI Evaluation",
+  "source": "Tacit Labs",
+  "sourceDate": "2026-12-10",
+  "sourceLevel": "C1 Advanced",
+  "sourceHeadline": "Announcing Tacit Labs’ Series A",
+  "url": "https://tacitlabs.co/blog/announcing-tacit-labs-series-a",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "rightsUrl": "",
+  "rightsNote": "",
+  "sourceExcerpt": "",
+  "level": "c1",
+  "article": [
+    "Tacit Labs announced a $48 million Series A funding round on December 10, led by Sequoia and Andreessen Horowitz. The research company aims to advance AI capabilities in the life sciences by turning complex scientific work into tasks that models can learn from and be assessed against. Andrew Reed of Sequoia is set to join its board.",
+    "The company collaborates with AI laboratories and hundreds of scientific specialists to develop training datasets, evaluation methods and realistic research environments. In June, it released LifeSciBench with OpenAI, covering a range of activities across drug discovery and development. Tacit Labs argues that sophisticated evaluation should reflect the interdependent decisions that scientists make throughout a research programme.",
+    "Its current approach draws on records from previous drug development programmes, including experimental results, laboratory notes and research discussions. These materials provide context for assessing a model’s reasoning rather than merely checking whether it reaches a particular answer. Scientific experts help define challenging tasks and articulate the judgement that underpins their decisions.",
+    "The new capital will enable Tacit Labs to expand its capacity, strengthen its technical infrastructure and recruit staff across research, engineering and operations. Its longer-term ambition is to support AI systems capable of undertaking increasingly complex scientific projects while human scientists guide research at a strategic level."
+  ],
+  "articleZh": [
+    "Tacit Labs 於 12 月 10 日宣布獲得 4,800 萬美元 A 輪融資，由紅杉資本與 Andreessen Horowitz 領投。這家研究公司希望將複雜的科學工作轉化為 AI 模型可學習、可評估的任務，藉此推進生命科學領域的 AI 能力。紅杉資本的 Andrew Reed 將加入其董事會。",
+    "該公司與 AI 實驗室及數百名科學領域專家合作，開發訓練資料集、評測方法與貼近實際的研究環境。今年六月，公司與 OpenAI 共同推出 LifeSciBench，涵蓋藥物探索與開發中的多種工作。Tacit Labs 認為，成熟的評測應反映科學家在整個研究計畫中所做的相互關聯決策。",
+    "目前採用的方法以先前藥物開發計畫的紀錄為基礎，包括實驗結果、實驗室筆記及研究討論。這些資料為評估模型的推理能力提供背景，而不只是檢查模型是否得出某個答案。科學專家則協助界定具挑戰性的任務，並明確表達其決策背後的專業判斷。",
+    "這筆新資金將使 Tacit Labs 擴充產能、強化技術基礎設施，並招募研究、工程與營運領域的人才。其長期目標是支援能執行日益複雜科學計畫的 AI 系統，同時由人類科學家在策略層面引導研究。"
+  ],
+  "takeaways": [
+    "Tacit Labs raised $48 million in its Series A round.",
+    "The company develops AI training and evaluation resources for the life sciences.",
+    "Scientific expertise and experimental records shape its evaluation tasks.",
+    "The funding will support infrastructure, research and recruitment."
+  ],
+  "terms": [
+    {
+      "en": "funding round",
+      "ipa": "/ˈfʌndɪŋ raʊnd/",
+      "pos": "noun phrase",
+      "zh": "融資輪次",
+      "coll": "close a funding round",
+      "kind": "Vocabulary",
+      "example": "The company closed a funding round to accelerate product development.",
+      "exampleZh": "該公司完成一輪融資，以加速產品開發。"
+    },
+    {
+      "en": "be assessed against",
+      "ipa": "/bi əˈsɛst əˈɡɛnst/",
+      "pos": "verb phrase",
+      "zh": "依據……進行評估",
+      "coll": "be assessed against agreed criteria",
+      "kind": "Verb phrase",
+      "example": "Each proposal will be assessed against the same criteria.",
+      "exampleZh": "每份提案都將依相同標準進行評估。"
+    },
+    {
+      "en": "interdependent",
+      "ipa": "/ˌɪntərdɪˈpɛndənt/",
+      "pos": "adjective",
+      "zh": "相互依存的",
+      "coll": "interdependent decisions",
+      "kind": "Vocabulary",
+      "example": "The project involves several interdependent workstreams.",
+      "exampleZh": "這項專案涉及數個相互依存的工作項目。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔ ɑn/",
+      "pos": "phrasal verb",
+      "zh": "運用；汲取",
+      "coll": "draw on prior experience",
+      "kind": "Verb phrase",
+      "example": "We can draw on prior experience when designing the assessment.",
+      "exampleZh": "設計評測時，我們可以運用以往的經驗。"
+    },
+    {
+      "en": "merely",
+      "ipa": "/ˈmɪrli/",
+      "pos": "adverb",
+      "zh": "僅僅；只是",
+      "coll": "merely checking results",
+      "kind": "Vocabulary",
+      "example": "The review involves more than merely checking the final report.",
+      "exampleZh": "審查不只是檢查最終報告。"
+    },
+    {
+      "en": "articulate",
+      "ipa": "/ɑrˈtɪkjəleɪt/",
+      "pos": "verb",
+      "zh": "清楚表達",
+      "coll": "articulate a rationale",
+      "kind": "Vocabulary",
+      "example": "The team should articulate its rationale before making a recommendation.",
+      "exampleZh": "團隊在提出建議前應清楚說明其理由。"
+    },
+    {
+      "en": "underpin",
+      "ipa": "/ˌʌndərˈpɪn/",
+      "pos": "verb",
+      "zh": "作為……的基礎；支撐",
+      "coll": "underpin a decision",
+      "kind": "Vocabulary",
+      "example": "Reliable evidence should underpin our decisions.",
+      "exampleZh": "可靠的證據應成為我們決策的基礎。"
+    },
+    {
+      "en": "undertake",
+      "ipa": "/ˌʌndərˈteɪk/",
+      "pos": "verb",
+      "zh": "承擔；執行",
+      "coll": "undertake complex projects",
+      "kind": "Vocabulary",
+      "example": "Our engineers are ready to undertake a more complex project.",
+      "exampleZh": "我們的工程師已準備好承擔更複雜的專案。"
+    },
+    {
+      "en": "at a strategic level",
+      "ipa": "/æt ə strəˈtidʒɪk ˈlɛvəl/",
+      "pos": "prepositional phrase",
+      "zh": "在策略層面",
+      "coll": "guide decisions at a strategic level",
+      "kind": "Prepositional phrase",
+      "example": "The committee oversees the initiative at a strategic level.",
+      "exampleZh": "委員會在策略層面監督此項計畫。"
+    }
+  ],
+  "shadow": [
+    "Tacit Labs has announced a Series A funding round.",
+    "The company works with scientific specialists.",
+    "Its evaluation methods reflect interdependent decisions.",
+    "The approach draws on real research records.",
+    "Experts articulate the judgement behind their decisions.",
+    "The new funding will help the company recruit additional staff."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "Did you see the news about Tacit Labs?"
+    },
+    {
+      "speaker": "James",
+      "line": "I did. They’ve just raised forty-eight million dollars."
+    },
+    {
+      "speaker": "Maya",
+      "line": "What caught my attention was their approach to model evaluation."
+    },
+    {
+      "speaker": "James",
+      "line": "Right. They’re drawing on real scientific research records."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Could we adopt a similar approach for our own evaluation framework?"
+    },
+    {
+      "speaker": "James",
+      "line": "Absolutely. We’d need domain experts to design the tasks."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Let’s discuss it with the team at our next meeting."
+    },
+    {
+      "speaker": "James",
+      "line": "Sounds good. I’ll put together a few examples."
+    }
+  ],
+  "interview": "How would you design an evaluation framework that captures expert judgement rather than just checking final answers?",
+  "sources": [
+    {
+      "title": "Announcing Tacit Labs’ Series A",
+      "url": "https://tacitlabs.co/blog/announcing-tacit-labs-series-a"
+    },
+    {
+      "title": "Investing in Tacit Labs",
+      "url": "https://a16z.com/announcement/investing-in-tacit-labs/"
+    }
+  ],
+  "audioReady": false
+}
