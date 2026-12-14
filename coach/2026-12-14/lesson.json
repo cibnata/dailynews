@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-14",
+  "title": "NIST Moves to Strengthen AI Security Governance",
+  "category": "Cybersecurity / AI Governance",
+  "source": "NIST",
+  "sourceDate": "2026-12-11",
+  "sourceHeadline": "Control Overlays for SI Systems: NIST Invites Public Comment on the New IR 8605 Series",
+  "url": "https://csrc.nist.gov/News/2026/nist-ir-8605-ipd-series-released-for-comments",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "",
+  "audioReady": false,
+  "article": [
+    "On December 11, 2026, the National Institute of Standards and Technology (NIST) published two preliminary documents under its new AI security initiative. The publications aim to help organizations address the increasingly complex cybersecurity and privacy challenges associated with advanced AI systems.",
+    "The initiative builds on the established NIST SP 800-53 framework, adapting existing safeguards to address risks that are specific to AI. Its methodology helps organizations define the scope of their assessments, identify relevant risks, map those risks to appropriate controls, and tailor security measures to their operational environments.",
+    "The first two publications introduce a common methodology and a set of proposed safeguards for predictive AI systems. NIST intends to expand the series in 2027 to include generative AI, agentic AI, and secure AI software development.",
+    "An important aspect of the approach is its emphasis on security throughout the AI system's life cycle. By clarifying how safeguards apply at different stages, the framework aims to strengthen coordination and accountability among organizations involved in the AI supply chain.",
+    "NIST is soliciting feedback from industry professionals, researchers, and other stakeholders. The public consultation period will remain open until February 12, 2027. Their feedback will help inform the further development of the framework."
+  ],
+  "articleZh": [
+    "2026 年 12 月 11 日，美國國家標準暨技術研究院（NIST）宣布其新版 AI 安全倡議下的兩份初步文件。這些文件旨在協助組織因應進階 AI 系統日益複雜的資安與隱私挑戰。",
+    "此倡議以既有的 NIST SP 800-53 架構為基礎，調整現行防護措施，以因應 AI 特有的風險。其方法論協助組織界定評估範圍、辨識相關風險、將風險對應適當的控制措施，並依照實際運作環境調整安全措施。",
+    "前兩份文件介紹一套共通方法論，以及一組針對預測式 AI 系統提出的防護措施。NIST 計畫於 2027 年擴充此系列，涵蓋生成式 AI、代理型 AI 與 AI 軟體安全開發。",
+    "這項方法的一個重點，是強調 AI 系統整個生命週期的安全。透過釐清如何在不同階段應用防護措施，此架構旨在加強 AI 供應鏈各組織之間的協調及課責。",
+    "NIST 正向產業專業人士、研究人員及其他利害關係人徵求意見。公開諮詢期間將持續至 2027 年 2 月 12 日，這些意見將為架構的後續發展提供參考。"
+  ],
+  "takeaways": [
+    "NIST released two preliminary AI security publications on December 11, 2026.",
+    "The new initiative builds on NIST SP 800-53 and tailors controls to AI-specific risks.",
+    "The initial drafts cover a common methodology and predictive AI; further guidance is planned for 2027.",
+    "Life-cycle security, supply-chain coordination and accountability are central to the approach.",
+    "The public consultation remains open until February 12, 2027."
+  ],
+  "shadow": [
+    "NIST has put forward new guidance for securing advanced AI systems.",
+    "The initiative builds on existing cybersecurity standards.",
+    "Organizations can tailor security controls to their specific needs.",
+    "The initial drafts focus on a common methodology and predictive AI.",
+    "Further guidance on generative AI and autonomous agents is planned for 2027."
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "line": "Have you had a chance to look at the new NIST guidelines?"
+    },
+    {
+      "speaker": "B",
+      "line": "Yeah, I went through them this morning. They're pretty relevant to our project."
+    },
+    {
+      "speaker": "A",
+      "line": "Do you think we could incorporate them into our evaluation framework?"
+    },
+    {
+      "speaker": "B",
+      "line": "Absolutely. We just need to figure out which controls apply to our use cases."
+    },
+    {
+      "speaker": "A",
+      "line": "Fair enough. Shall we go over them at tomorrow's meeting?"
+    },
+    {
+      "speaker": "B",
+      "line": "Sounds good. I'll put together a brief summary beforehand."
+    },
+    {
+      "speaker": "A",
+      "line": "Perfect. That should help us get everyone on the same page."
+    },
+    {
+      "speaker": "B",
+      "line": "Exactly. Let's take it from there."
+    }
+  ],
+  "interview": "How would you explain the value of the new NIST guidance to an international partner, and how could your organization apply it to AI evaluation?",
+  "sources": [
+    {
+      "title": "NIST official announcement — December 11, 2026",
+      "url": "https://csrc.nist.gov/News/2026/nist-ir-8605-ipd-series-released-for-comments"
+    },
+    {
+      "title": "NIST IR 8605 — Overview and Methodology (draft)",
+      "url": "https://csrc.nist.gov/pubs/ir/8605/ipd"
+    },
+    {
+      "title": "NIST IR 8605A — Controls for Securing Predictive SI Systems (draft)",
+      "url": "https://csrc.nist.gov/pubs/ir/8605/a/ipd"
+    }
+  ],
+  "terms": [
+    {
+      "en": "put forward",
+      "ipa": "/pʊt ˈfɔrwɚd/",
+      "pos": "phrasal verb",
+      "zh": "提出、提議",
+      "coll": "put forward a proposal",
+      "kind": "核心動詞片語",
+      "example": "The research team has put forward a new evaluation framework.",
+      "exampleZh": "研究團隊提出了一套新的評測架構。"
+    },
+    {
+      "en": "build on",
+      "ipa": "/bɪld ɑn/",
+      "pos": "phrasal verb",
+      "zh": "以既有基礎進一步發展",
+      "coll": "build on existing standards",
+      "kind": "核心動詞片語",
+      "example": "Our approach builds on internationally recognized standards.",
+      "exampleZh": "我們的方法以國際認可的標準為基礎。"
+    },
+    {
+      "en": "tailor A to B",
+      "ipa": "/ˈteɪlɚ/",
+      "pos": "verb phrase",
+      "zh": "依據 B 的需求調整 A",
+      "coll": "tailor security controls to operational needs",
+      "kind": "核心動詞片語",
+      "example": "We need to tailor the evaluation framework to our client's requirements.",
+      "exampleZh": "我們需要依據客戶需求調整評測架構。"
+    },
+    {
+      "en": "preliminary",
+      "ipa": "/prɪˈlɪməˌnɛri/",
+      "pos": "adjective",
+      "zh": "初步的",
+      "coll": "preliminary findings",
+      "example": "The preliminary findings helped the team refine its assessment.",
+      "exampleZh": "初步研究結果協助團隊調整評估。"
+    },
+    {
+      "en": "initiative",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "pos": "noun",
+      "zh": "倡議、推動計畫",
+      "coll": "launch an initiative",
+      "example": "Several organizations are involved in the initiative.",
+      "exampleZh": "多個組織參與這項倡議。"
+    },
+    {
+      "en": "safeguard",
+      "ipa": "/ˈseɪfˌɡɑrd/",
+      "pos": "noun",
+      "zh": "防護措施",
+      "coll": "implement safeguards",
+      "example": "The organization implemented safeguards to protect sensitive information.",
+      "exampleZh": "該組織實施防護措施，以保護敏感資訊。"
+    },
+    {
+      "en": "methodology",
+      "ipa": "/ˌmɛθəˈdɑlədʒi/",
+      "pos": "noun",
+      "zh": "方法論",
+      "coll": "evaluation methodology",
+      "example": "The researchers documented their evaluation methodology.",
+      "exampleZh": "研究人員記錄其評測方法論。"
+    },
+    {
+      "en": "accountability",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "pos": "noun",
+      "zh": "課責、問責",
+      "coll": "strengthen accountability",
+      "example": "Clear responsibilities help strengthen accountability.",
+      "exampleZh": "明確的責任有助於強化課責。"
+    },
+    {
+      "en": "solicit",
+      "ipa": "/səˈlɪsɪt/",
+      "pos": "verb",
+      "zh": "徵求",
+      "coll": "solicit feedback",
+      "example": "The committee will solicit feedback from industry partners.",
+      "exampleZh": "委員會將向產業合作夥伴徵求意見。"
+    },
+    {
+      "en": "consultation",
+      "ipa": "/ˌkɑnsəlˈteɪʃən/",
+      "pos": "noun",
+      "zh": "諮詢",
+      "coll": "public consultation",
+      "example": "The public consultation remains open.",
+      "exampleZh": "公開諮詢仍在進行中。"
+    },
+    {
+      "en": "map A to B",
+      "ipa": "/mæp/",
+      "pos": "verb phrase",
+      "zh": "將 A 對應至 B",
+      "coll": "map risks to controls",
+      "example": "We map each risk to an appropriate control.",
+      "exampleZh": "我們將每項風險對應到適當的控制措施。"
+    },
+    {
+      "en": "throughout",
+      "ipa": "/θruˈaʊt/",
+      "pos": "preposition",
+      "zh": "貫穿、在整個期間",
+      "coll": "throughout the system's life cycle",
+      "example": "We monitor security throughout the system's life cycle.",
+      "exampleZh": "我們在系統的整個生命週期中持續監控安全性。"
+    }
+  ]
+}
