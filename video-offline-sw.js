@@ -1,6 +1,6 @@
 // Cache only public video page code and Firebase CDN SDK. Never cache private responses.
-const CACHE='dailynews-video-offline-v2';
-const VERSION='20261213-fb1';
+const CACHE='dailynews-video-offline-v3';
+const VERSION='20261214-cc2';
 const paths=['video-learning.html','video-cloud.js','firebase-video-config.js'].map(x=>new URL(x,self.registration.scope).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const c=await caches.open(CACHE);

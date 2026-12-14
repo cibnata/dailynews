@@ -1,0 +1,64 @@
+name: English Coach Audio
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'coach/**/lesson.json'
+      - '.github/workflows/coach-audio.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: daily-news-generation
+  cancel-in-progress: false
+jobs:
+  coach-audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare audio tools
+        run: |
+          npm install --no-save --package-lock=false ws@8.18.3
+          command -v ffmpeg && command -v ffprobe || { sudo apt-get update && sudo apt-get install -y ffmpeg; }
+          if [[ "$(TZ=Asia/Taipei date +%F)" > "2027-02-25" ]]; then
+            python -m pip install faster-whisper==1.2.1
+          fi
+      - name: Narrate existing coach articles only
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module -e 'import fs from "node:fs";const ix=JSON.parse(fs.readFileSync("coach/index.json","utf8"));for(const {date} of ix){if(!/^\d{4}-\d{2}-\d{2}$/.test(date))continue;const dir="coach/"+date;const p=dir+"/lesson.json";if(!fs.existsSync(p))continue;const d=JSON.parse(fs.readFileSync(p,"utf8"));const names=["article-slow","article-natural","dialogue-dual",...(d.shadow||[]).map((_,i)=>"shadow-"+(i+1))];if(!d.audioReady||!names.every(n=>fs.existsSync(dir+"/"+n+".mp3")&&fs.statSync(dir+"/"+n+".mp3").size>1000))console.log(date)}' > /tmp/coach-audio-dates
+          result=0
+          while IFS= read -r date; do
+            [[ -n "$date" ]] || continue
+            LESSON_COLLECTION=coach LESSON_DATE="$date" node scripts/generate-daily-news.mjs || result=1
+            SCOPE=coach LESSON_DIR="coach/$date" node scripts/align-audio.mjs || result=1
+          done < /tmp/coach-audio-dates
+          exit "$result"
+      - name: Publish available audio and readiness
+        if: ${{ always() && !cancelled() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ -d coach ]] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add coach/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish natural voice audio for English coach lessons"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1
