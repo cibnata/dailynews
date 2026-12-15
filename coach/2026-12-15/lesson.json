@@ -10,7 +10,7 @@
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "sourceLevel": "C1 Advanced (estimated from its specialist business and technical language)",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "On December 11, Hitachi and Sakana AI announced a strategic alliance covering cyber defense and sovereign AI. The collaboration brings together the AI research capabilities of Sakana AI and Hitachi’s experience with industrial equipment and essential public infrastructure. Both firms intend to make the adoption of physical AI safer and more dependable.",
     "One part of the initiative will draw on Sakana AI’s cybersecurity models and Hitachi’s knowledge of operational technology. The partners plan to develop a platform that helps specialists assess security weaknesses and their consequences for equipment and business operations. Experts will retain responsibility for deciding whether to proceed with remediation in real systems.",
