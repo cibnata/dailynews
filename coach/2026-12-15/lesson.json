@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-15",
+  "title": "Hitachi and Sakana AI Join Forces on Cybersecurity and Sovereign AI",
+  "category": "Business / Sovereign AI / Cyber Defense",
+  "source": "Hitachi and Sakana AI",
+  "sourceDate": "2026-12-11",
+  "sourceHeadline": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI",
+  "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated from its specialist business and technical language)",
+  "audioReady": false,
+  "article": [
+    "On December 11, Hitachi and Sakana AI announced a strategic alliance covering cyber defense and sovereign AI. The collaboration brings together the AI research capabilities of Sakana AI and Hitachi’s experience with industrial equipment and essential public infrastructure. Both firms intend to make the adoption of physical AI safer and more dependable.",
+    "One part of the initiative will draw on Sakana AI’s cybersecurity models and Hitachi’s knowledge of operational technology. The partners plan to develop a platform that helps specialists assess security weaknesses and their consequences for equipment and business operations. Experts will retain responsibility for deciding whether to proceed with remediation in real systems.",
+    "The other strand of the partnership focuses on a sovereign AI platform built around models developed and maintained in Japan. Among the models under development is Sakana Sawara, with a small-scale version planned for spring 2027. The partners will also incorporate lessons from cyber defense into guardrails for AI agents.",
+    "Hitachi plans to use the joint research to strengthen HMAX Cyber, its service for operational resilience. Sakana AI says the technology will be validated in environments such as railways, energy and manufacturing. The partnership illustrates how a technology provider and an industrial company can combine expertise to support business continuity."
+  ],
+  "articleZh": [
+    "日立與 Sakana AI 於 12 月 11 日宣布建立涵蓋資安防禦與主權 AI 的策略聯盟。這項合作結合 Sakana AI 的人工智慧研發能力，以及日立在工業設備和重要公共基礎設施方面的經驗。兩家公司希望讓實體 AI 的導入更加安全可靠。",
+    "這項計畫的一部分將運用 Sakana AI 的資安模型及日立的營運技術專業。合作雙方計畫開發平台，協助專家評估安全弱點，以及這些弱點對設備和營運造成的影響。在實際系統中是否進行修補，仍由專家負責做出決定。",
+    "合作的另一個重點是以在日本開發和維護的模型為基礎，建立主權 AI 平台。其中正在開發的模型包括 Sakana Sawara，其小型版本預計於 2027 年春季發布。合作雙方也將把資安防禦所累積的經驗納入 AI 代理的安全護欄。",
+    "日立計畫將共同研究成果用於強化 HMAX Cyber 營運韌性服務。Sakana AI 表示，相關技術將在鐵路、能源和製造等環境中進行驗證。此合作說明科技供應商和工業企業如何結合專業能力，以維持營運持續性。"
+  ],
+  "takeaways": [
+    "The alliance combines AI research with industrial and infrastructure expertise.",
+    "Human experts retain the final decision on remediation in deployed systems.",
+    "The sovereign AI initiative focuses on models developed and maintained in Japan.",
+    "Joint research will support Hitachi’s operational resilience services."
+  ],
+  "shadow": [
+    "Hitachi and Sakana AI have formed a strategic alliance.",
+    "The two companies will work on cyber defense.",
+    "The partnership also focuses on sovereign AI.",
+    "Human experts will make the final remediation decisions.",
+    "The aim is to strengthen operational resilience."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "Have you seen the news about Hitachi’s new AI partnership?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Yeah, I have. It looks like they’re combining research with industrial expertise."
+    },
+    {
+      "speaker": "Maya",
+      "line": "What stood out to me was their focus on sovereign AI."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Same here. Keeping control of models and data is a big deal."
+    },
+    {
+      "speaker": "Maya",
+      "line": "How would we assess a platform like that for our customers?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "I’d start by looking at reliability and human oversight."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Good point. Let’s bring that up in tomorrow’s meeting."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Sounds good. I’ll put together a few evaluation criteria."
+    }
+  ],
+  "interview": "How would you explain the value of combining AI research with industrial expertise to an international technology partner?",
+  "sources": [
+    {
+      "title": "Hitachi official announcement — December 11, 2026",
+      "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/"
+    },
+    {
+      "title": "Sakana AI — Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI",
+      "url": "https://sakana.ai/hitachi-sakanaai/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "strategic alliance",
+      "ipa": "/strəˈtidʒɪk əˈlaɪəns/",
+      "pos": "noun phrase",
+      "zh": "策略聯盟；長期合作關係",
+      "coll": "form a strategic alliance",
+      "kind": "核心名詞片語",
+      "example": "The two companies formed a strategic alliance to develop new services.",
+      "exampleZh": "兩家公司建立策略聯盟，共同開發新服務。"
+    },
+    {
+      "en": "sovereign AI",
+      "ipa": "/ˈsɑvrən ˌeɪ ˈaɪ/",
+      "pos": "noun phrase",
+      "zh": "主權 AI；強調對模型、資料及運算資源自主掌控",
+      "coll": "build a sovereign AI platform",
+      "kind": "核心名詞片語",
+      "example": "The organization is investing in a sovereign AI platform.",
+      "exampleZh": "該組織正在投資建置主權 AI 平台。"
+    },
+    {
+      "en": "remediation",
+      "ipa": "/rɪˌmidiˈeɪʃən/",
+      "pos": "noun",
+      "zh": "修補；補救措施",
+      "coll": "approve remediation",
+      "kind": "核心單字",
+      "example": "Security experts must approve remediation before changes are made.",
+      "exampleZh": "資安專家必須先核准補救措施，才能進行變更。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔ ɑn/",
+      "pos": "phrasal verb",
+      "zh": "運用；借助",
+      "coll": "draw on practical experience",
+      "kind": "Verb phrase",
+      "example": "We draw on practical experience when developing evaluation criteria.",
+      "exampleZh": "我們在制定評測標準時運用實務經驗。"
+    },
+    {
+      "en": "operational technology",
+      "ipa": "/ˌɑpəˈreɪʃənəl tɛkˈnɑlədʒi/",
+      "pos": "noun phrase",
+      "zh": "營運技術；用於監控及管理實體設備與流程的技術",
+      "coll": "operational technology systems",
+      "kind": "Vocabulary",
+      "example": "The team specializes in protecting operational technology systems.",
+      "exampleZh": "該團隊專精於營運技術系統的防護。"
+    },
+    {
+      "en": "retain responsibility for",
+      "ipa": "/rɪˈteɪn rɪˌspɑnsəˈbɪləti fɔr/",
+      "pos": "verb phrase",
+      "zh": "保有對……的責任",
+      "coll": "retain responsibility for final approval",
+      "kind": "Verb phrase",
+      "example": "The manager retains responsibility for final approval.",
+      "exampleZh": "主管仍負責最終核准。"
+    },
+    {
+      "en": "guardrail",
+      "ipa": "/ˈɡɑrdˌreɪl/",
+      "pos": "noun",
+      "zh": "安全護欄；限制系統行為的規範或機制",
+      "coll": "incorporate guardrails",
+      "kind": "Vocabulary",
+      "example": "The developers incorporated guardrails into the new application.",
+      "exampleZh": "開發人員將安全護欄納入新應用程式。"
+    },
+    {
+      "en": "operational resilience",
+      "ipa": "/ˌɑpəˈreɪʃənəl rɪˈzɪliəns/",
+      "pos": "noun phrase",
+      "zh": "營運韌性；面對中斷時維持與恢復營運的能力",
+      "coll": "strengthen operational resilience",
+      "kind": "Vocabulary",
+      "example": "Regular testing helps strengthen operational resilience.",
+      "exampleZh": "定期測試有助於強化營運韌性。"
+    },
+    {
+      "en": "business continuity",
+      "ipa": "/ˈbɪznəs ˌkɑntəˈnuəti/",
+      "pos": "noun phrase",
+      "zh": "營運持續性",
+      "coll": "support business continuity",
+      "kind": "Vocabulary",
+      "example": "The new framework is designed to support business continuity.",
+      "exampleZh": "新架構旨在支援營運持續性。"
+    }
+  ]
+}
