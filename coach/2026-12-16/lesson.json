@@ -10,7 +10,7 @@
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "sourceLevel": "C1 Advanced (estimated from professional governance and regulatory vocabulary)",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "Artificial intelligence is increasingly being used to carry out tasks independently, creating challenges for organizations that must determine who is responsible for the results. On December 7, the law firm VdA reported its contribution to a World Economic Forum briefing on governance for agentic AI, developed with Cognizant as a knowledge partner.",
     "The paper proposes defining a governance boundary around a particular system or group of agents. Within that boundary, an accountable owner would be responsible for outcomes, while explicit restrictions would determine which actions, resources and tools agents could use. The framework also calls for mechanisms that enable people to intervene and suspend activity when necessary.",
