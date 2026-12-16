@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "title": "Who Is Accountable When AI Agents Act?",
+  "category": "Business / Agentic AI Governance",
+  "source": "VdA / World Economic Forum",
+  "sourceDate": "2026-12-07",
+  "sourceHeadline": "VdA contributes to World Economic Forum paper on Agentic AI governance",
+  "url": "https://www.vda.pt/en/media/news-and-media/vda-contributes-to-world-economic-forum-paper-on-agentic-ai-governance/29015/",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated from professional governance and regulatory vocabulary)",
+  "audioReady": false,
+  "article": [
+    "Artificial intelligence is increasingly being used to carry out tasks independently, creating challenges for organizations that must determine who is responsible for the results. On December 7, the law firm VdA reported its contribution to a World Economic Forum briefing on governance for agentic AI, developed with Cognizant as a knowledge partner.",
+    "The paper proposes defining a governance boundary around a particular system or group of agents. Within that boundary, an accountable owner would be responsible for outcomes, while explicit restrictions would determine which actions, resources and tools agents could use. The framework also calls for mechanisms that enable people to intervene and suspend activity when necessary.",
+    "Organizations would begin by identifying the nature of their AI systems and establishing the appropriate governance boundaries. They would then assess the risks arising from the agents’ autonomy and potential impact, introduce proportionate controls, and maintain a record of decisions and responsibilities. The process would be repeated as systems evolve or undergo substantial changes.",
+    "For enterprise leaders, the implications extend beyond regulatory compliance. The framework offers a way to allocate responsibility across interconnected workflows and make oversight part of everyday operations. As companies delegate more complex work to AI, clearly defined authority and ongoing assurance become increasingly important to the management of organizational risk."
+  ],
+  "articleZh": [
+    "人工智慧日益被用於獨立執行任務，使必須釐清由誰對結果負責的組織面臨新的挑戰。12 月 7 日，法律事務所 VdA 宣布參與世界經濟論壇一份有關代理式 AI 治理的簡報報告，該報告由 Cognizant 擔任知識合作夥伴。",
+    "報告建議針對特定系統或一組代理人劃定治理邊界。在該邊界內，一位明確負有責任的負責人須對結果負責，而明確的限制則決定代理人可以執行哪些動作、使用哪些資源與工具。此架構也要求建立必要時讓人員介入並暫停活動的機制。",
+    "組織應首先辨識 AI 系統的性質，並建立適當的治理邊界。接著，評估代理人的自主性及潛在影響所產生的風險，導入合乎風險程度的控制措施，並維護決策與責任紀錄。隨著系統演進或發生重大變更，這個流程應反覆進行。",
+    "對企業領導人而言，其影響不只涉及法規遵循。這個架構提供了一種在相互連結的工作流程中分配責任，並將監督納入日常營運的方法。當企業將更複雜的工作交由 AI 執行時，明確界定權限與持續確保系統符合要求，對組織風險管理變得越來越重要。"
+  ],
+  "takeaways": [
+    "AI agents create a need to establish clear responsibility for outcomes.（明確界定 AI 代理人行動的責任歸屬。）",
+    "Governance boundaries define permitted actions and resources.（治理邊界界定授權的行動與資源。）",
+    "Controls should be proportionate to the level of risk.（控制措施應符合風險程度。）",
+    "Oversight and assurance need to evolve alongside AI systems.（監督與持續確認機制應隨系統演進。）"
+  ],
+  "shadow": [
+    "AI agents can carry out tasks independently.",
+    "Every system needs an accountable owner.",
+    "We need to define what the agents can access.",
+    "People must be able to intervene when necessary.",
+    "Controls should reflect the level of risk.",
+    "As systems evolve, oversight must evolve as well."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalia",
+      "line": "How’s the agent rollout coming along?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Pretty well. We’ve got the first workflow up and running."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Great. Who’s accountable if something goes wrong?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "We’re putting a governance framework in place."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Sounds good. Can we go over the approval process?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Absolutely. We’ll make sure managers can step in when needed."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Let’s get everyone on the same page before we scale up."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Agreed. I’ll set up a quick meeting."
+    }
+  ],
+  "interview": "How would you allocate responsibility when introducing AI agents into a government organization?",
+  "sources": [
+    {
+      "title": "VdA — VdA contributes to World Economic Forum paper on Agentic AI governance (2026-12-07)",
+      "url": "https://www.vda.pt/en/media/news-and-media/vda-contributes-to-world-economic-forum-paper-on-agentic-ai-governance/29015/"
+    },
+    {
+      "title": "World Economic Forum — The Unit of Governance: Mapping Accountability for Agentic AI (December 2026)",
+      "url": "https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf"
+    }
+  ],
+  "terms": [
+    {
+      "en": "accountable",
+      "ipa": "/əˈkaʊntəbəl/",
+      "pos": "adjective",
+      "zh": "負有責任的；須對結果負責",
+      "coll": "be accountable for outcomes",
+      "kind": "核心單字",
+      "example": "The project director is accountable for the final outcome.",
+      "exampleZh": "專案總監須對最終成果負責。"
+    },
+    {
+      "en": "intervene",
+      "ipa": "/ˌɪntɚˈviːn/",
+      "pos": "verb",
+      "zh": "介入、干預",
+      "coll": "intervene when necessary",
+      "kind": "核心單字",
+      "example": "A manager can intervene when necessary.",
+      "exampleZh": "主管可在必要時介入。"
+    },
+    {
+      "en": "proportionate",
+      "ipa": "/prəˈpɔːrʃənət/",
+      "pos": "adjective",
+      "zh": "相稱的；符合程度的",
+      "coll": "proportionate controls",
+      "kind": "核心單字",
+      "example": "We need controls proportionate to the level of risk.",
+      "exampleZh": "我們需要符合風險程度的控制措施。"
+    },
+    {
+      "en": "carry out",
+      "ipa": "/ˈkæri aʊt/",
+      "pos": "phrasal verb",
+      "zh": "執行、進行",
+      "coll": "carry out a task / an assessment",
+      "kind": "動詞片語",
+      "example": "The agent can carry out routine tasks.",
+      "exampleZh": "代理人可以執行例行任務。"
+    },
+    {
+      "en": "arise from",
+      "ipa": "/əˈraɪz frəm/",
+      "pos": "verb phrase",
+      "zh": "源自、由……引起",
+      "coll": "risks arise from automation",
+      "kind": "動詞片語",
+      "example": "New risks may arise from excessive permissions.",
+      "exampleZh": "過度授權可能引發新的風險。"
+    },
+    {
+      "en": "undergo",
+      "ipa": "/ˌʌndɚˈɡoʊ/",
+      "pos": "verb",
+      "zh": "經歷、接受（變更、評估）",
+      "coll": "undergo substantial changes",
+      "kind": "單字",
+      "example": "The platform will undergo a security assessment.",
+      "exampleZh": "平台將接受安全評估。"
+    },
+    {
+      "en": "beyond regulatory compliance",
+      "ipa": "/bɪˈjɑːnd ˈreɡjələtɔːri kəmˈplaɪəns/",
+      "pos": "prepositional phrase",
+      "zh": "超越法規遵循的範疇",
+      "coll": "go beyond regulatory compliance",
+      "kind": "介詞片語",
+      "example": "Our governance strategy goes beyond regulatory compliance.",
+      "exampleZh": "我們的治理策略超越法規遵循的範疇。"
+    },
+    {
+      "en": "allocate responsibility",
+      "ipa": "/ˈæləkeɪt rɪˌspɑːnsəˈbɪləti/",
+      "pos": "verb phrase",
+      "zh": "分配責任",
+      "coll": "allocate responsibility across teams",
+      "kind": "動詞片語",
+      "example": "We need to allocate responsibility across departments.",
+      "exampleZh": "我們需要在各部門之間分配責任。"
+    },
+    {
+      "en": "delegate",
+      "ipa": "/ˈdeləɡeɪt/",
+      "pos": "verb",
+      "zh": "委派、授權",
+      "coll": "delegate tasks to AI",
+      "kind": "單字",
+      "example": "The supervisor can delegate routine work to an AI agent.",
+      "exampleZh": "主管可以把例行工作交給 AI 代理人。"
+    },
+    {
+      "en": "assurance",
+      "ipa": "/əˈʃʊrəns/",
+      "pos": "noun",
+      "zh": "確信、確保符合要求的機制",
+      "coll": "ongoing assurance / quality assurance",
+      "kind": "單字",
+      "example": "Ongoing assurance helps teams manage AI risk.",
+      "exampleZh": "持續的確保機制有助團隊管理 AI 風險。"
+    }
+  ]
+}
