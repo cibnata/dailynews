@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-17",
+  "title": "U.S. Sets Out Tariff Adjustment Process for Drone Manufacturing",
+  "category": "Drone Industry / Supply Chains / Trade Policy",
+  "source": "U.S. Department of Commerce, Bureau of Industry and Security (Federal Register)",
+  "sourceDate": "2026-12-15",
+  "sourceLevel": "C1 Advanced (estimated from regulatory and commercial vocabulary)",
+  "sourceHeadline": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=102",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "public_domain",
+  "rightsUrl": "",
+  "rightsNote": "Original U.S. federal notice; educational paraphrase.",
+  "sourceExcerpt": "",
+  "level": "c1",
+  "audioReady": false,
+  "article": [
+    "On December 15, the United States Department of Commerce published a notice outlining how manufacturers of unmanned aircraft systems and related components can apply for agreements supporting domestic production. The measure follows an August presidential proclamation that introduced tariffs on certain imported products in the sector for national security reasons.",
+    "Under the newly announced process, companies proposing to establish or expand manufacturing facilities in the United States may seek tariff relief linked to their investment. The government will consider project schedules, prospective output, investment commitments and the commercial feasibility of the proposed plans. Approved arrangements may allow qualifying imports during the construction period.",
+    "Applications require manufacturers to provide information about their corporate ownership, existing production arrangements and planned capital expenditure. Companies must also explain how their projects will contribute to domestic manufacturing capacity. The procedures are intended to connect temporary tariff adjustments with substantive investment in the American industrial base rather than treating imports and manufacturing plans as unrelated matters.",
+    "From a commercial perspective, the notice highlights the growing relevance of supply-chain localization for aviation companies. Firms operating across borders may need to evaluate their manufacturing footprint alongside investment costs and trade exposure. The initiative provides another example of how industrial policy can influence decisions about where companies establish production and allocate resources."
+  ],
+  "articleZh": [
+    "12 月 15 日，美國商務部發布公告，說明無人航空系統及相關零組件製造商如何申請支持美國境內生產的協議。這項措施延續 8 月的總統公告，該公告基於國家安全理由，對產業中特定進口產品課徵關稅。",
+    "依據新公告的程序，計畫在美國設立或擴建製造設施的企業，可以申請與其投資相關的關稅減免。政府將考量專案時程、預期產量、投資承諾與計畫的商業可行性。經核准的安排可能允許在建設期間進口符合條件的產品。",
+    "申請時，製造商須提供企業所有權、現有生產安排以及預計資本支出的資訊，也須說明專案如何有助於美國境內製造產能。這些程序旨在將暫時性關稅調整與對美國工業基礎的實質投資連結起來，而非將進口與製造計畫視為不相關的事項。",
+    "從商業角度來看，這份公告凸顯供應鏈在地化對航空企業日益重要。跨國營運的企業可能需要同步評估製造布局、投資成本與貿易風險曝險程度。此倡議再次說明產業政策如何影響企業選擇生產地點與分配資源的決策。"
+  ],
+  "takeaways": [
+    "The Commerce Department issued an application process on December 15.（美國商務部於 12 月 15 日公布申請程序。）",
+    "Tariff relief is linked to plans for domestic manufacturing investment.（關稅減免與境內製造投資計畫連結。）",
+    "Project feasibility and investment commitments are relevant to assessment.（專案可行性及投資承諾是評估因素。）",
+    "The policy illustrates the role of industrial policy in supply-chain localization.（政策顯示產業政策對供應鏈在地化的影響。）"
+  ],
+  "shadow": [
+    "The United States has published new manufacturing procedures.",
+    "Companies may apply for tariff relief linked to investment.",
+    "The government will evaluate proposed manufacturing plans.",
+    "Applications include information on ownership and investment.",
+    "Industrial policy can influence supply-chain decisions.",
+    "Companies must consider their manufacturing footprint."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Priya",
+      "line": "Have you seen the new manufacturing notice from Washington?"
+    },
+    {
+      "speaker": "Mark",
+      "line": "Yes, it puts more emphasis on investment in local production."
+    },
+    {
+      "speaker": "Priya",
+      "line": "What could that mean for our supply-chain strategy?"
+    },
+    {
+      "speaker": "Mark",
+      "line": "We should take a closer look at our manufacturing footprint."
+    },
+    {
+      "speaker": "Priya",
+      "line": "Agreed. Let's factor the investment costs into our analysis."
+    },
+    {
+      "speaker": "Mark",
+      "line": "I'll ask our finance team to review the figures."
+    },
+    {
+      "speaker": "Priya",
+      "line": "Great. Can we discuss the findings next week?"
+    },
+    {
+      "speaker": "Mark",
+      "line": "Absolutely. I'll put it on the agenda."
+    }
+  ],
+  "interview": "How would you explain the potential business impact of a localization policy to an international aerospace company?",
+  "sources": [
+    {
+      "title": "Federal Register — U.S. Department of Commerce notice, 91 FR 82735–82737 (2026-12-15)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=102"
+    },
+    {
+      "title": "GovInfo — publication record, FR Doc. 2026-25491",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-15/2026-25491"
+    }
+  ],
+  "terms": [
+    {
+      "en": "outline",
+      "ipa": "/ˈaʊtlaɪn/",
+      "pos": "verb",
+      "zh": "概述、說明",
+      "coll": "outline a new procedure",
+      "kind": "Vocabulary",
+      "example": "The notice outlines the new procedure.",
+      "exampleZh": "公告概述了新程序。"
+    },
+    {
+      "en": "tariff relief",
+      "ipa": "/ˈtærɪf rɪˈliːf/",
+      "pos": "noun phrase",
+      "zh": "關稅減免",
+      "coll": "seek tariff relief",
+      "kind": "Vocabulary",
+      "example": "The company is assessing whether it qualifies for tariff relief.",
+      "exampleZh": "該公司正在評估是否符合關稅減免資格。"
+    },
+    {
+      "en": "prospective",
+      "ipa": "/prəˈspektɪv/",
+      "pos": "adjective",
+      "zh": "預期的、未來可能的",
+      "coll": "prospective output",
+      "kind": "Vocabulary",
+      "example": "The proposal includes estimates of prospective output.",
+      "exampleZh": "該提案包括預期產量的估算。"
+    },
+    {
+      "en": "commercial feasibility",
+      "ipa": "/kəˈmɝːʃəl ˌfiːzəˈbɪləti/",
+      "pos": "noun phrase",
+      "zh": "商業可行性",
+      "coll": "assess commercial feasibility",
+      "kind": "Vocabulary",
+      "example": "We are assessing the commercial feasibility of the project.",
+      "exampleZh": "我們正在評估專案的商業可行性。"
+    },
+    {
+      "en": "qualifying",
+      "ipa": "/ˈkwɑːləfaɪɪŋ/",
+      "pos": "adjective",
+      "zh": "符合資格的",
+      "coll": "qualifying imports",
+      "kind": "Vocabulary",
+      "example": "The policy applies to qualifying imports.",
+      "exampleZh": "這項政策適用於符合資格的進口產品。"
+    },
+    {
+      "en": "capital expenditure",
+      "ipa": "/ˈkæpɪtəl ɪkˈspendɪtʃɚ/",
+      "pos": "noun phrase",
+      "zh": "資本支出",
+      "coll": "projected capital expenditure",
+      "kind": "Vocabulary",
+      "example": "The company has reviewed its projected capital expenditure.",
+      "exampleZh": "該公司已審視預計資本支出。"
+    },
+    {
+      "en": "contribute to",
+      "ipa": "/kənˈtrɪbjuːt tuː/",
+      "pos": "verb phrase",
+      "zh": "有助於、促成",
+      "coll": "contribute to manufacturing capacity",
+      "kind": "Verb phrase",
+      "example": "New investment can contribute to manufacturing capacity.",
+      "exampleZh": "新投資能有助於提升製造產能。"
+    },
+    {
+      "en": "substantive",
+      "ipa": "/ˈsʌbstəntɪv/",
+      "pos": "adjective",
+      "zh": "實質的",
+      "coll": "substantive investment",
+      "kind": "Vocabulary",
+      "example": "The agreement calls for substantive investment.",
+      "exampleZh": "該協議要求實質投資。"
+    },
+    {
+      "en": "from a commercial perspective",
+      "ipa": "/frəm ə kəˈmɝːʃəl pɚˈspektɪv/",
+      "pos": "prepositional phrase",
+      "zh": "從商業角度來看",
+      "coll": "assess from a commercial perspective",
+      "kind": "Prepositional phrase",
+      "example": "From a commercial perspective, the partnership is worth exploring.",
+      "exampleZh": "從商業角度來看，這項合作值得探索。"
+    },
+    {
+      "en": "manufacturing footprint",
+      "ipa": "/ˌmænjəˈfæktʃərɪŋ ˈfʊtprɪnt/",
+      "pos": "noun phrase",
+      "zh": "製造布局、生產據點分布",
+      "coll": "evaluate the manufacturing footprint",
+      "kind": "Vocabulary",
+      "example": "We are evaluating our global manufacturing footprint.",
+      "exampleZh": "我們正在評估全球製造布局。"
+    }
+  ]
+}
