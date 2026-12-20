@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-20",
+  "title": "Why AI Adoption Requires Organizational Redesign",
+  "category": "Business / AI Transformation / Workforce Development",
+  "source": "Bain & Company (via PR Newswire)",
+  "sourceDate": "2026-12-16",
+  "sourceHeadline": "Companies Rethinking Work, Talent and Operating Model Fully Report Stronger AI Results, Yet Only 9% Have Done So - Bain & Co Survey",
+  "url": "https://www.prnewswire.com/news-releases/companies-rethinking-work-talent-and-operating-model-fully-report-stronger-ai-results-yet-only-9-have-done-so---bain--co-survey-302967668.html",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated from professional management and workforce vocabulary)",
+  "audioReady": false,
+  "article": [
+    "A survey released by Bain & Company on December 16 highlights a gap between widespread AI adoption and tangible business benefits. The consultancy gathered responses from more than 600 executives at large organizations already using AI. Although 83% reported using the technology in several business functions or throughout their companies, comprehensive organizational redesign remains relatively uncommon.",
+    "Only 9% had made extensive changes to both their working practices and their approach to talent management, while developing an operating model that could support wider deployment. These companies reported substantially greater returns from AI. The findings suggest that organizations need to rethink how their employees collaborate, rather than simply automate existing procedures.",
+    "Workforce development is another priority. While 74% of respondents said their companies emphasized AI proficiency in recruitment, just 39% provided new recruits with training on AI agents. Bain argues that companies should cultivate human expertise and independent judgment even as more routine tasks are delegated to AI.",
+    "The report also recommends looking beyond immediate financial returns. Leaders need to consider whether AI investments preserve or enhance the expertise their organizations will require in the future. For managers planning an AI transformation, the broader implication is that sustainable progress depends on aligning technology with organizational structure, workforce capabilities and professional development."
+  ],
+  "articleZh": [
+    "貝恩公司於12月16日發布的一項調查，凸顯AI廣泛導入與實質商業效益之間的落差。這家顧問公司蒐集了600多位已導入AI的大型組織主管的回覆。雖然83%的受訪者表示企業已在多個業務部門或全公司使用AI，但全面的組織再設計仍相對少見。",
+    "只有9%的企業對工作方式及人才管理模式進行大幅調整，同時建立能支援更廣泛部署的營運模式。這些企業回報的AI效益顯著較高。研究結果顯示，組織需要重新思考員工如何合作，而非只將既有程序自動化。",
+    "人才發展是另一項重點。74%的受訪者表示企業在招募時重視AI能力，但只有39%會為新進員工提供AI代理人相關訓練。貝恩認為，即使越來越多例行工作交由AI執行，企業仍應培養人類專業能力與獨立判斷力。",
+    "報告也建議將視野拓展到短期財務效益之外。主管需要思考AI投資是否能保留或強化組織未來所需的專業能力。對規劃AI轉型的主管來說，更廣泛的意涵是，永續進展取決於科技、組織架構、員工能力與專業發展之間的協調一致。"
+  ],
+  "takeaways": [
+    "Widespread AI adoption does not automatically deliver business value.（廣泛導入AI不會自動帶來商業價值。）",
+    "Companies reporting stronger outcomes have redesigned work and talent systems together.（回報較佳成果的企業同步調整工作與人才制度。）",
+    "AI proficiency in recruitment should be complemented by employee training.（招募時重視AI能力，也應搭配員工訓練。）",
+    "Leaders should consider long-term expertise as well as financial returns.（主管應同時考量長期專業能力與財務回報。）"
+  ],
+  "shadow": [
+    "Many companies have adopted AI.",
+    "Only a few have redesigned their operating models.",
+    "AI should help people build new capabilities.",
+    "We need to cultivate independent judgment.",
+    "Leaders must look beyond immediate financial returns.",
+    "Successful transformation depends on aligning technology with people."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalia",
+      "line": "Have you had a chance to look at Bain's latest survey?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Yes, and the gap between AI adoption and business value really stood out."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Exactly. We shouldn't just automate what we're already doing."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Right. We need to rethink how our teams work together."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "What if we start with a few high-value workflows?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "That makes sense. We can build staff training around those projects."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Let's also track how people's skills improve over time."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Good idea. I'll draw up a plan for our next meeting."
+    }
+  ],
+  "interview": "How would you help an organization turn AI adoption into measurable business value while developing its workforce?",
+  "sources": [
+    {
+      "title": "Bain & Company press release (December 16, 2026), via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/companies-rethinking-work-talent-and-operating-model-fully-report-stronger-ai-results-yet-only-9-have-done-so---bain--co-survey-302967668.html"
+    }
+  ],
+  "terms": [
+    {
+      "en": "tangible",
+      "ipa": "/ˈtændʒəbəl/",
+      "pos": "adjective",
+      "zh": "實質的、具體可見的",
+      "coll": "tangible business benefits",
+      "kind": "核心單字",
+      "example": "We need to demonstrate tangible benefits from AI adoption.",
+      "exampleZh": "我們需要證明導入AI所帶來的實質效益。"
+    },
+    {
+      "en": "operating model",
+      "ipa": "/ˈɑːpəreɪtɪŋ ˈmɑːdəl/",
+      "pos": "noun phrase",
+      "zh": "營運模式",
+      "coll": "redesign an operating model",
+      "kind": "核心名詞片語",
+      "example": "The company is redesigning its operating model to support AI.",
+      "exampleZh": "這家公司正在重新設計營運模式，以支援AI。"
+    },
+    {
+      "en": "cultivate",
+      "ipa": "/ˈkʌltɪveɪt/",
+      "pos": "verb",
+      "zh": "培養、發展",
+      "coll": "cultivate human expertise",
+      "kind": "核心單字",
+      "example": "Managers should cultivate independent judgment within their teams.",
+      "exampleZh": "主管應在團隊中培養獨立判斷力。"
+    },
+    {
+      "en": "widespread",
+      "ipa": "/ˈwaɪdspred/",
+      "pos": "adjective",
+      "zh": "廣泛的、普及的",
+      "coll": "widespread AI adoption",
+      "kind": "單字",
+      "example": "Widespread adoption creates new governance challenges.",
+      "exampleZh": "廣泛導入帶來新的治理挑戰。"
+    },
+    {
+      "en": "comprehensive",
+      "ipa": "/ˌkɑːmprɪˈhensɪv/",
+      "pos": "adjective",
+      "zh": "全面的、綜合的",
+      "coll": "comprehensive organizational redesign",
+      "kind": "單字",
+      "example": "We need a comprehensive approach to transformation.",
+      "exampleZh": "我們需要一套全面的轉型方法。"
+    },
+    {
+      "en": "substantially",
+      "ipa": "/səbˈstænʃəli/",
+      "pos": "adverb",
+      "zh": "大幅地、顯著地",
+      "coll": "substantially greater returns",
+      "kind": "單字",
+      "example": "The new workflow substantially reduces processing time.",
+      "exampleZh": "新工作流程大幅縮短處理時間。"
+    },
+    {
+      "en": "proficiency",
+      "ipa": "/prəˈfɪʃənsi/",
+      "pos": "noun",
+      "zh": "熟練程度、專業能力",
+      "coll": "AI proficiency",
+      "kind": "單字",
+      "example": "The training program helps employees develop AI proficiency.",
+      "exampleZh": "這套訓練計畫協助員工提升AI能力。"
+    },
+    {
+      "en": "delegate to",
+      "ipa": "/ˈdelɪɡeɪt tuː/",
+      "pos": "verb phrase",
+      "zh": "將工作委派給……",
+      "coll": "delegate routine tasks to AI",
+      "kind": "動詞片語",
+      "example": "We can delegate repetitive tasks to AI.",
+      "exampleZh": "我們可以將重複性工作委派給AI。"
+    },
+    {
+      "en": "beyond immediate financial returns",
+      "ipa": "/bɪˈjɑːnd ɪˈmiːdiət faɪˈnænʃəl rɪˈtɝːnz/",
+      "pos": "prepositional phrase",
+      "zh": "超越短期財務回報",
+      "coll": "look beyond immediate financial returns",
+      "kind": "介詞片語",
+      "example": "Our evaluation goes beyond immediate financial returns.",
+      "exampleZh": "我們的評估不只考量短期財務回報。"
+    },
+    {
+      "en": "align with",
+      "ipa": "/əˈlaɪn wɪð/",
+      "pos": "verb phrase",
+      "zh": "使與……一致、協調",
+      "coll": "align technology with organizational goals",
+      "kind": "動詞片語",
+      "example": "We must align technology with organizational goals.",
+      "exampleZh": "我們必須使科技與組織目標一致。"
+    }
+  ]
+}
