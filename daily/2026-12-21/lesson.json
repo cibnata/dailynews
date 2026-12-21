@@ -13,7 +13,7 @@
   "rightsNote": "Educational paraphrase of a publicly accessible industry news report.",
   "sourceExcerpt": "",
   "sourceLevel": "C1 Advanced (estimated from civil aviation certification and standards vocabulary)",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "On December 17, eVTOL Byte reported that ASTM International had released a white paper examining how existing aviation standards can contribute to the certification of advanced aircraft. The publication addresses powered-lift aircraft and other emerging designs, identifying possible overlaps between established requirements for conventional aircraft and the needs of newer aviation technologies.",
     "The work was coordinated by AC433, an ASTM administrative committee that monitors gaps in compliance guidance and brings different aviation standards groups together. Its purpose is to support cooperation rather than independently formulate technical standards. Under performance-based regulation, applicants must establish acceptable methods for demonstrating that their aircraft satisfy the relevant safety requirements.",
