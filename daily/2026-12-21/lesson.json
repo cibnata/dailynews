@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-21",
+  "title": "ASTM Examines Certification Pathways for Advanced Aircraft",
+  "category": "Advanced Air Mobility / Civil Aviation / Safety Standards",
+  "source": "eVTOL Byte",
+  "sourceDate": "2026-12-17",
+  "sourceHeadline": "ASTM White Paper Maps How Existing Standards Can Help Certify Powered-Lift and VTOL Aircraft",
+  "url": "https://evtolbyte.com/astm-white-paper-means-of-compliance-powered-lift-vtol/",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "rightsUrl": "",
+  "rightsNote": "Educational paraphrase of a publicly accessible industry news report.",
+  "sourceExcerpt": "",
+  "sourceLevel": "C1 Advanced (estimated from civil aviation certification and standards vocabulary)",
+  "audioReady": false,
+  "article": [
+    "On December 17, eVTOL Byte reported that ASTM International had released a white paper examining how existing aviation standards can contribute to the certification of advanced aircraft. The publication addresses powered-lift aircraft and other emerging designs, identifying possible overlaps between established requirements for conventional aircraft and the needs of newer aviation technologies.",
+    "The work was coordinated by AC433, an ASTM administrative committee that monitors gaps in compliance guidance and brings different aviation standards groups together. Its purpose is to support cooperation rather than independently formulate technical standards. Under performance-based regulation, applicants must establish acceptable methods for demonstrating that their aircraft satisfy the relevant safety requirements.",
+    "The paper argues that some established standards may be applicable to newer aircraft because certain engineering principles are shared. It also acknowledges differences in regulatory approaches across jurisdictions, which can complicate efforts to achieve harmonization. Recommendations include clarifying where existing standards apply and reviewing available compliance guidance before proposing a certification approach.",
+    "For aircraft manufacturers and regulators, the publication provides a reference point for discussions about airworthiness and certification. From an industry perspective, identifying common requirements and areas needing further work can help organizations understand the regulatory landscape. The broader issue is how standards can evolve alongside technological innovation while maintaining confidence in aviation safety."
+  ],
+  "articleZh": [
+    "12月17日，eVTOL Byte報導ASTM International發布一份白皮書，探討現有航空標準如何協助先進航空器取得認證。該出版品聚焦於動力升力航空器及其他新興設計，辨識傳統航空器既有要求與新航空科技需求之間可能的共通之處。",
+    "這項工作由ASTM行政委員會AC433協調，該委員會監測符合性指引中的缺口，並促成不同航空標準組織交流。其目的是支持合作，而非自行制定技術標準。在以性能為基礎的監管制度下，申請人必須建立可接受的方法，以證明其航空器符合相關安全要求。",
+    "白皮書指出，由於部分工程原理具有共通性，某些既有標準可能適用於新型航空器。報告也承認不同司法管轄區在監管方法上有所差異，可能增加標準協調一致的困難。建議包括釐清既有標準的適用範圍，並在提出認證方式前檢視可用的符合性指引。",
+    "對航空器製造商與監管機關而言，這份出版品可作為討論適航性與認證的參考。從產業角度來看，確認共同要求和仍需研究的領域，有助於組織理解監管環境。更廣泛的議題在於，標準如何隨技術創新演進，同時維持對航空安全的信心。"
+  ],
+  "takeaways": [
+    "ASTM released a paper on how established standards relate to new aircraft.（ASTM發布白皮書，探討既有標準與新型航空器的關聯。）",
+    "AC433 coordinates standards discussions and identifies gaps.（AC433協調標準討論並辨識缺口。）",
+    "Differences between regulators make harmonization challenging.（不同監管機關的差異增加協調難度。）",
+    "The publication supports discussion between applicants and regulators.（白皮書協助申請人與監管機關展開討論。）"
+  ],
+  "shadow": [
+    "ASTM has published a new aviation white paper.",
+    "It examines existing standards for advanced aircraft.",
+    "Regulators need clear evidence of safety.",
+    "Existing standards may apply to new aircraft types.",
+    "Different regulations can make certification more complex.",
+    "Industry cooperation can help improve compliance guidance."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalia",
+      "line": "Have you read the new ASTM white paper?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Yes. It raises some interesting questions about certification."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Do you think existing standards are still relevant?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "In many cases, yes, but we need to understand their scope."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Good point. We should keep track of the regulatory differences."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Agreed. It's important to have a common understanding."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Let's review the recommendations before our next discussion."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Sure. I'll summarize the main points."
+    }
+  ],
+  "interview": "How would you explain the importance of common safety standards to an international advanced aviation company?",
+  "sources": [
+    {
+      "title": "eVTOL Byte — December 17, 2026 industry news report",
+      "url": "https://evtolbyte.com/astm-white-paper-means-of-compliance-powered-lift-vtol/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "certification",
+      "ipa": "/ˌsərtɪfɪˈkeɪʃən/",
+      "pos": "noun",
+      "zh": "認證",
+      "coll": "aircraft certification",
+      "kind": "Vocabulary",
+      "example": "The company is preparing for aircraft certification.",
+      "exampleZh": "該公司正在準備航空器認證。"
+    },
+    {
+      "en": "overlap",
+      "ipa": "/ˈoʊvərlæp/",
+      "pos": "noun",
+      "zh": "重疊、共通之處",
+      "coll": "identify overlaps between requirements",
+      "kind": "Vocabulary",
+      "example": "The study identifies overlaps between existing standards.",
+      "exampleZh": "研究辨識既有標準間的共通之處。"
+    },
+    {
+      "en": "contribute to",
+      "ipa": "/kənˈtrɪbjuːt tuː/",
+      "pos": "verb phrase",
+      "zh": "有助於、促成",
+      "coll": "contribute to the certification process",
+      "kind": "Verb phrase",
+      "example": "Shared standards can contribute to a clearer certification process.",
+      "exampleZh": "共同標準有助於建立更明確的認證流程。"
+    },
+    {
+      "en": "formulate",
+      "ipa": "/ˈfɔːrmjəleɪt/",
+      "pos": "verb",
+      "zh": "制定、擬訂",
+      "coll": "formulate technical standards",
+      "kind": "Vocabulary",
+      "example": "The committee helps experts formulate recommendations.",
+      "exampleZh": "委員會協助專家制定建議。"
+    },
+    {
+      "en": "performance-based",
+      "ipa": "/pərˈfɔːrməns beɪst/",
+      "pos": "adjective",
+      "zh": "以性能為基礎的",
+      "coll": "performance-based regulation",
+      "kind": "Vocabulary",
+      "example": "Performance-based regulation focuses on achieving safety goals.",
+      "exampleZh": "以性能為基礎的監管著重達成安全目標。"
+    },
+    {
+      "en": "applicable",
+      "ipa": "/ˈæplɪkəbəl/",
+      "pos": "adjective",
+      "zh": "適用的",
+      "coll": "be applicable to a new technology",
+      "kind": "Vocabulary",
+      "example": "The standard may be applicable to several aircraft types.",
+      "exampleZh": "該標準可能適用於多種航空器。"
+    },
+    {
+      "en": "jurisdiction",
+      "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+      "pos": "noun",
+      "zh": "司法管轄區、管轄範圍",
+      "coll": "across jurisdictions",
+      "kind": "Vocabulary",
+      "example": "Requirements vary across jurisdictions.",
+      "exampleZh": "要求因不同管轄區而異。"
+    },
+    {
+      "en": "harmonization",
+      "ipa": "/ˌhɑːrmənəˈzeɪʃən/",
+      "pos": "noun",
+      "zh": "協調一致、標準調和",
+      "coll": "achieve regulatory harmonization",
+      "kind": "Vocabulary",
+      "example": "International cooperation supports regulatory harmonization.",
+      "exampleZh": "國際合作有助於監管規則協調一致。"
+    },
+    {
+      "en": "airworthiness",
+      "ipa": "/ˈerˌwɜːrðinəs/",
+      "pos": "noun",
+      "zh": "適航性",
+      "coll": "airworthiness requirements",
+      "kind": "Vocabulary",
+      "example": "The review focuses on airworthiness requirements.",
+      "exampleZh": "審查著重適航性要求。"
+    },
+    {
+      "en": "from an industry perspective",
+      "ipa": "/frəm ən ˈɪndəstri pərˈspektɪv/",
+      "pos": "prepositional phrase",
+      "zh": "從產業角度來看",
+      "coll": "assess from an industry perspective",
+      "kind": "Prepositional phrase",
+      "example": "From an industry perspective, clear regulations are valuable.",
+      "exampleZh": "從產業角度來看，明確的規範具有價值。"
+    }
+  ]
+}
