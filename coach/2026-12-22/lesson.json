@@ -10,7 +10,7 @@
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "sourceLevel": "C1 Advanced (estimated)",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "On December 11, the White House issued a presidential memorandum requiring civilian federal agencies to strengthen cybersecurity in response to rapid advances in AI. The administration wants agencies to harness advanced AI for defensive purposes while reducing the risks posed by ageing digital infrastructure.",
     "Under the memorandum, agencies must maintain an inventory of systems exposed to the internet, assess the associated risks and prioritize remediation according to the potential impact of a vulnerability. Agencies are also expected to phase out obsolete systems and document alternative safeguards when immediate repairs are impracticable.",
