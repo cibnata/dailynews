@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-22",
+  "title": "The U.S. Moves to Strengthen Cybersecurity with AI",
+  "category": "Cybersecurity / AI Governance",
+  "source": "The White House",
+  "sourceDate": "2026-12-11",
+  "sourceHeadline": "National Security Presidential Memorandum/NSPM-19",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "article": [
+    "On December 11, the White House issued a presidential memorandum requiring civilian federal agencies to strengthen cybersecurity in response to rapid advances in AI. The administration wants agencies to harness advanced AI for defensive purposes while reducing the risks posed by ageing digital infrastructure.",
+    "Under the memorandum, agencies must maintain an inventory of systems exposed to the internet, assess the associated risks and prioritize remediation according to the potential impact of a vulnerability. Agencies are also expected to phase out obsolete systems and document alternative safeguards when immediate repairs are impracticable.",
+    "Beyond federal agencies, the policy seeks closer collaboration with technology companies and state and local governments. It directs officials to explore whether federal financial assistance could be tied to minimum cybersecurity practices. The administration also intends to streamline incident reporting and encourage voluntary information sharing between public authorities and industry.",
+    "The memorandum promotes secure testing environments where infrastructure operators can validate proposed fixes before introducing them into live systems. Taken together, these measures suggest a broader approach to digital resilience: identifying weaknesses, allocating resources in line with risk, and coordinating remedial action across organizations."
+  ],
+  "articleZh": [
+    "12 月 11 日，白宮發布一份總統備忘錄，要求聯邦文職機關因應 AI 技術的快速發展，強化資安。美國政府希望各機關運用進階 AI 進行防禦，同時降低老舊數位基礎設施所帶來的風險。",
+    "依據備忘錄，各機關必須維護對外連網系統的清冊、評估相關風險，並依照漏洞的潛在影響安排修補優先順序。各機關也須逐步汰除過時系統，並在無法立即修補時，記錄替代防護措施。",
+    "除了聯邦機關以外，該政策也尋求與科技公司、州政府及地方政府更密切合作。它要求官員探討聯邦財務補助是否可與最低資安實務要求連結。政府也希望簡化資安事件通報流程，並鼓勵公部門與產業界自願分享資訊。",
+    "備忘錄鼓勵使用安全的測試環境，讓基礎設施營運者在正式系統中導入修正措施前，先驗證其效果。綜合來看，這些措施呈現出更全面的數位韌性思維：辨識弱點、依風險配置資源，以及協調各組織的改善行動。"
+  ],
+  "takeaways": [
+    "Federal civilian agencies are directed to harness advanced AI for cybersecurity defense.｜聯邦文職機關須運用進階 AI 強化資安防禦。",
+    "Agencies must maintain system inventories, prioritize remediation and phase out obsolete systems.｜各機關須維護系統清冊、安排修補優先順序並逐步汰除老舊系統。",
+    "The policy encourages public-private collaboration and more efficient incident reporting.｜政策鼓勵公私合作及提升事件通報效率。",
+    "Secure testing environments support validation of proposed fixes before deployment.｜安全測試環境可協助驗證修正措施後再正式導入。"
+  ],
+  "shadow": [
+    "The White House has issued a new cybersecurity memorandum.",
+    "Federal agencies will harness AI to strengthen their defenses.",
+    "They must maintain an inventory of internet-facing systems.",
+    "Agencies should prioritize remediation according to risk.",
+    "They must also phase out obsolete systems.",
+    "The policy encourages closer collaboration with industry."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "Have you had a chance to read the new cybersecurity memo?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Yeah, I skimmed through it on my way in."
+    },
+    {
+      "speaker": "Maya",
+      "line": "What stood out to you?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "The focus on getting the basics right before introducing new AI tools."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Exactly. We should probably revisit our own system inventory."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Good call. I'll pull together what we've got so far."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Great. Let's go over it at tomorrow's meeting."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Sounds good. I'll make sure we're on the same page."
+    }
+  ],
+  "interview": "Suppose you are briefing an international client. How would you explain why organizations should prioritize risk-based cybersecurity improvements before adopting new AI tools?",
+  "sources": [
+    {
+      "title": "National Security Presidential Memorandum/NSPM-19 — December 11, 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+    },
+    {
+      "title": "White House fact sheet — December 11, 2026",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "harness",
+      "ipa": "/ˈhɑrnəs/",
+      "pos": "verb",
+      "zh": "善用；運用",
+      "coll": "harness AI for cyber defense",
+      "kind": "核心單字",
+      "example": "How can we harness AI to improve public services?",
+      "exampleZh": "我們如何善用 AI 改善公共服務？"
+    },
+    {
+      "en": "remediation",
+      "ipa": "/rɪˌmiːdiˈeɪʃən/",
+      "pos": "noun",
+      "zh": "修補；風險改善",
+      "coll": "prioritize remediation",
+      "kind": "核心單字",
+      "example": "We need to prioritize remediation based on risk.",
+      "exampleZh": "我們需要依風險安排修補優先順序。"
+    },
+    {
+      "en": "phase out",
+      "ipa": "/feɪz aʊt/",
+      "pos": "phrasal verb",
+      "zh": "逐步淘汰；逐步停止使用",
+      "coll": "phase out outdated software",
+      "kind": "核心動詞片語",
+      "example": "The company plans to phase out outdated software.",
+      "exampleZh": "公司計畫逐步淘汰老舊軟體。"
+    },
+    {
+      "en": "inventory",
+      "ipa": "/ˈɪnvənˌtɔri/",
+      "pos": "noun",
+      "zh": "清冊；存量",
+      "coll": "maintain an asset inventory",
+      "kind": "單字",
+      "example": "The team maintains an inventory of its digital assets.",
+      "exampleZh": "團隊維護數位資產清冊。"
+    },
+    {
+      "en": "vulnerability",
+      "ipa": "/ˌvʌlnərəˈbɪləti/",
+      "pos": "noun",
+      "zh": "弱點；漏洞",
+      "coll": "address a security vulnerability",
+      "kind": "單字",
+      "example": "The review identified a vulnerability in the system.",
+      "exampleZh": "審查發現了系統中的一項漏洞。"
+    },
+    {
+      "en": "obsolete",
+      "ipa": "/ˌɑbsəˈliːt/",
+      "pos": "adjective",
+      "zh": "過時的；淘汰的",
+      "coll": "replace obsolete equipment",
+      "kind": "單字",
+      "example": "The department has allocated funding to replace obsolete equipment.",
+      "exampleZh": "該部門已編列預算以更換過時設備。"
+    },
+    {
+      "en": "be tied to",
+      "ipa": "/bi taɪd tu/",
+      "pos": "verb phrase",
+      "zh": "與……連結；取決於……",
+      "coll": "funding tied to compliance",
+      "kind": "動詞片語",
+      "example": "The next payment will be tied to project milestones.",
+      "exampleZh": "下一期付款將與專案里程碑連結。"
+    },
+    {
+      "en": "streamline",
+      "ipa": "/ˈstriːmlaɪn/",
+      "pos": "verb",
+      "zh": "精簡；提升流程效率",
+      "coll": "streamline reporting procedures",
+      "kind": "單字",
+      "example": "We are working to streamline the approval process.",
+      "exampleZh": "我們正努力精簡核准流程。"
+    },
+    {
+      "en": "validate",
+      "ipa": "/ˈvælədeɪt/",
+      "pos": "verb",
+      "zh": "驗證；確認有效性",
+      "coll": "validate proposed fixes",
+      "kind": "單字",
+      "example": "The evaluation team will validate the results before the launch.",
+      "exampleZh": "評測團隊將在正式推出前驗證結果。"
+    },
+    {
+      "en": "in line with",
+      "ipa": "/ɪn laɪn wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "符合；依照……",
+      "coll": "in line with industry standards",
+      "kind": "介詞片語",
+      "example": "The assessment must be in line with international standards.",
+      "exampleZh": "評估必須符合國際標準。"
+    }
+  ]
+}

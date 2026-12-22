@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-22",
+  "title": "Shield’s Aechelon Emphasizes Long-Term Customer Support and Data Sovereignty",
+  "category": "Shield AI / Industry / Data Governance",
+  "source": "Shield",
+  "sourceDate": "2026-12-16",
+  "sourceHeadline": "Aechelon’s Year in Simulation: A Conversation with Bert Sawyer",
+  "url": "https://shield.ai/aechelons-year-in-simulation-a-conversation-with-bert-sawyer/",
+  "level": "c1",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "rightsUrl": "",
+  "rightsNote": "Educational paraphrase of the published interview.",
+  "sourceExcerpt": "",
+  "audioReady": false,
+  "article": [
+    "In a December 16 interview published by Shield, Bert Sawyer, who leads the company's simulation sales and business development in the Americas, reflected on Aechelon's relationship with its customers following the acquisition. He explained that established clients were particularly concerned about continuity of service and whether they could retain their existing points of contact.",
+    "Sawyer stressed the importance of sustained investment in both the underlying visual database and the technology used to deliver it. Aechelon has kept its commercial global database current since 2011, and, according to Sawyer, a simulator may remain in use for as long as two decades. Maintaining accurate representations of a changing environment therefore requires contributions from specialists across several disciplines.",
+    "Data sovereignty has also emerged as a recurring theme in conversations with international clients. Sawyer noted that customers may wish to retain data locally and manage certain updates in accordance with their own security requirements. He emphasized the value of clarifying, at the outset, which responsibilities belong to the customer and which require further assistance from the supplier.",
+    "From a business perspective, the interview highlights how customer retention in this sector depends on more than an initial sale. Long-term technical support, ongoing investment and flexibility over data governance can all shape the relationship between suppliers and their international clients."
+  ],
+  "articleZh": [
+    "Shield 於 12 月 16 日刊登一篇訪談，負責該公司美洲區模擬產品銷售與業務發展的 Bert Sawyer，回顧了收購之後 Aechelon 與客戶的關係。他指出，既有客戶尤其關切服務能否持續，以及是否能維持既有的聯絡窗口。",
+    "Sawyer 強調，對底層視覺資料庫及其交付技術持續投資十分重要。Aechelon 自 2011 年起持續更新其商用全球資料庫，而依 Sawyer 所述，一套模擬器可能使用長達二十年。因此，維持對不斷變化環境的準確呈現，需要來自不同專業領域的人員共同投入。",
+    "資料主權也成為與國際客戶討論時反覆出現的主題。Sawyer 指出，客戶可能希望在本地保留資料，並依照自己的資安要求管理部分更新。他強調，在一開始就釐清哪些責任由客戶承擔、哪些仍需供應商協助，相當重要。",
+    "從商業角度來看，這篇訪談凸顯，這個產業的客戶維繫並非只取決於首次成交。長期技術支援、持續投資與資料治理的彈性，都可能影響供應商與國際客戶之間的關係。"
+  ],
+  "takeaways": [
+    "Existing Aechelon customers asked about service continuity after the acquisition.｜既有客戶關心收購後的服務延續性。",
+    "Sawyer pledged continued investment in the database and its supporting technology.｜Sawyer 承諾持續投資資料庫與配套技術。",
+    "International customers have raised questions about sovereign data management.｜國際客戶關切資料主權管理。",
+    "Analysis: Long-term support and clearly defined responsibilities are important to customer retention.｜分析：長期支援與明確責任分工有助於維繫客戶。"
+  ],
+  "shadow": [
+    "Shield interviewed Bert Sawyer about Aechelon's business.",
+    "Customers were concerned about continuity of service.",
+    "Sawyer emphasized sustained investment in the visual database.",
+    "Data sovereignty is important to international customers.",
+    "Both parties should clarify their responsibilities at the outset.",
+    "Long-term technical support can strengthen customer relationships."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Rachel",
+      "line": "How did your discussion with the client go?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Pretty well. They wanted to know if their existing support would continue."
+    },
+    {
+      "speaker": "Rachel",
+      "line": "That's understandable. Did they raise any data governance concerns?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Yes. They'd prefer to manage some of the data locally."
+    },
+    {
+      "speaker": "Rachel",
+      "line": "Okay, let's make sure we're clear about who's responsible for what."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Absolutely. I'll put that in the follow-up email."
+    },
+    {
+      "speaker": "Rachel",
+      "line": "Perfect. We want to build a relationship for the long haul."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Agreed. Let's keep the lines of communication open."
+    }
+  ],
+  "interview": "How would you reassure an international customer about long-term support and local data ownership after a corporate acquisition?",
+  "sources": [
+    {
+      "title": "Aechelon’s Year in Simulation: A Conversation with Bert Sawyer — December 16, 2026",
+      "url": "https://shield.ai/aechelons-year-in-simulation-a-conversation-with-bert-sawyer/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "acquisition",
+      "ipa": "/ˌækwɪˈzɪʃən/",
+      "pos": "noun",
+      "zh": "收購；併購",
+      "coll": "following an acquisition",
+      "kind": "Vocabulary",
+      "example": "The company retained its existing clients following the acquisition.",
+      "exampleZh": "該公司在收購後維持了既有客戶關係。"
+    },
+    {
+      "en": "continuity of service",
+      "ipa": "/ˌkɑntəˈnuːəti əv ˈsɝvɪs/",
+      "pos": "noun phrase",
+      "zh": "服務延續性",
+      "coll": "ensure continuity of service",
+      "kind": "Vocabulary",
+      "example": "Our priority is to ensure continuity of service during the transition.",
+      "exampleZh": "我們的首要任務是在轉換期間確保服務不中斷。"
+    },
+    {
+      "en": "point of contact",
+      "ipa": "/pɔɪnt əv ˈkɑntækt/",
+      "pos": "noun phrase",
+      "zh": "聯絡窗口",
+      "coll": "designated point of contact",
+      "kind": "Vocabulary",
+      "example": "You will have a dedicated point of contact.",
+      "exampleZh": "您將有一位專責聯絡窗口。"
+    },
+    {
+      "en": "sustained",
+      "ipa": "/səˈsteɪnd/",
+      "pos": "adjective",
+      "zh": "持續的",
+      "coll": "sustained investment",
+      "kind": "Vocabulary",
+      "example": "Sustained investment is essential to long-term growth.",
+      "exampleZh": "持續投資對長期成長至關重要。"
+    },
+    {
+      "en": "across several disciplines",
+      "ipa": "/əˈkrɔs ˈsɛvrəl ˈdɪsəplɪnz/",
+      "pos": "prepositional phrase",
+      "zh": "跨越數個專業領域",
+      "coll": "collaborate across several disciplines",
+      "kind": "Prepositional phrase",
+      "example": "Our teams collaborate across several disciplines.",
+      "exampleZh": "我們的團隊進行跨領域合作。"
+    },
+    {
+      "en": "data sovereignty",
+      "ipa": "/ˈdeɪtə ˈsɑvrənti/",
+      "pos": "noun phrase",
+      "zh": "資料主權",
+      "coll": "address data sovereignty concerns",
+      "kind": "Vocabulary",
+      "example": "International customers often raise data sovereignty concerns.",
+      "exampleZh": "國際客戶經常提出資料主權疑慮。"
+    },
+    {
+      "en": "in accordance with",
+      "ipa": "/ɪn əˈkɔrdəns wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "依照；符合",
+      "coll": "in accordance with local regulations",
+      "kind": "Prepositional phrase",
+      "example": "We process customer data in accordance with local regulations.",
+      "exampleZh": "我們依照當地法規處理客戶資料。"
+    },
+    {
+      "en": "at the outset",
+      "ipa": "/æt ði ˈaʊtˌsɛt/",
+      "pos": "prepositional phrase",
+      "zh": "在一開始；在初期",
+      "coll": "clarify expectations at the outset",
+      "kind": "Prepositional phrase",
+      "example": "Let's clarify the scope at the outset.",
+      "exampleZh": "我們一開始就先釐清範疇。"
+    },
+    {
+      "en": "depend on",
+      "ipa": "/dɪˈpɛnd ɑn/",
+      "pos": "phrasal verb",
+      "zh": "取決於；依賴",
+      "coll": "depend on long-term support",
+      "kind": "Verb phrase",
+      "example": "Customer satisfaction depends on consistent service.",
+      "exampleZh": "客戶滿意度取決於穩定的服務。"
+    },
+    {
+      "en": "customer retention",
+      "ipa": "/ˈkʌstəmər rɪˈtɛnʃən/",
+      "pos": "noun phrase",
+      "zh": "客戶維繫；顧客留存",
+      "coll": "improve customer retention",
+      "kind": "Vocabulary",
+      "example": "Reliable support helps improve customer retention.",
+      "exampleZh": "可靠的支援有助於提升客戶留存。"
+    }
+  ]
+}
