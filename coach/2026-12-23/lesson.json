@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-23",
+  "title": "International Experts to Examine Military AI Governance",
+  "category": "Defence Technology / AI Governance",
+  "source": "Asser Institute",
+  "sourceDate": "2026-12-17",
+  "sourceHeadline": "[Save the date] Military AI and the push for regulation: Course returns in 2027",
+  "url": "https://www.asser.nl/news/save-the-date-military-ai-and-the-push-for-regulation-course-returns-in-2027/",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "article": [
+    "International debate over the governance of military AI is gathering momentum. On December 17, the Asser Institute announced that it would jointly organise the third edition of its short course on military AI with the Stockholm International Peace Research Institute (SIPRI). The programme is scheduled for May 20 and 21, 2027, in The Hague.",
+    "Following United Nations discussions in November on autonomous weapons, governments face decisions about the scope and legal status of prospective international rules. The UN General Assembly has also called for further action. For professionals working at the intersection of law, policy and technology, a central challenge is ensuring compliance with international law, maintaining human oversight and holding relevant actors accountable.",
+    "Rather than confining the discussion to legal theory, the two-day programme will bring together participants from government, armed forces, civil society, universities, international institutions and technology companies. Expert-led discussions will enable participants to exchange perspectives on the responsibilities of different stakeholders.",
+    "The course will examine the role of private companies, the relevance of international humanitarian and human rights law, and the implications of emerging governance instruments. Participants who successfully complete the programme will receive a professional certificate from both institutes. The cross-disciplinary format underscores the value of a shared understanding of complex legal and ethical questions."
+  ],
+  "articleZh": [
+    "國際間有關軍事 AI 治理的討論正日益受到重視。12 月 17 日，阿瑟研究所宣布，將與斯德哥爾摩國際和平研究所（SIPRI）共同舉辦第三屆軍事 AI 短期課程，預定於 2027 年 5 月 20 日及 21 日在荷蘭海牙舉行。",
+    "繼聯合國於 11 月就自主武器進行討論後，各國政府面臨有關未來國際規範適用範圍及法律地位的決策。聯合國大會也呼籲採取進一步行動。對於橫跨法律、政策及科技領域的專業人士而言，核心挑戰之一是確保遵循國際法、維持人類監督，並追究相關行為者的責任。",
+    "這項為期兩天的課程並不局限於法律理論，而是將政府、軍方、公民社會、大學、國際機構及科技公司的人員聚集在一起。由專家引導的討論將讓學員交流對不同利害關係人責任的看法。",
+    "課程將探討民間企業的角色、國際人道法與國際人權法的適用性，以及新興治理工具所帶來的影響。順利完成課程的學員將取得兩所研究機構頒發的專業證書。這種跨領域形式突顯了對複雜法律及倫理議題建立共同理解的重要性。"
+  ],
+  "takeaways": [
+    "The Asser Institute and SIPRI plan to hold their third military AI governance course in May 2027.｜阿瑟研究所與 SIPRI 預定於 2027 年 5 月舉辦第三屆軍事 AI 治理課程。",
+    "International discussions continue over the scope and legal status of future rules.｜國際間持續討論未來規範的適用範圍及法律地位。",
+    "The course covers international law, oversight, accountability and the private sector's role.｜課程涵蓋國際法、監督、問責及民間企業的角色。",
+    "The format encourages dialogue across professional disciplines.｜課程形式促進不同專業領域間的對話。"
+  ],
+  "shadow": [
+    "Debate over military AI governance is gathering momentum.",
+    "Two research institutes are organising a joint course.",
+    "The programme will take place in The Hague.",
+    "Participants will examine compliance with international law.",
+    "Human oversight and accountability are central concerns.",
+    "Experts from different disciplines will exchange perspectives."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalie",
+      "line": "Did you get a chance to read about the governance course?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "I did. It looks right up our alley."
+    },
+    {
+      "speaker": "Natalie",
+      "line": "What caught my attention was the legal side of AI governance."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Same here. We need more conversations between lawyers and engineers."
+    },
+    {
+      "speaker": "Natalie",
+      "line": "Exactly. I'd like to bring our policy team into the discussion."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Makes sense. I'll reach out to them this afternoon."
+    },
+    {
+      "speaker": "Natalie",
+      "line": "Great. Let's touch base after the next meeting."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Absolutely. I'll keep you posted."
+    }
+  ],
+  "interview": "In a meeting with international research partners, how would you explain the importance of cooperation between AI engineers, legal experts and policymakers?",
+  "sources": [
+    {
+      "title": "Military AI and the push for regulation: Course returns in 2027 — December 17, 2026",
+      "url": "https://www.asser.nl/news/save-the-date-military-ai-and-the-push-for-regulation-course-returns-in-2027/"
+    },
+    {
+      "title": "Military AI: International law and governance — programme overview",
+      "url": "https://www.asser.nl/training-programmes/short-course-military-ai-international-law-and-governance/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "gather momentum",
+      "ipa": "/ˈɡæðər moʊˈmɛntəm/",
+      "pos": "verb phrase",
+      "zh": "逐漸形成動能；加速發展",
+      "coll": "an initiative gathers momentum",
+      "kind": "核心動詞片語",
+      "example": "The initiative is gathering momentum across the industry.",
+      "exampleZh": "這項倡議正逐漸在整個產業形成動能。"
+    },
+    {
+      "en": "compliance with",
+      "ipa": "/kəmˈplaɪəns wɪð/",
+      "pos": "noun + preposition",
+      "zh": "遵循；符合……規範",
+      "coll": "ensure compliance with regulations",
+      "kind": "核心名詞片語",
+      "example": "We must ensure compliance with international standards.",
+      "exampleZh": "我們必須確保符合國際標準。"
+    },
+    {
+      "en": "hold someone accountable",
+      "ipa": "/hoʊld ˈsʌmwʌn əˈkaʊntəbəl/",
+      "pos": "verb phrase",
+      "zh": "要求某人負責；追究責任",
+      "coll": "hold stakeholders accountable",
+      "kind": "核心動詞片語",
+      "example": "Clear governance helps hold decision-makers accountable.",
+      "exampleZh": "明確的治理機制有助於確保決策者負起責任。"
+    },
+    {
+      "en": "prospective",
+      "ipa": "/prəˈspɛktɪv/",
+      "pos": "adjective",
+      "zh": "未來可能的；預期中的",
+      "coll": "prospective regulation",
+      "kind": "單字",
+      "example": "The team is assessing the implications of prospective regulations.",
+      "exampleZh": "團隊正在評估未來可能制定的法規所帶來的影響。"
+    },
+    {
+      "en": "legal status",
+      "ipa": "/ˈliːɡəl ˈsteɪtəs/",
+      "pos": "noun phrase",
+      "zh": "法律地位",
+      "coll": "determine the legal status",
+      "kind": "名詞片語",
+      "example": "The committee will review the proposal's legal status.",
+      "exampleZh": "委員會將審查此提案的法律地位。"
+    },
+    {
+      "en": "at the intersection of",
+      "ipa": "/æt ði ˌɪntərˈsɛkʃən əv/",
+      "pos": "prepositional phrase",
+      "zh": "位於……的交會處；橫跨……領域",
+      "coll": "at the intersection of law and technology",
+      "kind": "介詞片語",
+      "example": "My work lies at the intersection of technology and public policy.",
+      "exampleZh": "我的工作橫跨科技與公共政策領域。"
+    },
+    {
+      "en": "confine A to B",
+      "ipa": "/kənˈfaɪn/",
+      "pos": "verb phrase",
+      "zh": "將 A 局限於 B",
+      "coll": "confine the discussion to one issue",
+      "kind": "動詞片語",
+      "example": "We should not confine the discussion to technical performance.",
+      "exampleZh": "我們不應將討論局限於技術效能。"
+    },
+    {
+      "en": "implication",
+      "ipa": "/ˌɪmplɪˈkeɪʃən/",
+      "pos": "noun",
+      "zh": "影響；可能帶來的後果",
+      "coll": "the implications of a policy",
+      "kind": "單字",
+      "example": "We need to consider the long-term implications of this decision.",
+      "exampleZh": "我們需要考慮這項決策的長期影響。"
+    },
+    {
+      "en": "cross-disciplinary",
+      "ipa": "/ˌkrɔs ˈdɪsəpləˌnɛri/",
+      "pos": "adjective",
+      "zh": "跨領域的",
+      "coll": "cross-disciplinary collaboration",
+      "kind": "單字",
+      "example": "AI governance requires cross-disciplinary collaboration.",
+      "exampleZh": "AI 治理需要跨領域合作。"
+    },
+    {
+      "en": "underscore",
+      "ipa": "/ˌʌndərˈskɔr/",
+      "pos": "verb",
+      "zh": "強調；突顯",
+      "coll": "underscore the importance of cooperation",
+      "kind": "單字",
+      "example": "The findings underscore the importance of independent evaluation.",
+      "exampleZh": "研究結果突顯獨立評測的重要性。"
+    }
+  ]
+}
