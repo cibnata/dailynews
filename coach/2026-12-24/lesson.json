@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-24",
+  "title": "Coforge Introduces a Shared Knowledge Layer for Banking AI",
+  "category": "Business / Enterprise AI / Knowledge Graphs",
+  "source": "Coforge",
+  "sourceDate": "2026-12-23",
+  "sourceHeadline": "Coforge Launches Coforge Lexicon™ to Bring Trusted Domain Intelligence to Enterprise AI for Financial Institutions",
+  "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "article": [
+    "On December 23, technology services company Coforge introduced Lexicon, a knowledge layer intended for banks and other financial institutions. The company wants to help customers move beyond isolated AI pilots by giving different applications a common understanding of banking terminology, rules and institutional processes.",
+    "Central to the product is a knowledge graph that brings together financial industry standards, applicable regulations and a bank's internal knowledge. Coforge says its domain expertise helps enrich this shared resource. The aim is to ground AI responses in the terminology and context of a particular institution, making them more consistent and reducing hallucinations.",
+    "Rather than rebuilding the same knowledge for every application, organisations can draw on a reusable foundation. The product incorporates access controls, information about data lineage and traceability to relevant rules. These features are intended to improve auditability and help institutions explain how AI outputs relate to their governing requirements.",
+    "Lexicon also supplies context for Coforge's Nuuron platform when used in financial services. According to the announcement, AI agents can operate in accordance with institutional rules, with records of decisions and people retaining final authority. From a business perspective, the approach illustrates how a common knowledge infrastructure could support both AI adoption and governance."
+  ],
+  "articleZh": [
+    "12 月 23 日，科技服務公司 Coforge 推出 Lexicon，這是一個專為銀行及其他金融機構設計的知識層。該公司希望藉由讓不同應用程式對銀行業術語、規則及機構流程有共同理解，協助客戶從各自獨立的 AI 試辦計畫邁向更廣泛的應用。",
+    "這項產品的核心是知識圖譜，整合金融產業標準、適用法規及銀行內部知識。Coforge 表示，其領域專業知識有助於充實這項共用資源。其目的是讓 AI 回覆以特定機構的術語及情境為基礎，提高一致性並減少幻覺。",
+    "組織可運用可重複使用的知識基礎，而不必為每個應用程式重新建構相同的知識。產品納入存取控制、資料血緣資訊，以及追溯至相關規則的能力。這些功能旨在提高可稽核性，協助機構說明 AI 輸出與其適用治理要求之間的關係。",
+    "Lexicon 也為 Coforge 的 Nuuron 平台在金融服務領域的應用提供情境資訊。根據公告，AI 代理可依照機構內部規則運作，決策過程留有紀錄，最終決策權仍由人類掌握。從商業角度而言，這種做法說明了共用知識基礎設施如何同時支援 AI 導入及治理。"
+  ],
+  "takeaways": [
+    "Coforge introduced Lexicon for financial institutions on December 23.｜Coforge 於 12 月 23 日推出面向金融機構的 Lexicon。",
+    "The product combines financial standards, regulations and institutional knowledge in a knowledge graph.｜產品以知識圖譜整合金融標準、法規與機構知識。",
+    "Coforge aims to improve the consistency, traceability and auditability of AI outputs.｜Coforge 希望改善 AI 輸出的一致性、可追溯性及可稽核性。",
+    "Human decision authority remains part of the proposed governed AI approach.｜人類決策權仍是其 AI 治理方法的一部分。"
+  ],
+  "shadow": [
+    "Coforge has introduced a new knowledge layer for banks.",
+    "It combines industry standards with internal business knowledge.",
+    "The system draws on financial domain expertise.",
+    "It grounds AI responses in relevant business context.",
+    "Traceability helps institutions review AI outputs.",
+    "The approach keeps final decision-making authority with people."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Emma",
+      "line": "What do you think about using a shared knowledge layer for our AI projects?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "I like the idea. We wouldn't have to reinvent the wheel every time."
+    },
+    {
+      "speaker": "Emma",
+      "line": "Exactly. We'd also have more consistent answers across applications."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Right, but we'd need to agree on the data sources first."
+    },
+    {
+      "speaker": "Emma",
+      "line": "Good point. Let's get the domain experts involved early."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Should we run a small pilot before rolling it out?"
+    },
+    {
+      "speaker": "Emma",
+      "line": "Definitely. We can test it with one department and take it from there."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Sounds good. I'll draft a proposal for next week's meeting."
+    }
+  ],
+  "interview": "How would you explain the business value of a shared knowledge graph to a client who wants to deploy AI across several departments?",
+  "sources": [
+    {
+      "title": "Coforge official announcement — December 23, 2026",
+      "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions"
+    },
+    {
+      "title": "Coforge press release filed with the National Stock Exchange of India — December 23, 2026",
+      "url": "https://nsearchives.nseindia.in/corporate/COFORGE_23122026143055_IntimationofPressReleasellDecember232026signed.pdf"
+    }
+  ],
+  "terms": [
+    {
+      "en": "domain expertise",
+      "ipa": "/doʊˈmeɪn ˌɛkspɚˈtiːz/",
+      "pos": "noun phrase",
+      "zh": "領域專業知識；特定領域的專業能力",
+      "coll": "draw on domain expertise",
+      "kind": "核心名詞片語",
+      "example": "We draw on domain expertise to design reliable AI systems.",
+      "exampleZh": "我們運用領域專業知識設計可靠的 AI 系統。"
+    },
+    {
+      "en": "ground A in B",
+      "ipa": "/ɡraʊnd/",
+      "pos": "verb phrase",
+      "zh": "以 B 作為 A 的基礎；使 A 有 B 的依據",
+      "coll": "ground AI responses in verified information",
+      "kind": "核心動詞片語",
+      "example": "Our knowledge platform grounds its answers in verified documents.",
+      "exampleZh": "我們的知識平台以經驗證的文件作為回答依據。"
+    },
+    {
+      "en": "traceability",
+      "ipa": "/ˌtreɪsəˈbɪləti/",
+      "pos": "noun",
+      "zh": "可追溯性",
+      "coll": "ensure the traceability of AI outputs",
+      "kind": "核心單字",
+      "example": "Traceability is essential when AI supports critical business decisions.",
+      "exampleZh": "當 AI 支援重要商業決策時，可追溯性至關重要。"
+    },
+    {
+      "en": "move beyond",
+      "ipa": "/muːv biˈjɑnd/",
+      "pos": "verb phrase",
+      "zh": "超越；從……進入下一階段",
+      "coll": "move beyond pilot projects",
+      "kind": "動詞片語",
+      "example": "We need to move beyond pilot projects and deliver measurable value.",
+      "exampleZh": "我們需要超越試辦計畫，創造可衡量的價值。"
+    },
+    {
+      "en": "applicable",
+      "ipa": "/əˈplɪkəbəl/",
+      "pos": "adjective",
+      "zh": "適用的",
+      "coll": "applicable regulations",
+      "kind": "單字",
+      "example": "The project must comply with all applicable regulations.",
+      "exampleZh": "專案必須遵守所有適用法規。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔ ɑn/",
+      "pos": "phrasal verb",
+      "zh": "運用；汲取",
+      "coll": "draw on existing resources",
+      "kind": "動詞片語",
+      "example": "The research team can draw on its existing knowledge base.",
+      "exampleZh": "研究團隊可以運用既有知識庫。"
+    },
+    {
+      "en": "reusable",
+      "ipa": "/riːˈjuːzəbəl/",
+      "pos": "adjective",
+      "zh": "可重複使用的",
+      "coll": "a reusable knowledge foundation",
+      "kind": "單字",
+      "example": "A reusable framework can reduce development costs.",
+      "exampleZh": "可重複使用的架構能降低開發成本。"
+    },
+    {
+      "en": "data lineage",
+      "ipa": "/ˈdeɪtə ˈlɪniɪdʒ/",
+      "pos": "noun phrase",
+      "zh": "資料血緣；資料的來源與處理歷程",
+      "coll": "document data lineage",
+      "kind": "名詞片語",
+      "example": "The governance team documents data lineage for auditing purposes.",
+      "exampleZh": "治理團隊為稽核目的記錄資料血緣。"
+    },
+    {
+      "en": "auditability",
+      "ipa": "/ˌɔːdɪtəˈbɪləti/",
+      "pos": "noun",
+      "zh": "可稽核性",
+      "coll": "improve auditability",
+      "kind": "單字",
+      "example": "Detailed records can improve the auditability of automated decisions.",
+      "exampleZh": "詳細紀錄能提升自動化決策的可稽核性。"
+    },
+    {
+      "en": "in accordance with",
+      "ipa": "/ɪn əˈkɔrdəns wɪð/",
+      "pos": "prepositional phrase",
+      "zh": "依照；符合……",
+      "coll": "act in accordance with internal policies",
+      "kind": "介詞片語",
+      "example": "All AI applications must operate in accordance with internal policies.",
+      "exampleZh": "所有 AI 應用都必須依照內部政策運作。"
+    }
+  ]
+}
