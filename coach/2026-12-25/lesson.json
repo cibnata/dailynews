@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Stanford HAI Explores How to Make AI Auditing Credible",
+  "category": "AI Governance / AI Evaluation",
+  "source": "Stanford HAI",
+  "sourceDate": "2026-12-16",
+  "sourceHeadline": "Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report",
+  "url": "https://hai.stanford.edu/policy/building-credible-ai-safety-evaluation-and-auditing-workshop-summary-report",
+  "article": [
+    "Stanford HAI published a report on December 16 examining how independent scrutiny of advanced AI systems could become more rigorous. The report draws on a November workshop attended by 35 specialists representing technology companies, universities, auditors, standards organizations and civil society. Participants discussed how to establish a credible system of external oversight.",
+    "One concern is the disparity between investment in advanced AI capabilities and resources devoted to assessing their safety. The report recommends clarifying the respective responsibilities of evaluators, auditors and other institutions. A shared vocabulary and clearer regulatory arrangements could help these organizations coordinate their work and hand over responsibilities appropriately.",
+    "Funding is another challenge. To preserve impartiality, the report proposes exploring payment arrangements under which fees do not depend on favorable audit outcomes. It also recommends diversifying sources of funding and developing multidisciplinary teams through structured professional training.",
+    "Rather than create an entirely new institutional framework, the authors suggest building on established laboratory accreditation systems. They recommend limited pilot programs that draw upon existing technical standards and sector-specific supervisory arrangements. As the field matures, these initiatives could provide a basis for more consistent accreditation and certification across the AI industry."
+  ],
+  "articleZh": [
+    "史丹佛大學以人為本人工智慧研究院（HAI）於12月16日發布報告，探討如何讓先進AI系統的獨立審查更為嚴謹。報告以11月一場工作坊的討論為基礎，當時有35名來自科技公司、大學、稽核機構、標準組織及公民社會的專家參與。他們討論了如何建立可信的外部監督制度。",
+    "其中一項關切，是先進AI能力的投資與投入安全評估的資源之間存在落差。報告建議釐清評測人員、稽核人員及其他機構各自的職責。共通的術語及更明確的監管安排，可協助這些組織協調工作並適當移交責任。",
+    "資金是另一項挑戰。為了維護公正性，報告建議探索不以有利稽核結果作為收費條件的付款安排。報告也建議使資金來源多元化，並透過有系統的專業訓練培育跨領域團隊。",
+    "作者建議以既有實驗室認證制度為基礎，而非重新建立一整套制度架構。他們建議推動範圍有限的試辦計畫，借鑑既有技術標準及各產業的監督制度。隨著領域逐漸成熟，這些倡議可為整個AI產業建立更一致的認證和驗證制度奠定基礎。"
+  ],
+  "takeaways": [
+    "Experts discussed how to improve the credibility of independent AI assessments.｜專家討論如何提升獨立 AI 評測的可信度。",
+    "Safety evaluation needs more resources and clearer institutional responsibilities.｜安全評測需要更多資源及明確的機構權責。",
+    "Funding arrangements should protect impartiality.｜資金安排應維護公正性。",
+    "Existing laboratory accreditation structures can underpin pilot programs.｜既有實驗室認證制度可作為試辦計畫的基礎。"
+  ],
+  "shadow": [
+    "AI systems need rigorous external oversight.",
+    "Independent scrutiny helps build trust.",
+    "Evaluation requires more resources and skilled people.",
+    "Audit fees should not depend on favorable outcomes.",
+    "We can build on existing accreditation systems.",
+    "Clear responsibilities help organizations work together."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalia",
+      "line": "Have you had a chance to go through the Stanford report?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Yeah, I have. The funding issue really stood out to me."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "I agree. How do we keep an evaluation independent?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "We could start by reviewing how auditors are paid."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "That makes sense. What about laboratory accreditation?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "I'd rather build on what's already in place."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Sounds good. Let's bring it up at our next meeting."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Absolutely. I'll pull together a few options."
+    }
+  ],
+  "interview": "In a meeting with an international partner, how would you explain the importance of independent AI evaluation and impartiality?",
+  "sources": [
+    {
+      "title": "Stanford HAI — Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report",
+      "url": "https://hai.stanford.edu/policy/building-credible-ai-safety-evaluation-and-auditing-workshop-summary-report"
+    },
+    {
+      "title": "Full workshop report (PDF)",
+      "url": "https://hai.stanford.edu/assets/files/hai-workshop-report-building-credible-ai-safety-evaluation-and-auditing.pdf"
+    }
+  ],
+  "terms": [
+    {
+      "en": "scrutiny",
+      "ipa": "/ˈskruːtəni/",
+      "pos": "noun",
+      "zh": "仔細審查、嚴格檢視",
+      "coll": "independent scrutiny",
+      "kind": "核心單字",
+      "example": "The evaluation process is subject to independent scrutiny.",
+      "exampleZh": "評測流程須接受獨立審查。"
+    },
+    {
+      "en": "impartiality",
+      "ipa": "/ˌɪmˌpɑːrʃiˈæləti/",
+      "pos": "noun",
+      "zh": "公正性、不偏不倚",
+      "coll": "preserve impartiality",
+      "kind": "核心單字",
+      "example": "Clear funding rules help preserve impartiality.",
+      "exampleZh": "明確的資金規則有助於維護公正性。"
+    },
+    {
+      "en": "accreditation",
+      "ipa": "/əˌkredɪˈteɪʃən/",
+      "pos": "noun",
+      "zh": "認證（對機構能力或資格的正式認可）",
+      "coll": "laboratory accreditation",
+      "kind": "核心單字",
+      "example": "Our laboratory is preparing for accreditation.",
+      "exampleZh": "我們的實驗室正在準備認證。"
+    },
+    {
+      "en": "rigorous",
+      "ipa": "/ˈrɪɡərəs/",
+      "pos": "adjective",
+      "zh": "嚴謹的、嚴格的",
+      "coll": "rigorous evaluation",
+      "kind": "單字",
+      "example": "We need a rigorous evaluation methodology.",
+      "exampleZh": "我們需要嚴謹的評測方法。"
+    },
+    {
+      "en": "disparity",
+      "ipa": "/dɪˈspærəti/",
+      "pos": "noun",
+      "zh": "差距、落差",
+      "coll": "a disparity between investment and resources",
+      "kind": "單字",
+      "example": "There is a disparity between demand and available resources.",
+      "exampleZh": "需求與可用資源之間存在落差。"
+    },
+    {
+      "en": "devote A to B",
+      "ipa": "/dɪˈvoʊt/",
+      "pos": "verb phrase",
+      "zh": "將 A 投入 B",
+      "coll": "devote resources to safety",
+      "kind": "動詞片語",
+      "example": "The institute devotes more resources to AI evaluation.",
+      "exampleZh": "研究機構投入更多資源於 AI 評測。"
+    },
+    {
+      "en": "respective",
+      "ipa": "/rɪˈspektɪv/",
+      "pos": "adjective",
+      "zh": "各自的、分別的",
+      "coll": "respective responsibilities",
+      "kind": "單字",
+      "example": "Both partners understand their respective responsibilities.",
+      "exampleZh": "雙方合作夥伴都了解各自的職責。"
+    },
+    {
+      "en": "hand over",
+      "ipa": "/hænd ˈoʊvər/",
+      "pos": "phrasal verb",
+      "zh": "移交、交接",
+      "coll": "hand over responsibilities",
+      "kind": "動詞片語",
+      "example": "The project manager will hand over responsibilities next month.",
+      "exampleZh": "專案經理下個月將移交職責。"
+    },
+    {
+      "en": "under which",
+      "ipa": "/ˈʌndər wɪtʃ/",
+      "pos": "prepositional phrase",
+      "zh": "在此制度或條件之下（引導關係子句）",
+      "coll": "an arrangement under which fees are fixed",
+      "kind": "介詞片語",
+      "example": "We signed an agreement under which both parties share the costs.",
+      "exampleZh": "我們簽署協議，依據該協議雙方分攤費用。"
+    },
+    {
+      "en": "build on",
+      "ipa": "/bɪld ɑːn/",
+      "pos": "phrasal verb",
+      "zh": "以……為基礎進一步發展",
+      "coll": "build on established standards",
+      "kind": "動詞片語",
+      "example": "We can build on existing international standards.",
+      "exampleZh": "我們可以既有國際標準為基礎。"
+    }
+  ]
+}
