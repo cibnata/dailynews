@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-26",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Britain Plans a Competition for Sovereign AI Models",
+  "category": "Defence Technology Governance / AI Evaluation",
+  "source": "UK Ministry of Defence (Sell2Wales)",
+  "sourceDate": "2026-12-15",
+  "sourceHeadline": "UK Defence Sovereign AI Model Competition",
+  "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC688079&catID=",
+  "article": [
+    "Britain’s Ministry of Defence is preparing a competition to identify general-purpose language models over which the United Kingdom can exercise sufficient control. A procurement announcement published on the Sell2Wales portal on December 15 describes the initiative, which UK Defence Journal reported on December 20. It reflects growing concern about technological sovereignty and reliance on outside suppliers.",
+    "The ministry favours a balanced approach to sovereignty. It intends to maintain national oversight of data and the assurance of AI systems while drawing on suitable technology from commercial developers and allied countries. It also acknowledges the trade-off between maximizing domestic control and accessing state-of-the-art capabilities.",
+    "The forthcoming competition will consider both quality and efficiency. Suppliers will be expected to substantiate their claims with evidence from practical assessments rather than relying solely on written descriptions. The ministry envisages a consistent evaluation approach that could be reused in subsequent procurements.",
+    "From a governance perspective, the notice places emphasis on access rights, licensing arrangements and the capacity to sustain technology over time. Its stated ambition is to broaden supplier choice, support domestic expertise and protect intellectual property. The formal tender announcement is expected in February 2027."
+  ],
+  "articleZh": [
+    "英國國防部正籌備一項競賽，旨在找出英國能充分掌握控制權的通用型語言模型。12月15日刊登在 Sell2Wales 採購平台上的公告說明了這項計畫，而《UK Defence Journal》於12月20日報導此事。這反映出英國對技術主權及仰賴外部供應商的日益重視。",
+    "國防部傾向採取均衡的主權策略，希望維持國家對資料與AI系統可信性保證的監督權，同時運用商業開發商及盟國的合適技術。國防部也承認，在最大化國內控制權與取得尖端技術能力之間存在權衡。",
+    "即將舉行的競賽將同時考量品質及效率。供應商須以實際評測的證據支持其主張，而非僅依賴書面描述。國防部設想建立一致的評測方式，並可於後續採購中重複使用。",
+    "從治理角度來看，公告強調存取權、授權安排以及長期維持技術的能力。計畫的目標是擴大供應商選擇、支持國內專業人才及保護智慧財產權。正式招標公告預計於2027年2月發布。"
+  ],
+  "takeaways": [
+    "The UK Ministry of Defence plans a competition for general-purpose AI models.｜英國國防部計畫舉行通用AI模型競賽。",
+    "The initiative balances national control with access to advanced commercial technology.｜計畫兼顧國家控制權及先進商用技術。",
+    "Suppliers are expected to demonstrate quality and efficiency through evidence.｜供應商須透過實際證據展示品質及效率。",
+    "The procurement notice emphasizes long-term governance and domestic expertise.｜採購公告強調長期治理及國內專業能力。"
+  ],
+  "shadow": [
+    "The UK is planning a sovereign AI competition.",
+    "Data governance is a central concern.",
+    "Suppliers must substantiate their claims.",
+    "The models will undergo practical assessments.",
+    "The evaluation approach could be reused.",
+    "National control and innovation must be balanced."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Natalia",
+      "line": "Have you seen the UK's announcement about sovereign AI?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "I have. What caught my eye was the emphasis on evidence."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Right. A vendor's claims can only take us so far."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Exactly. We need independent assessments to back them up."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "How do we balance data control with access to the latest technology?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "That's a trade-off we'll need to discuss with the team."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Let's put it on the agenda for our next meeting."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Good idea. I'll send everyone a short briefing beforehand."
+    }
+  ],
+  "interview": "How would you explain the trade-off between technological sovereignty and access to advanced commercial AI in an international policy meeting?",
+  "sources": [
+    {
+      "title": "UK Ministry of Defence — UK Defence Sovereign AI Model Competition (Sell2Wales, 15 December 2026)",
+      "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC688079&catID="
+    },
+    {
+      "title": "UK Defence Journal — Defence plans contest to find a sovereign AI model (20 December 2026)",
+      "url": "https://ukdefencejournal.org.uk/defence-plans-contest-to-find-a-sovereign-ai-model/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "sovereignty",
+      "ipa": "/ˈsɑːvrənti/",
+      "pos": "noun",
+      "zh": "主權、自主控制權",
+      "coll": "technological sovereignty",
+      "kind": "核心單字",
+      "example": "Technological sovereignty is a key consideration in public procurement.",
+      "exampleZh": "技術主權是公共採購的重要考量。"
+    },
+    {
+      "en": "assurance",
+      "ipa": "/əˈʃʊrəns/",
+      "pos": "noun",
+      "zh": "可信性保證、確保符合要求",
+      "coll": "AI assurance",
+      "kind": "核心單字",
+      "example": "Independent testing contributes to AI assurance.",
+      "exampleZh": "獨立測試有助於確保 AI 的可信性。"
+    },
+    {
+      "en": "substantiate",
+      "ipa": "/səbˈstænʃieɪt/",
+      "pos": "verb",
+      "zh": "以證據證實、支持主張",
+      "coll": "substantiate a claim",
+      "kind": "核心單字",
+      "example": "The supplier must substantiate its claims with evidence.",
+      "exampleZh": "供應商必須以證據支持其主張。"
+    },
+    {
+      "en": "procurement",
+      "ipa": "/prəˈkjʊrmənt/",
+      "pos": "noun",
+      "zh": "採購",
+      "coll": "public procurement",
+      "kind": "單字",
+      "example": "The procurement process should be transparent.",
+      "exampleZh": "採購流程應保持透明。"
+    },
+    {
+      "en": "reliance on",
+      "ipa": "/rɪˈlaɪəns ɑːn/",
+      "pos": "noun phrase",
+      "zh": "對……的依賴",
+      "coll": "reduce reliance on a single supplier",
+      "kind": "名詞片語",
+      "example": "Diversification can reduce reliance on a single supplier.",
+      "exampleZh": "多元化可以減少對單一供應商的依賴。"
+    },
+    {
+      "en": "trade-off",
+      "ipa": "/ˈtreɪd ɔːf/",
+      "pos": "noun",
+      "zh": "權衡、取捨",
+      "coll": "a trade-off between cost and quality",
+      "kind": "單字",
+      "example": "There is often a trade-off between cost and quality.",
+      "exampleZh": "成本與品質之間往往需要權衡。"
+    },
+    {
+      "en": "state-of-the-art",
+      "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
+      "pos": "adjective",
+      "zh": "尖端的、最先進的",
+      "coll": "state-of-the-art technology",
+      "kind": "單字",
+      "example": "The institute has access to state-of-the-art technology.",
+      "exampleZh": "該研究機構可以使用尖端科技。"
+    },
+    {
+      "en": "envisage",
+      "ipa": "/ɪnˈvɪzɪdʒ/",
+      "pos": "verb",
+      "zh": "設想、預期",
+      "coll": "envisage a common framework",
+      "kind": "單字",
+      "example": "We envisage a common framework for future evaluations.",
+      "exampleZh": "我們設想建立一套供未來評測使用的共通架構。"
+    },
+    {
+      "en": "place emphasis on",
+      "ipa": "/pleɪs ˈemfəsɪs ɑːn/",
+      "pos": "verb phrase",
+      "zh": "強調、重視",
+      "coll": "place emphasis on transparency",
+      "kind": "動詞片語",
+      "example": "Our organization places emphasis on transparency.",
+      "exampleZh": "我們的組織重視透明度。"
+    },
+    {
+      "en": "from a governance perspective",
+      "ipa": "/frəm ə ˈɡʌvərnəns pərˈspektɪv/",
+      "pos": "prepositional phrase",
+      "zh": "從治理角度來看",
+      "coll": "assess a project from a governance perspective",
+      "kind": "介詞片語",
+      "example": "We should assess the proposal from a governance perspective.",
+      "exampleZh": "我們應從治理角度評估此提案。"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-26",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Cyberhawk Gains U.S. Approval to Expand Drone Inspection Services",
+  "category": "Civil Drones / Infrastructure Inspection / Industry",
+  "source": "Cyberhawk",
+  "sourceDate": "2026-12-17",
+  "sourceHeadline": "Cyberhawk Secures Nationwide FAA Waiver to Fly Up to Four Inspection Drones per Pilot",
+  "url": "https://thecyberhawk.com/news/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
+  "rightsUrl": "",
+  "rightsNote": "Educational paraphrase with attribution.",
+  "sourceExcerpt": "",
+  "article": [
+    "Cyberhawk, an aerial inspection company owned by Ondas, said on December 17 that the US Federal Aviation Administration had granted it a waiver covering the entire country. The authorization permits a trained pilot to oversee as many as four inspection drones at the same time, including flights outside the pilot's direct field of view.",
+    "According to industry publication Unmanned Airspace, the waiver was issued on December 7 and remains valid through the end of 2030. The arrangement allows greater flexibility in organizing civil inspection services within the FAA's safety framework.",
+    "Cyberhawk combines inspection and surveying services with software that organizes aerial data for its customers. The company expects the additional flexibility to support recurring surveys at construction projects and inspections for utility and energy businesses. Reducing the need for employees to enter hazardous work areas could also improve workplace safety.",
+    "From a commercial standpoint, the authorization could make inspections more scalable. Providers may be able to collect information more frequently across large portfolios of assets, enabling customers to monitor changes over time. The announcement illustrates how regulatory approval can influence the economics of a service business as much as advances in aircraft technology."
+  ],
+  "articleZh": [
+    "Ondas 旗下的空中巡檢公司 Cyberhawk 於12月17日宣布，美國聯邦航空管理局（FAA）已核發全國適用的豁免許可。該授權允許受過訓練的飛手同時管理最多四架巡檢無人機，包括在飛手直接視線之外的飛行。",
+    "根據產業媒體《Unmanned Airspace》的報導，這項豁免許可於12月7日核發，有效至2030年底。此安排使民用巡檢服務得以在 FAA 的安全架構內，以更有彈性的方式規劃。",
+    "Cyberhawk 結合巡檢、測繪服務與協助客戶管理空中資料的軟體。公司預期新增的彈性能支援建設工程的定期測繪，以及公共事業及能源企業的巡檢。減少員工進入危險工作區域的需求，也可改善職場安全。",
+    "從商業角度來看，這項授權可望使巡檢服務更容易擴大規模。服務供應商或能針對大量資產更頻繁蒐集資訊，使客戶掌握長期變化。這項消息顯示，監管許可與航空器技術進步一樣，都可能影響服務業務的經濟效益。"
+  ],
+  "takeaways": [
+    "Cyberhawk announced an FAA waiver on December 17.｜Cyberhawk於12月17日宣布取得FAA豁免許可。",
+    "The authorization applies to civil drone inspection services across the US.｜授權適用於全美民用無人機巡檢服務。",
+    "The company expects greater flexibility for customers in construction and energy.｜公司預期將為建設與能源客戶帶來更大的彈性。",
+    "Regulatory approval may improve service scalability and inspection economics.｜監管許可有望改善服務擴展能力及巡檢經濟效益。"
+  ],
+  "shadow": [
+    "Cyberhawk has received an FAA waiver.",
+    "The authorization applies across the United States.",
+    "The company provides aerial inspection services.",
+    "Recurring surveys help customers monitor changes.",
+    "Drone inspections can improve workplace safety.",
+    "Regulatory approval may support business growth."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Olivia",
+      "line": "Did you hear about Cyberhawk's new FAA waiver?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "Yeah. It could make their inspection services more scalable."
+    },
+    {
+      "speaker": "Olivia",
+      "line": "Do you think infrastructure companies will benefit?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "Potentially. More frequent inspections could help them track changes."
+    },
+    {
+      "speaker": "Olivia",
+      "line": "That's an interesting business case, especially for utilities."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Exactly. I'd like to look at the costs in more detail."
+    },
+    {
+      "speaker": "Olivia",
+      "line": "Shall we set up a call with the commercial team?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "Sounds good. I'll check everyone's availability."
+    }
+  ],
+  "interview": "How can regulatory approval affect the commercial viability of civil drone inspection services?",
+  "sources": [
+    {
+      "title": "Cyberhawk — company announcement, December 17, 2026",
+      "url": "https://thecyberhawk.com/news/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot"
+    },
+    {
+      "title": "Unmanned Airspace — independent industry report, December 17, 2026",
+      "url": "https://www.unmannedairspace.info/uncategorized/cyberhawk-secures-nationwide-faa-waiver-to-operate-four-inspection-drones-per-pilot/"
+    }
+  ],
+  "terms": [
+    {
+      "en": "waiver",
+      "ipa": "/ˈweɪvər/",
+      "pos": "noun",
+      "zh": "豁免、豁免許可",
+      "coll": "grant a waiver",
+      "kind": "Vocabulary",
+      "example": "The regulator granted a waiver subject to safety requirements.",
+      "exampleZh": "主管機關在符合安全要求的前提下核發豁免許可。"
+    },
+    {
+      "en": "authorization",
+      "ipa": "/ˌɔːθərəˈzeɪʃən/",
+      "pos": "noun",
+      "zh": "授權、許可",
+      "coll": "obtain authorization",
+      "kind": "Vocabulary",
+      "example": "The company must obtain authorization before expanding its services.",
+      "exampleZh": "公司擴大服務前必須取得許可。"
+    },
+    {
+      "en": "field of view",
+      "ipa": "/ˌfiːld əv ˈvjuː/",
+      "pos": "noun phrase",
+      "zh": "視野、可視範圍",
+      "coll": "direct field of view",
+      "kind": "Vocabulary",
+      "example": "The camera has a wide field of view.",
+      "exampleZh": "該攝影機具有寬廣的視野。"
+    },
+    {
+      "en": "valid through",
+      "ipa": "/ˈvælɪd θruː/",
+      "pos": "adjective phrase",
+      "zh": "有效至……",
+      "coll": "valid through the end of the year",
+      "kind": "Vocabulary",
+      "example": "The agreement is valid through the end of the year.",
+      "exampleZh": "協議有效至年底。"
+    },
+    {
+      "en": "recurring",
+      "ipa": "/rɪˈkɜːrɪŋ/",
+      "pos": "adjective",
+      "zh": "反覆發生的、定期的",
+      "coll": "recurring surveys",
+      "kind": "Vocabulary",
+      "example": "Recurring surveys allow customers to track progress.",
+      "exampleZh": "定期調查讓客戶得以掌握進度。"
+    },
+    {
+      "en": "utility",
+      "ipa": "/juːˈtɪləti/",
+      "pos": "noun",
+      "zh": "公共事業",
+      "coll": "utility company",
+      "kind": "Vocabulary",
+      "example": "The utility company invested in digital inspection services.",
+      "exampleZh": "這家公共事業公司投資了數位巡檢服務。"
+    },
+    {
+      "en": "hazardous",
+      "ipa": "/ˈhæzərdəs/",
+      "pos": "adjective",
+      "zh": "危險的、有危害的",
+      "coll": "hazardous work areas",
+      "kind": "Vocabulary",
+      "example": "New procedures reduce exposure to hazardous work areas.",
+      "exampleZh": "新程序可減少人員暴露在危險工作區域。"
+    },
+    {
+      "en": "from a commercial standpoint",
+      "ipa": "/frəm ə kəˈmɜːrʃəl ˈstændpɔɪnt/",
+      "pos": "prepositional phrase",
+      "zh": "從商業角度來看",
+      "coll": "evaluate a proposal from a commercial standpoint",
+      "kind": "Prepositional phrase",
+      "example": "The project looks promising from a commercial standpoint.",
+      "exampleZh": "從商業角度來看，這項專案具有潛力。"
+    },
+    {
+      "en": "scalable",
+      "ipa": "/ˈskeɪləbəl/",
+      "pos": "adjective",
+      "zh": "可擴展規模的",
+      "coll": "a scalable service model",
+      "kind": "Vocabulary",
+      "example": "The company is developing a scalable service model.",
+      "exampleZh": "公司正在開發可擴大規模的服務模式。"
+    },
+    {
+      "en": "monitor changes",
+      "ipa": "/ˈmɑːnɪtər ˈtʃeɪndʒɪz/",
+      "pos": "verb phrase",
+      "zh": "監測、掌握變化",
+      "coll": "monitor changes over time",
+      "kind": "Verb phrase",
+      "example": "The dashboard helps customers monitor changes over time.",
+      "exampleZh": "儀表板協助客戶掌握長期變化。"
+    }
+  ]
+}
