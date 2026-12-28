@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-28",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Microsoft Brings Forward Its Post-Quantum Security Deadline",
+  "category": "AI / Cybersecurity / Quantum Technology",
+  "source": "Microsoft Security Blog / Reuters",
+  "sourceDate": "2026-12-18",
+  "sourceHeadline": "Accelerating the transition to stronger cryptography",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+  "article": [
+    "On December 18, Microsoft announced that it would bring forward its deadline for introducing hybrid cryptography into critical services and products to the end of 2027. The company had previously set 2029 as its target. Recent advances in AI research have heightened concerns that existing cryptographic methods may become vulnerable sooner than expected.",
+    "Post-quantum cryptography was originally developed to protect digital systems against threats posed by future quantum computers. By combining conventional and post-quantum algorithms, hybrid cryptography offers greater resilience and flexibility. Microsoft has been researching quantum-resistant methods since 2014 and has incorporated related capabilities into its core security technology.",
+    "As part of this transition, Microsoft has joined the Post-Quantum Cryptography Alliance, an initiative of the Linux Foundation. The collaboration aims to establish a standard that would allow organisations to swap out cryptographic algorithms without rewriting their software, thereby reducing the cost and complexity of subsequent upgrades.",
+    "Microsoft also intends to launch tools in early 2027 that help customers compile an inventory of cryptographic assets, identify outdated components and prioritise remediation. Further details of its roadmap are expected in late January. For technology leaders, the implications extend beyond procurement: the ability to adapt security infrastructure as standards evolve is becoming a strategic priority."
+  ],
+  "articleZh": [
+    "12 月 18 日，微軟宣布將關鍵服務與產品導入混合式密碼技術的期限提前至 2027 年底。該公司原先設定的目標是 2029 年。近期 AI 研究的進展加深了外界的疑慮，即現有密碼技術可能比預期更早暴露弱點。",
+    "後量子密碼技術最初是為了保護數位系統，抵禦未來量子電腦所帶來的威脅。透過結合傳統及後量子演算法，混合式密碼技術提供更強的韌性與彈性。微軟自 2014 年開始研究抗量子技術，並已將相關能力納入核心安全技術。",
+    "作為這項轉型的一環，微軟已加入由 Linux 基金會推動的後量子密碼聯盟。這項合作旨在建立一套標準，讓組織無須重寫軟體即可替換密碼演算法，進而降低後續升級的成本與複雜度。",
+    "微軟也計畫在 2027 年初推出工具，協助客戶建立密碼資產清冊、識別過時元件，並排定風險修復的優先順序。預計於 1 月下旬公布路線圖的更多細節。對科技主管而言，影響不只在於採購：隨著標準演進調整安全基礎設施的能力，正成為一項策略重點。"
+  ],
+  "takeaways": [
+    "Microsoft has moved its target from 2029 to the end of 2027.｜微軟將目標從 2029 年提前至 2027 年底。",
+    "Hybrid cryptography combines conventional and post-quantum algorithms.｜混合式密碼結合傳統與後量子演算法。",
+    "Industry collaboration aims to simplify future upgrades.｜產業合作旨在簡化未來升級。",
+    "Microsoft plans tools for cryptographic inventory and remediation.｜微軟計畫推出密碼資產盤點與風險修復工具。"
+  ],
+  "shadow": [
+    "Microsoft is bringing forward its security deadline.",
+    "AI advances have heightened concerns about cryptographic risks.",
+    "The new target is the end of 2027.",
+    "Hybrid cryptography can improve security resilience.",
+    "Companies need to identify outdated cryptographic assets.",
+    "Technology leaders should prioritise remediation."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Alex",
+      "line": "Have you seen Microsoft's new security timeline?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Yeah, they've moved the deadline forward by two years."
+    },
+    {
+      "speaker": "Alex",
+      "line": "That's a pretty significant change. Are we ready for it?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Not quite. We need to review our existing systems first."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Fair enough. Where should we start?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Let's take stock of our cryptographic assets."
+    },
+    {
+      "speaker": "Alex",
+      "line": "Sounds good. I'll pull together the technical team."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Great. Let's agree on our priorities at the next meeting."
+    }
+  ],
+  "interview": "If you were responsible for your organisation's cybersecurity strategy, how would you prepare for the transition to post-quantum cryptography?",
+  "sources": [
+    {
+      "title": "Microsoft Security Blog — Accelerating the transition to stronger cryptography (18 December 2026)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+      "title": "Reuters — Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats (18 December 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413"
+    }
+  ],
+  "terms": [
+    {
+      "en": "bring forward",
+      "ipa": "/brɪŋ ˈfɔːrwərd/",
+      "pos": "phrasal verb",
+      "zh": "提前（日期、期限）",
+      "coll": "bring forward a deadline",
+      "kind": "核心動詞片語",
+      "example": "We decided to bring forward the project deadline.",
+      "exampleZh": "我們決定將專案期限提前。"
+    },
+    {
+      "en": "post-quantum cryptography",
+      "ipa": "/ˌpoʊst ˈkwɑːntəm krɪpˈtɑːɡrəfi/",
+      "pos": "noun phrase",
+      "zh": "後量子密碼技術",
+      "coll": "transition to post-quantum cryptography",
+      "kind": "核心單字",
+      "example": "Our security roadmap includes post-quantum cryptography.",
+      "exampleZh": "我們的資安路線圖納入後量子密碼技術。"
+    },
+    {
+      "en": "resilience",
+      "ipa": "/rɪˈzɪliəns/",
+      "pos": "noun",
+      "zh": "韌性、復原能力",
+      "coll": "enhance cyber resilience",
+      "kind": "核心單字",
+      "example": "A well-designed system can enhance cyber resilience.",
+      "exampleZh": "設計完善的系統能提升資安韌性。"
+    },
+    {
+      "en": "heighten",
+      "ipa": "/ˈhaɪtən/",
+      "pos": "verb",
+      "zh": "加深、提高",
+      "coll": "heighten concerns about",
+      "kind": "單字",
+      "example": "Rapid technological change has heightened concerns about security.",
+      "exampleZh": "快速的技術變革加深了對安全的疑慮。"
+    },
+    {
+      "en": "vulnerable",
+      "ipa": "/ˈvʌlnərəbəl/",
+      "pos": "adjective",
+      "zh": "脆弱的、易受威脅的",
+      "coll": "vulnerable to security threats",
+      "kind": "單字",
+      "example": "Legacy infrastructure may be vulnerable to emerging threats.",
+      "exampleZh": "舊有基礎設施可能容易受到新興威脅影響。"
+    },
+    {
+      "en": "incorporate",
+      "ipa": "/ɪnˈkɔːrpəreɪt/",
+      "pos": "verb",
+      "zh": "納入、整合",
+      "coll": "incorporate feedback into a proposal",
+      "kind": "單字",
+      "example": "We should incorporate the client's feedback into our proposal.",
+      "exampleZh": "我們應該將客戶的意見納入提案。"
+    },
+    {
+      "en": "swap out",
+      "ipa": "/swɑːp aʊt/",
+      "pos": "phrasal verb",
+      "zh": "替換、換掉",
+      "coll": "swap out outdated components",
+      "kind": "動詞片語",
+      "example": "The team can swap out outdated components during maintenance.",
+      "exampleZh": "團隊可以在維護期間替換過時元件。"
+    },
+    {
+      "en": "as part of",
+      "ipa": "/əz pɑːrt əv/",
+      "pos": "prepositional phrase",
+      "zh": "作為……的一環",
+      "coll": "as part of a broader strategy",
+      "kind": "介詞片語",
+      "example": "We are updating our systems as part of a broader security strategy.",
+      "exampleZh": "我們正在更新系統，作為更廣泛資安策略的一環。"
+    },
+    {
+      "en": "compile an inventory of",
+      "ipa": "/kəmˈpaɪl ən ˈɪnvəntɔːri əv/",
+      "pos": "verb phrase",
+      "zh": "彙整……清冊、盤點",
+      "coll": "compile an inventory of digital assets",
+      "kind": "動詞片語",
+      "example": "We need to compile an inventory of our digital assets.",
+      "exampleZh": "我們需要盤點數位資產並建立清冊。"
+    },
+    {
+      "en": "remediation",
+      "ipa": "/rɪˌmiːdiˈeɪʃən/",
+      "pos": "noun",
+      "zh": "補救、風險修復",
+      "coll": "prioritise remediation",
+      "kind": "單字",
+      "example": "The audit results help us prioritise remediation.",
+      "exampleZh": "稽核結果協助我們排定修復優先順序。"
+    }
+  ]
+}

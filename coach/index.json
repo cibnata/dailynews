@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Microsoft Brings Forward Its Post-Quantum Security Deadline",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "source": "Microsoft Security Blog / Reuters",
+    "sourceDate": "2026-12-18",
+    "category": "AI / Cybersecurity / Quantum Technology",
+    "level": "c1",
+    "sourceLevel": "C1 Advanced (estimated)",
+    "articleMode": "faithful_adaptation"
+  },
+  {
     "date": "2026-12-27",
     "title": "AI Productivity and the Hidden Cost of Rework",
     "url": "https://www.alteryx.com/about-us/newsroom/press-release/fixing-ai-mistakes-adds-hours-to-workers-weekly-workload-new-alteryx-research-finds",
