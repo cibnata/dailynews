@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-29",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "A U.S. Defense Bill Proposes Reporting AI Near Misses",
+  "category": "Defence Technology Governance / AI Assurance",
+  "source": "PPC Land / U.S. Congress",
+  "sourceDate": "2026-12-15",
+  "sourceHeadline": "Defense bill would make the Pentagon report AI near misses until 2031",
+  "url": "https://ppc.land/defense-bill-would-make-the-pentagon-report-ai-near-misses-until-2031/",
+  "article": [
+    "On December 15, PPC Land examined a provision in the proposed US defense authorization bill that would establish a central reporting program for AI incidents and deficiencies across the Department of Defense. Section 1542 of the House bill would cover problems discovered during development, testing, procurement or subsequent use.",
+    "The proposed mechanism would document not only unexpected system failures but also near misses, where a potentially adverse outcome was avoided. By identifying recurring problems, the department could use findings from individual incidents to inform future safety and reliability assessments. The initiative would draw on established practices for reporting safety incidents.",
+    "An important feature is the protection of people who disclose problems in good faith. Military personnel, civilian employees and contractors would have access to a protected reporting channel without facing retaliation solely because they submitted a report. The proposal also calls for annual reports to congressional committees from 2027 through 2031.",
+    "The legislation remains stalled: the House rejected a motion to pass the bill on December 16, and a separate Senate procedural vote failed on December 20. The reporting program is therefore still a proposal. Its underlying principle is relevant to AI governance generally: organisations can strengthen assurance by turning evidence of failures into institutional learning."
+  ],
+  "articleZh": [
+    "12 月 15 日，PPC Land 分析了美國國防授權法案草案中的一項條文，該條文擬在國防部建立統一的 AI 事件及缺失通報機制。眾議院版本第 1542 條擬涵蓋於開發、測試、採購或後續使用期間發現的問題。",
+    "擬議機制不僅將記錄非預期的系統故障，也將記錄差點造成不良後果、但最終得以避免的未遂事件。透過識別反覆出現的問題，國防部可以利用個別事件的調查發現，作為未來安全與可靠性評測的依據。這項措施將借鑑既有的安全事件通報實務。",
+    "一項重要特色，是保護出於善意揭露問題的人員。軍職人員、文職員工及承包商將可透過受保護的管道通報，而不會僅因提交報告遭到報復。草案亦要求於 2027 至 2031 年期間，每年向國會相關委員會提交報告。",
+    "立法進程仍然停滯：眾議院於 12 月 16 日否決通過該法案的動議，參議院另一項程序性表決亦於 12 月 20 日未獲通過。因此，這項通報計畫仍處於提案階段。其背後的原則同樣適用於一般 AI 治理：組織可以將失敗事件的證據轉化為組織學習，以強化 AI 信賴保證。"
+  ],
+  "takeaways": [
+    "Section 1542 proposes a central AI incident reporting program.｜第 1542 條提出統一 AI 事件通報機制。",
+    "The proposal covers actual failures and near misses.｜草案涵蓋實際故障及未遂事件。",
+    "Good-faith reporting would receive protection against retaliation.｜善意通報將受到免於報復的保護。",
+    "The provision remains a legislative proposal rather than enacted law.｜該條文仍是立法提案，尚未成為法律。"
+  ],
+  "shadow": [
+    "The bill proposes a central AI reporting program.",
+    "Near misses would also be documented.",
+    "Staff could report problems in good faith.",
+    "The proposal would protect them against retaliation.",
+    "Incident reports can inform future AI assessments.",
+    "The legislation has not yet become law."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Daniel",
+      "line": "Have you had a chance to look at the AI reporting proposal?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "I have. The part about near misses caught my attention."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Right. We shouldn't wait until something actually goes wrong."
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Exactly. We need to encourage people to speak up."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "How do we make sure they feel comfortable reporting issues?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "We should make the reporting process straightforward and fair."
+    },
+    {
+      "speaker": "Daniel",
+      "line": "That makes sense. Shall we bring it up at the next meeting?"
+    },
+    {
+      "speaker": "Natalia",
+      "line": "Absolutely. I'll put it on the agenda."
+    }
+  ],
+  "interview": "How would you encourage staff to report AI incidents and near misses as part of an AI evaluation and governance programme?",
+  "sources": [
+    {
+      "title": "PPC Land — Defense bill would make the Pentagon report AI near misses until 2031 (15 December 2026)",
+      "url": "https://ppc.land/defense-bill-would-make-the-pentagon-report-ai-near-misses-until-2031/"
+    },
+    {
+      "title": "H.R. 11244 — Section 1542 (bill text reproduced by Public Law Tracker)",
+      "url": "https://publiclawtracker.com/bills/119-hr-11244/text?v=ih"
+    },
+    {
+      "title": "U.S. House Clerk — Roll Call 366, 16 December 2026",
+      "url": "https://clerk.house.gov/votes/2026366"
+    },
+    {
+      "title": "U.S. Senate — Roll Call 340, 20 December 2026",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm?congress=119&vote=00340"
+    }
+  ],
+  "terms": [
+    {
+      "en": "near miss",
+      "ipa": "/ˌnɪr ˈmɪs/",
+      "pos": "noun phrase",
+      "zh": "未遂事件、險些發生的事故",
+      "coll": "report a near miss",
+      "kind": "核心單字",
+      "example": "We should report near misses before they lead to serious incidents.",
+      "exampleZh": "我們應該在未遂事件造成嚴重事故之前進行通報。"
+    },
+    {
+      "en": "in good faith",
+      "ipa": "/ɪn ɡʊd feɪθ/",
+      "pos": "prepositional phrase",
+      "zh": "出於善意、誠信地",
+      "coll": "report an incident in good faith",
+      "kind": "核心介詞片語",
+      "example": "Employees should be able to report concerns in good faith.",
+      "exampleZh": "員工應能出於善意通報疑慮。"
+    },
+    {
+      "en": "retaliation",
+      "ipa": "/rɪˌtæliˈeɪʃən/",
+      "pos": "noun",
+      "zh": "報復、報復性措施",
+      "coll": "protection against retaliation",
+      "kind": "核心單字",
+      "example": "The policy provides protection against retaliation.",
+      "exampleZh": "這項政策提供免於報復的保護。"
+    },
+    {
+      "en": "provision",
+      "ipa": "/prəˈvɪʒən/",
+      "pos": "noun",
+      "zh": "（法律、合約的）條款",
+      "coll": "a provision in a bill",
+      "kind": "單字",
+      "example": "The contract contains a provision on data protection.",
+      "exampleZh": "合約包含一項資料保護條款。"
+    },
+    {
+      "en": "deficiency",
+      "ipa": "/dɪˈfɪʃənsi/",
+      "pos": "noun",
+      "zh": "缺失、不足",
+      "coll": "identify system deficiencies",
+      "kind": "單字",
+      "example": "The assessment identified several system deficiencies.",
+      "exampleZh": "評測發現數項系統缺失。"
+    },
+    {
+      "en": "adverse",
+      "ipa": "/ædˈvɜːrs/",
+      "pos": "adjective",
+      "zh": "不利的、有害的",
+      "coll": "adverse outcomes",
+      "kind": "單字",
+      "example": "The team is evaluating potential adverse outcomes.",
+      "exampleZh": "團隊正在評估可能的不良後果。"
+    },
+    {
+      "en": "recurring",
+      "ipa": "/rɪˈkɜːrɪŋ/",
+      "pos": "adjective",
+      "zh": "反覆出現的",
+      "coll": "address recurring problems",
+      "kind": "單字",
+      "example": "We need to address recurring problems in the testing process.",
+      "exampleZh": "我們需要處理測試流程中反覆出現的問題。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔː ɑːn/",
+      "pos": "phrasal verb",
+      "zh": "借鑑、運用",
+      "coll": "draw on previous experience",
+      "kind": "動詞片語",
+      "example": "The new framework draws on international best practices.",
+      "exampleZh": "新架構借鑑國際最佳實務。"
+    },
+    {
+      "en": "inform",
+      "ipa": "/ɪnˈfɔːrm/",
+      "pos": "verb",
+      "zh": "作為……的依據、影響決策",
+      "coll": "inform future assessments",
+      "kind": "單字",
+      "example": "Evaluation results should inform procurement decisions.",
+      "exampleZh": "評測結果應作為採購決策的依據。"
+    },
+    {
+      "en": "stall",
+      "ipa": "/stɔːl/",
+      "pos": "verb",
+      "zh": "停滯、陷入僵局",
+      "coll": "negotiations have stalled",
+      "kind": "單字",
+      "example": "Negotiations have stalled over contractual terms.",
+      "exampleZh": "協商因合約條款而陷入僵局。"
+    }
+  ]
+}

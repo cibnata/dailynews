@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "A U.S. Defense Bill Proposes Reporting AI Near Misses",
+    "url": "https://ppc.land/defense-bill-would-make-the-pentagon-report-ai-near-misses-until-2031/",
+    "source": "PPC Land / U.S. Congress",
+    "sourceDate": "2026-12-15",
+    "category": "Defence Technology Governance / AI Assurance",
+    "level": "c1",
+    "sourceLevel": "C1 Advanced (estimated)",
+    "articleMode": "faithful_adaptation"
+  },
+  {
     "date": "2026-12-28",
     "title": "Microsoft Brings Forward Its Post-Quantum Security Deadline",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
