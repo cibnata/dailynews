@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-31",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Hong Kong Publishes Guidance on AI-Driven Cyber Risks",
+  "category": "AI Governance / Cybersecurity / Financial Services",
+  "source": "Hong Kong Monetary Authority (HKMA)",
+  "sourceDate": "2026-12-30",
+  "sourceHeadline": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+  "article": [
+    "On December 30, the Hong Kong Monetary Authority (HKMA) announced two new resources designed to strengthen the financial sector's cyber resilience. A task force convened by the authority brought together regulators, government departments, industry specialists and academics to address the risks associated with increasingly sophisticated AI.",
+    "The first publication compiles practical recommendations for managing these risks throughout the life cycle of financial services technology. It highlights six priorities: maintaining an inventory of AI assets, securing generative AI tools and copilots, governing autonomous agents, monitoring system activity, responding to incidents, and managing concentration risk and recoverability. Institutions are encouraged to adapt controls in proportion to their risk exposure and regulatory obligations.",
+    "The second publication examines 12 examples of AI being used for cybersecurity. It illustrates how financial institutions can adopt defensive AI while establishing appropriate guardrails around models, data and external suppliers. Selected applications with significant potential will be considered for practical testing in a dedicated cybersecurity programme within the HKMA's regulatory sandbox in 2027.",
+    "Since its inaugural meeting in June, the task force has organised seminars to reduce information asymmetry and share expertise. More than 6,000 participants from approximately 500 financial institutions have attended. The initiative reflects a broader recognition that cyber resilience requires sustained collaboration across the financial ecosystem."
+  ],
+  "articleZh": [
+    "12 月 30 日，香港金融管理局（HKMA）宣布推出兩項新資源，旨在強化金融業的資安韌性。由該局召集的專責小組匯聚監管機構、政府部門、產業專家和學者，共同因應日益先進的 AI 所帶來的風險。",
+    "第一份出版物彙整實務建議，協助金融業在技術生命週期中管理這些風險。它強調六項優先事項：維護 AI 資產清冊、確保生成式 AI 工具及助理的安全、治理自主代理、監控系統活動、應對資安事件，以及管理集中度風險與可恢復性。各機構應依自身風險曝險程度及監管義務，適度調整控制措施。",
+    "第二份出版物探討 12 個 AI 應用於資安的案例，說明金融機構如何在模型、資料及外部供應商方面建立適當的防護機制，同時採用防禦性 AI。具顯著潛力的應用將被考慮納入 2027 年金管局監理沙盒的資安專項計畫，進行實際測試。",
+    "自六月首次會議以來，專責小組已舉行多場研討會，以減少資訊不對稱並分享專業知識。約 500 家金融機構已有超過 6,000 人次參與。這項倡議反映出更廣泛的共識：資安韌性有賴整個金融生態系持續合作。"
+  ],
+  "takeaways": [
+    "The HKMA task force published two resources on December 30.",
+    "The practice guide identifies six areas of AI-related cyber risk management.",
+    "A catalogue presents 12 defensive AI case studies.",
+    "Promising applications may be tested through a dedicated sandbox programme in 2027.",
+    "More than 6,000 participants have attended the task force's seminars."
+  ],
+  "shadow": [
+    "The HKMA has published new cybersecurity guidance.",
+    "The goal is to strengthen cyber resilience.",
+    "Banks need to understand their risk exposure.",
+    "AI systems require appropriate guardrails.",
+    "Promising applications may undergo practical testing.",
+    "Cyber resilience depends on sustained collaboration."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "Have you had a chance to look at the new HKMA guidance?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Yeah, I went through it this morning."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Anything we could use for our AI governance project?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Definitely. I'd start with the risk assessment and agent controls."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Should we run a small pilot before expanding?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "That makes sense. Let's get the security team on board first."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Great. Can we touch base after the meeting?"
+    },
+    {
+      "speaker": "Alex",
+      "line": "Sure. I'll bring a few proposals."
+    }
+  ],
+  "interview": "How would you help a financial institution introduce AI agents while maintaining appropriate cybersecurity controls?",
+  "sources": [
+    {
+      "title": "HKMA — Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience, 30 December 2026",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/"
+    },
+    {
+      "title": "HKMA — Navigating the Evolving Cyber Risk Landscape, 30 December 2026",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/insight/2026/12/20261230/"
+    },
+    {
+      "title": "HKMA — Practice Guide for Addressing A.I.-driven Cyber Risks",
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf"
+    }
+  ],
+  "terms": [
+    {
+      "en": "cyber resilience",
+      "ipa": "/ˈsaɪbər rɪˈzɪliəns/",
+      "pos": "noun phrase",
+      "zh": "資安韌性；遭遇資安事件時維持及恢復運作的能力",
+      "coll": "strengthen cyber resilience",
+      "kind": "核心名詞片語",
+      "example": "Regular exercises help strengthen cyber resilience.",
+      "exampleZh": "定期演練有助於強化資安韌性。"
+    },
+    {
+      "en": "risk exposure",
+      "ipa": "/rɪsk ɪkˈspoʊʒər/",
+      "pos": "noun phrase",
+      "zh": "風險曝險程度",
+      "coll": "assess risk exposure",
+      "kind": "核心名詞片語",
+      "example": "We need to assess our risk exposure before deployment.",
+      "exampleZh": "我們需要在部署前評估風險曝險程度。"
+    },
+    {
+      "en": "guardrail",
+      "ipa": "/ˈɡɑːrdreɪl/",
+      "pos": "noun",
+      "zh": "防護機制；限制系統行為的安全界線",
+      "coll": "establish appropriate guardrails",
+      "kind": "核心單字",
+      "example": "The team established guardrails for AI agents.",
+      "exampleZh": "團隊為 AI 代理建立了防護機制。"
+    },
+    {
+      "en": "convene",
+      "ipa": "/kənˈviːn/",
+      "pos": "verb",
+      "zh": "召集；召開",
+      "coll": "convene a task force",
+      "kind": "Vocabulary",
+      "example": "The agency will convene a task force next week.",
+      "exampleZh": "該機關將於下週召集專責小組。"
+    },
+    {
+      "en": "bring together",
+      "ipa": "/brɪŋ təˈɡeðər/",
+      "pos": "phrasal verb",
+      "zh": "匯集、集結",
+      "coll": "bring together industry experts",
+      "kind": "Verb phrase",
+      "example": "The initiative brings together experts from several industries.",
+      "exampleZh": "這項倡議匯集了多個產業的專家。"
+    },
+    {
+      "en": "in proportion to",
+      "ipa": "/ɪn prəˈpɔːrʃən tuː/",
+      "pos": "prepositional phrase",
+      "zh": "與……成比例；依……程度調整",
+      "coll": "in proportion to the risk",
+      "kind": "Prepositional phrase",
+      "example": "Controls should be applied in proportion to the risk.",
+      "exampleZh": "控制措施應依風險程度實施。"
+    },
+    {
+      "en": "concentration risk",
+      "ipa": "/ˌkɑːnsənˈtreɪʃən rɪsk/",
+      "pos": "noun phrase",
+      "zh": "集中度風險；過度依賴特定供應商或服務的風險",
+      "coll": "manage concentration risk",
+      "kind": "Vocabulary",
+      "example": "We must manage concentration risk across suppliers.",
+      "exampleZh": "我們必須管理供應商集中度風險。"
+    },
+    {
+      "en": "regulatory sandbox",
+      "ipa": "/ˈreɡjələtɔːri ˈsændbɑːks/",
+      "pos": "noun phrase",
+      "zh": "監理沙盒",
+      "coll": "test in a regulatory sandbox",
+      "kind": "Vocabulary",
+      "example": "The service was tested in a regulatory sandbox.",
+      "exampleZh": "該服務在監理沙盒中接受測試。"
+    },
+    {
+      "en": "information asymmetry",
+      "ipa": "/ˌɪnfərˈmeɪʃən eɪˈsɪmətri/",
+      "pos": "noun phrase",
+      "zh": "資訊不對稱",
+      "coll": "reduce information asymmetry",
+      "kind": "Vocabulary",
+      "example": "Transparency can reduce information asymmetry.",
+      "exampleZh": "透明度可減少資訊不對稱。"
+    },
+    {
+      "en": "sustained",
+      "ipa": "/səˈsteɪnd/",
+      "pos": "adjective",
+      "zh": "持續的、長期維持的",
+      "coll": "sustained collaboration",
+      "kind": "Vocabulary",
+      "example": "The programme requires sustained collaboration.",
+      "exampleZh": "這項計畫需要持續合作。"
+    }
+  ]
+}
