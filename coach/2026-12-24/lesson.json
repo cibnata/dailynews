@@ -10,7 +10,7 @@
   "articleMode": "faithful_adaptation",
   "rightsType": "excerpt_only",
   "sourceLevel": "C1 Advanced (estimated)",
-  "audioReady": false,
+  "audioReady": true,
   "article": [
     "On December 23, technology services company Coforge introduced Lexicon, a knowledge layer intended for banks and other financial institutions. The company wants to help customers move beyond isolated AI pilots by giving different applications a common understanding of banking terminology, rules and institutional processes.",
     "Central to the product is a knowledge graph that brings together financial industry standards, applicable regulations and a bank's internal knowledge. Coforge says its domain expertise helps enrich this shared resource. The aim is to ground AI responses in the terminology and context of a particular institution, making them more consistent and reducing hallucinations.",
