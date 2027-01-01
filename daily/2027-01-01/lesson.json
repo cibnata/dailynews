@@ -1,0 +1,194 @@
+{
+  "date": "2027-01-01",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "Taiwan Introduces Dedicated Trade Codes for Drone Components",
+  "category": "Drone Industry / Supply Chain / Trade Policy",
+  "source": "Taiwan International Trade Administration / Air Mobility / CNA",
+  "sourceDate": "2026-12-31",
+  "sourceHeadline": "Taiwan introduces separate trade codes for drone components",
+  "url": "https://airmobility.biz/taiwan-drone-components-trade-codes/",
+  "rightsUrl": "",
+  "rightsNote": "",
+  "sourceExcerpt": "",
+  "article": [
+    "Taiwan's International Trade Administration announced a revision to its commodity classification system on December 31, 2026. Effective January 1, 2027, the new arrangement will allow trade in drone components to be recorded separately from parts used in other aircraft. Five existing commodity codes will be replaced by ten new entries.",
+    "Previously, Taiwan had designated codes for complete unmanned aircraft, but several categories of components shared classifications with conventional aviation products. The revision distinguishes drone components from other items in each affected category, including parts for airframes and other aircraft components. This finer level of classification is intended to improve the precision of import and export statistics.",
+    "The administration explained that the measure changes commodity classifications rather than introducing additional import or export requirements. Businesses are expected to declare goods under the appropriate new codes according to the actual nature of the products. The revision was issued pursuant to the enforcement rules of Taiwan's Foreign Trade Act.",
+    "According to the authorities, more granular trade figures will underpin policymaking for the drone industry. From an industrial perspective, the data could provide a clearer picture of trade flows and help analysts distinguish the growing unmanned aircraft sector from the wider aviation market."
+  ],
+  "articleZh": [
+    "台灣經濟部國際貿易署於 2026 年 12 月 31 日宣布修訂貨品分類制度。新制度自 2027 年 1 月 1 日生效，將使無人機零組件貿易與其他航空器零件分開記錄。五項現有貨品號列將由十項新號列取代。",
+    "此前，台灣已為無人航空器整機設置專屬號列，但若干零組件類別仍與傳統航空產品共用分類。此次修訂將各受影響類別中的無人機零組件與其他項目分開，包括機體相關及其他航空器零件。更細緻的分類旨在提高進出口統計的精確度。",
+    "貿易署說明，這項措施調整的是貨品分類，並未新增進出口規定。企業應依產品實際性質，以適當的新號列申報貨品。這項修訂依台灣《貿易法》施行細則發布。",
+    "主管機關表示，更細緻的貿易數據將作為無人機產業政策制定的依據。從產業角度來看，這些數據有望使貿易流向更加清晰，並協助分析人員區分正在成長的無人航空器產業與整體航空市場。"
+  ],
+  "takeaways": [
+    "The new commodity classifications take effect on January 1, 2027.",
+    "Five existing commodity codes are replaced with ten new ones.",
+    "The revision separates drone components from other aviation components.",
+    "More detailed import and export data will support industrial policymaking."
+  ],
+  "shadow": [
+    "Taiwan has revised its commodity classifications.",
+    "The new codes take effect on January first.",
+    "Drone components will be recorded separately.",
+    "Businesses must declare goods under the proper codes.",
+    "More detailed data will improve trade statistics.",
+    "The figures will help inform industrial policy."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nina",
+      "line": "Did you see the revised trade classifications?"
+    },
+    {
+      "speaker": "Kevin",
+      "line": "Yes, I just received the notice."
+    },
+    {
+      "speaker": "Nina",
+      "line": "Will they affect our import declarations?"
+    },
+    {
+      "speaker": "Kevin",
+      "line": "We'll need to review the codes we use."
+    },
+    {
+      "speaker": "Nina",
+      "line": "Could you run this by our logistics team?"
+    },
+    {
+      "speaker": "Kevin",
+      "line": "Of course. I'll ask them to check the documentation."
+    },
+    {
+      "speaker": "Nina",
+      "line": "Great. Let's make sure we're on the same page."
+    },
+    {
+      "speaker": "Kevin",
+      "line": "Agreed. I'll send you an update this afternoon."
+    }
+  ],
+  "interview": "How could more detailed trade statistics help a technology company understand an emerging industrial market?",
+  "sources": [
+    {
+      "title": "Air Mobility — Taiwan introduces separate trade codes for drone components (31 December 2026)",
+      "url": "https://airmobility.biz/taiwan-drone-components-trade-codes/"
+    },
+    {
+      "title": "Taiwan International Trade Administration — official announcement 1150669770 (31 December 2026)",
+      "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=823409"
+    },
+    {
+      "title": "Central News Agency — 經部新增無人機零組件專屬貨號　提升進出口管理精準度 (31 December 2026)",
+      "url": "https://www.cna.com.tw/news/afe/202612310265.aspx"
+    }
+  ],
+  "terms": [
+    {
+      "en": "commodity classification",
+      "ipa": "/kəˈmɑːdəti ˌklæsɪfɪˈkeɪʃən/",
+      "pos": "noun phrase",
+      "zh": "貨品分類",
+      "coll": "revise commodity classifications",
+      "kind": "Vocabulary",
+      "example": "The agency revised its commodity classification system.",
+      "exampleZh": "該機關修訂了貨品分類制度。"
+    },
+    {
+      "en": "effective",
+      "ipa": "/ɪˈfektɪv/",
+      "pos": "adjective",
+      "zh": "生效的、開始適用的",
+      "coll": "effective from January",
+      "kind": "Vocabulary",
+      "example": "The policy is effective from January.",
+      "exampleZh": "這項政策自一月起生效。"
+    },
+    {
+      "en": "designated",
+      "ipa": "/ˈdezɪɡneɪtɪd/",
+      "pos": "adjective",
+      "zh": "指定的、專屬的",
+      "coll": "designated codes",
+      "kind": "Vocabulary",
+      "example": "Use the designated codes when submitting declarations.",
+      "exampleZh": "提交申報時請使用指定號列。"
+    },
+    {
+      "en": "distinguish A from B",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "pos": "verb phrase",
+      "zh": "區分 A 與 B",
+      "coll": "distinguish one category from another",
+      "kind": "Verb phrase",
+      "example": "The report distinguishes one category from another.",
+      "exampleZh": "報告區分不同類別。"
+    },
+    {
+      "en": "precision",
+      "ipa": "/prɪˈsɪʒən/",
+      "pos": "noun",
+      "zh": "精確度",
+      "coll": "improve statistical precision",
+      "kind": "Vocabulary",
+      "example": "Better records can improve statistical precision.",
+      "exampleZh": "更好的紀錄可以提升統計精確度。"
+    },
+    {
+      "en": "declare",
+      "ipa": "/dɪˈkler/",
+      "pos": "verb",
+      "zh": "申報",
+      "coll": "declare goods",
+      "kind": "Vocabulary",
+      "example": "Businesses must declare goods accurately.",
+      "exampleZh": "企業必須準確申報貨品。"
+    },
+    {
+      "en": "pursuant to",
+      "ipa": "/pərˈsuːənt tuː/",
+      "pos": "prepositional phrase",
+      "zh": "依據、根據",
+      "coll": "pursuant to the regulations",
+      "kind": "Prepositional phrase",
+      "example": "The notice was issued pursuant to the regulations.",
+      "exampleZh": "公告依相關規定發布。"
+    },
+    {
+      "en": "granular",
+      "ipa": "/ˈɡrænjələr/",
+      "pos": "adjective",
+      "zh": "細緻的、細分的",
+      "coll": "granular trade data",
+      "kind": "Vocabulary",
+      "example": "The new system provides more granular trade data.",
+      "exampleZh": "新系統提供更細緻的貿易資料。"
+    },
+    {
+      "en": "underpin",
+      "ipa": "/ˌʌndərˈpɪn/",
+      "pos": "verb",
+      "zh": "作為……的基礎",
+      "coll": "underpin policymaking",
+      "kind": "Vocabulary",
+      "example": "Reliable evidence should underpin policymaking.",
+      "exampleZh": "可靠的證據應作為政策制定的基礎。"
+    },
+    {
+      "en": "trade flows",
+      "ipa": "/treɪd floʊz/",
+      "pos": "noun phrase",
+      "zh": "貿易流向",
+      "coll": "analyse trade flows",
+      "kind": "Vocabulary",
+      "example": "Researchers analyse trade flows across several markets.",
+      "exampleZh": "研究人員分析多個市場之間的貿易流向。"
+    }
+  ]
+}

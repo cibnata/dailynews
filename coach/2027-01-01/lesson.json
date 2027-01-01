@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "IndraMind Expands Its AI Analytics Capabilities Through an Acquisition",
+  "category": "Business / Agentic AI / Data Analytics",
+  "source": "Indra Group",
+  "sourceDate": "2026-12-28",
+  "sourceHeadline": "IndraMind acquires Graphext’s assets to expand its capabilities in terms of agentic AI and advanced data analytics",
+  "url": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics",
+  "article": [
+    "On December 28, Spain's Indra Group announced that its subsidiary IndraMind had agreed to acquire the technology assets of Madrid-based Graphext. The deal is intended to bolster IndraMind's expertise in advanced analytics and agentic AI, while accelerating the development of new services. It encompasses existing software products, associated intellectual property and plans to integrate specialist talent.",
+    "Graphext helps organisations make sense of large and disparate datasets through data visualisation. Its tools draw on graph analytics, natural language processing and generative AI to reveal relationships and recurring patterns without requiring users to write code. These capabilities complement IndraMind's existing platform for converting information into actionable knowledge.",
+    "IndraMind expects the acquisition to expand its sovereign AI offering and support more specialised applications in business, public institutions and critical infrastructure protection. By combining analytical tools with agentic AI, the company aims to help organisations reach better-informed decisions in complex environments.",
+    "Graphext co-founder Victoriano Izquierdo emphasised the significance of interface design in this process. He argued that much of the analytical workload can be automated, while the context that decision-makers bring to a problem remains essential. In his view, presenting relevant information clearly can help users recognise meaningful patterns and exercise their judgement."
+  ],
+  "articleZh": [
+    "12 月 28 日，西班牙 Indra 集團宣布，其子公司 IndraMind 已同意收購總部位於馬德里的 Graphext 技術資產。這項交易旨在強化 IndraMind 在進階分析與代理型 AI 的專業能力，並加快新服務的開發。交易涵蓋既有軟體產品、相關智慧財產權，以及整合專業人才的計畫。",
+    "Graphext 透過資料視覺化，協助組織理解大量且來源各異的資料集。其工具運用圖譜分析、自然語言處理和生成式 AI，揭示資料之間的關聯及反覆出現的模式，而使用者毋須自行撰寫程式。這些能力與 IndraMind 將資訊轉化為可用知識的既有平台相互補充。",
+    "IndraMind 預期此次收購將擴大其主權 AI 服務範圍，並支援商務、公共機構及關鍵基礎設施防護等更專業化的應用。透過結合分析工具與代理型 AI，公司希望協助組織在複雜環境中做出更具資訊基礎的決策。",
+    "Graphext 共同創辦人 Victoriano Izquierdo 強調介面設計在此過程中的重要性。他認為，大部分分析工作可以自動化，但決策者對問題的背景理解仍十分重要。在他看來，清楚呈現相關資訊，有助於使用者辨識有意義的模式並運用自身判斷力。"
+  ],
+  "takeaways": [
+    "IndraMind agreed to acquire Graphext's technology assets.",
+    "Graph analytics and natural language processing help users interpret complex data.",
+    "The acquisition is intended to strengthen IndraMind's sovereign AI offering.",
+    "Graphext's co-founder emphasised human judgement and effective interface design."
+  ],
+  "shadow": [
+    "IndraMind has agreed to acquire technology assets.",
+    "The deal will bolster its analytical capabilities.",
+    "AI helps users make sense of complex data.",
+    "The tools reveal relationships and recurring patterns.",
+    "Good interface design supports informed decisions.",
+    "Human judgement remains essential."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Emily",
+      "line": "Have you seen the news about the Graphext deal?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Yeah, it caught my eye this morning."
+    },
+    {
+      "speaker": "Emily",
+      "line": "Do you think graph analytics could fit into our platform?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Definitely. It could help us make sense of scattered information."
+    },
+    {
+      "speaker": "Emily",
+      "line": "How would we make it useful for non-technical staff?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "I'd focus on the interface and a few real business problems."
+    },
+    {
+      "speaker": "Emily",
+      "line": "Sounds good. Shall we put together a small pilot?"
+    },
+    {
+      "speaker": "Daniel",
+      "line": "Absolutely. Let's take it from there."
+    }
+  ],
+  "interview": "How would you explain the business value of combining graph analytics with agentic AI to a non-technical executive?",
+  "sources": [
+    {
+      "title": "Indra Group — IndraMind acquires Graphext’s assets to expand its capabilities in terms of agentic AI and advanced data analytics (28 December 2026)",
+      "url": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics"
+    },
+    {
+      "title": "Indra Group — official release PDF",
+      "url": "https://www.indragroup.com/cms-content/2026/12/261228-PR-Graphext-Indra-Group-IndraMind-Agreement.pdf"
+    }
+  ],
+  "terms": [
+    {
+      "en": "bolster",
+      "ipa": "/ˈboʊlstər/",
+      "pos": "verb",
+      "zh": "強化、增進",
+      "coll": "bolster analytical capabilities",
+      "kind": "核心單字",
+      "example": "The acquisition will bolster our analytical capabilities.",
+      "exampleZh": "這項收購將強化我們的分析能力。"
+    },
+    {
+      "en": "make sense of",
+      "ipa": "/meɪk sens əv/",
+      "pos": "verb phrase",
+      "zh": "理解、理清複雜資訊",
+      "coll": "make sense of complex data",
+      "kind": "核心動詞片語",
+      "example": "Graph analytics helps us make sense of complex data.",
+      "exampleZh": "圖譜分析協助我們理解複雜資料。"
+    },
+    {
+      "en": "disparate",
+      "ipa": "/ˈdɪspərət/",
+      "pos": "adjective",
+      "zh": "各異的、彼此不同的",
+      "coll": "disparate data sources",
+      "kind": "核心單字",
+      "example": "We integrate information from disparate data sources.",
+      "exampleZh": "我們整合來自不同資料來源的資訊。"
+    },
+    {
+      "en": "acquire",
+      "ipa": "/əˈkwaɪər/",
+      "pos": "verb",
+      "zh": "收購、取得",
+      "coll": "acquire technology assets",
+      "kind": "Vocabulary",
+      "example": "The company plans to acquire technology assets.",
+      "exampleZh": "該公司計畫收購技術資產。"
+    },
+    {
+      "en": "encompass",
+      "ipa": "/ɪnˈkʌmpəs/",
+      "pos": "verb",
+      "zh": "涵蓋、包含",
+      "coll": "encompass several disciplines",
+      "kind": "Vocabulary",
+      "example": "The project encompasses several disciplines.",
+      "exampleZh": "這個專案涵蓋多個領域。"
+    },
+    {
+      "en": "intellectual property",
+      "ipa": "/ˌɪntəˈlektʃuəl ˈprɑːpərti/",
+      "pos": "noun phrase",
+      "zh": "智慧財產",
+      "coll": "protect intellectual property",
+      "kind": "Vocabulary",
+      "example": "The agreement protects both companies' intellectual property.",
+      "exampleZh": "協議保護雙方的智慧財產。"
+    },
+    {
+      "en": "draw on",
+      "ipa": "/drɔː ɑːn/",
+      "pos": "phrasal verb",
+      "zh": "運用、汲取",
+      "coll": "draw on previous experience",
+      "kind": "Verb phrase",
+      "example": "We can draw on previous experience to improve the system.",
+      "exampleZh": "我們可以運用以往的經驗改善系統。"
+    },
+    {
+      "en": "complement",
+      "ipa": "/ˈkɑːmpləment/",
+      "pos": "verb",
+      "zh": "補充、與……相輔相成",
+      "coll": "complement existing capabilities",
+      "kind": "Vocabulary",
+      "example": "The new tools complement our existing capabilities.",
+      "exampleZh": "新工具與現有能力相輔相成。"
+    },
+    {
+      "en": "actionable knowledge",
+      "ipa": "/ˈækʃənəbəl ˈnɑːlɪdʒ/",
+      "pos": "noun phrase",
+      "zh": "可實際應用的知識",
+      "coll": "turn information into actionable knowledge",
+      "kind": "Vocabulary",
+      "example": "Our platform turns information into actionable knowledge.",
+      "exampleZh": "我們的平台將資訊轉化為可實際應用的知識。"
+    },
+    {
+      "en": "in his view",
+      "ipa": "/ɪn hɪz vjuː/",
+      "pos": "prepositional phrase",
+      "zh": "依他所見、在他看來",
+      "coll": "in his view, the priority is",
+      "kind": "Prepositional phrase",
+      "example": "In his view, the priority is to simplify the interface.",
+      "exampleZh": "在他看來，首要事項是簡化介面。"
+    }
+  ]
+}
