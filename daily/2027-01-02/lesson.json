@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-02",
+  "level": "c1",
+  "articleMode": "faithful_adaptation",
+  "rightsType": "excerpt_only",
+  "sourceLevel": "C1 Advanced (estimated)",
+  "audioReady": false,
+  "title": "U.S. Launches a $9 Million Grant Programme for Drone Infrastructure Inspections",
+  "category": "Civil Drones / Infrastructure / Public Procurement",
+  "source": "U.S. Department of Transportation",
+  "sourceDate": "2026-12-22",
+  "sourceHeadline": "Trump’s Transportation Department Launches Drone Program to Modernize Infrastructure Inspections",
+  "url": "https://www.transportation.gov/briefing-room/trumps-transportation-department-launches-drone-program-modernize-infrastructure",
+  "rightsUrl": "",
+  "rightsNote": "",
+  "sourceExcerpt": "",
+  "article": [
+    "The U.S. Department of Transportation announced a $9 million grant programme on December 22 to accelerate the adoption of drones in infrastructure management. The initiative is designed to help public agencies inspect, maintain and repair critical assets more efficiently while reducing workers' exposure to hazardous conditions.",
+    "Potential applications include examining bridge undersides, surveying storm damage and monitoring infrastructure spread across remote areas. Drone imagery can help inspection teams identify locations that warrant further examination before personnel are dispatched. Infrastructure professionals remain responsible for interpreting the findings and deciding what action to take.",
+    "The programme will provide competitive grants to eligible public entities, including state, local and Tribal governments. The department anticipates supporting as many as 15 projects, with individual federal awards expected to range from $250,000 to $4.5 million. Applications are due on February 19, 2027. Eligible expenditure includes drone purchases, leasing and contracts for specialist services.",
+    "Beyond individual projects, the department intends to disseminate lessons through workshops, demonstrations and reporting. For the drone industry, the initiative could create opportunities to collaborate with government customers on practical inspection needs. Its emphasis on scalability, worker safety and infrastructure resilience also illustrates how public-sector procurement can support the transition from experimental technology to routine service delivery."
+  ],
+  "articleZh": [
+    "美國運輸部12月22日宣布一項900萬美元的補助計畫，以加速無人機在基礎設施管理的採用。該計畫旨在協助公部門更有效率地檢查、維護及修復重要資產，同時降低工作人員暴露於危險環境的情況。",
+    "潛在應用包括檢查橋梁底部、勘查風災損害，以及監控分布在偏遠地區的基礎設施。無人機影像可協助檢查團隊在人員派遣前識別需要進一步檢查的地點。基礎設施專業人員仍負責解讀結果並決定採取何種行動。",
+    "該計畫將向符合資格的公部門機構提供競爭型補助，包括州、地方及部落政府。運輸部預計支持最多15項專案，每項聯邦補助預計介於25萬至450萬美元。申請截止日期為2027年2月19日。符合資格的支出包括購買、租賃無人機及委託專業服務。",
+    "除了個別專案之外，運輸部計畫透過工作坊、示範及報告分享經驗。對無人機產業而言，該倡議可能創造與政府客戶合作處理實際檢查需求的機會。其對可擴展性、工作人員安全及基礎設施韌性的重視，也展現公部門採購如何支持技術從實驗走向常態服務。"
+  ],
+  "takeaways": [
+    "USDOT announced $9 million in funding for drone infrastructure inspection projects.",
+    "Potential uses include bridge inspections, post-storm surveys and monitoring remote infrastructure.",
+    "Up to 15 projects are anticipated, with awards ranging from $250,000 to $4.5 million; applications are due February 19, 2027.",
+    "Workshops and demonstrations will help participants share lessons from funded projects."
+  ],
+  "shadow": [
+    "The U.S. is funding drone inspections.",
+    "The programme will support public agencies.",
+    "Drones can reduce exposure to hazardous conditions.",
+    "Professional inspectors interpret the findings.",
+    "Applications are due in February.",
+    "The programme may create new industry opportunities."
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "line": "Have you seen the new infrastructure grant programme?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "Yeah, it looks relevant to our inspection services."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Do you think we should contact local agencies?"
+    },
+    {
+      "speaker": "Chris",
+      "line": "Definitely. We could offer a joint proposal."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Let's find out what they actually need first."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Good call. I'll set up a few meetings."
+    },
+    {
+      "speaker": "Maya",
+      "line": "Perfect. Keep me in the loop."
+    },
+    {
+      "speaker": "Chris",
+      "line": "Will do."
+    }
+  ],
+  "interview": "How would you position a drone inspection service when approaching a government customer?",
+  "sources": [
+    {
+      "title": "USDOT – December 22 announcement",
+      "url": "https://www.transportation.gov/briefing-room/trumps-transportation-department-launches-drone-program-modernize-infrastructure"
+    },
+    {
+      "title": "USDOT – Drone Infrastructure Inspection Grant Program",
+      "url": "https://www.transportation.gov/hasscoe/diig"
+    }
+  ],
+  "terms": [
+    {
+      "en": "adoption",
+      "ipa": "/əˈdɑːpʃən/",
+      "pos": "noun",
+      "zh": "採用；導入",
+      "coll": "accelerate adoption; technology adoption",
+      "kind": "Vocabulary",
+      "example": "The grant could accelerate adoption of inspection drones.",
+      "exampleZh": "該補助可加快檢查無人機的導入。"
+    },
+    {
+      "en": "exposure",
+      "ipa": "/ɪkˈspoʊʒər/",
+      "pos": "noun",
+      "zh": "暴露；接觸",
+      "coll": "reduce exposure to risk; worker exposure",
+      "kind": "Vocabulary",
+      "example": "Remote inspections reduce workers' exposure to hazards.",
+      "exampleZh": "遠端檢查降低工作人員暴露於危害的情況。"
+    },
+    {
+      "en": "hazardous",
+      "ipa": "/ˈhæzərdəs/",
+      "pos": "adjective",
+      "zh": "危險的",
+      "coll": "hazardous conditions; hazardous environments",
+      "kind": "Vocabulary",
+      "example": "The team avoids entering hazardous environments unnecessarily.",
+      "exampleZh": "團隊避免不必要地進入危險環境。"
+    },
+    {
+      "en": "warrant",
+      "ipa": "/ˈwɔːrənt/",
+      "pos": "verb",
+      "zh": "值得；有必要",
+      "coll": "warrant further examination; warrant attention",
+      "kind": "Vocabulary",
+      "example": "These findings warrant further examination.",
+      "exampleZh": "這些結果值得進一步檢查。"
+    },
+    {
+      "en": "range from A to B",
+      "ipa": "/reɪndʒ frəm eɪ tə biː/",
+      "pos": "verb phrase",
+      "zh": "範圍介於 A 至 B",
+      "coll": "range from $250,000 to $4.5 million; range from small to large",
+      "kind": "Verb phrase",
+      "example": "Project budgets range from $50,000 to $500,000.",
+      "exampleZh": "專案預算介於五萬至五十萬美元。"
+    },
+    {
+      "en": "eligible",
+      "ipa": "/ˈelɪdʒəbəl/",
+      "pos": "adjective",
+      "zh": "符合資格的",
+      "coll": "eligible entity; eligible expenditure",
+      "kind": "Vocabulary",
+      "example": "The agency is eligible for the grant.",
+      "exampleZh": "該機構符合補助資格。"
+    },
+    {
+      "en": "expenditure",
+      "ipa": "/ɪkˈspendɪtʃər/",
+      "pos": "noun",
+      "zh": "支出",
+      "coll": "eligible expenditure; capital expenditure",
+      "kind": "Vocabulary",
+      "example": "The proposal outlines eligible expenditure.",
+      "exampleZh": "提案列出符合資格的支出。"
+    },
+    {
+      "en": "disseminate",
+      "ipa": "/dɪˈsemɪneɪt/",
+      "pos": "verb",
+      "zh": "傳播；分享",
+      "coll": "disseminate findings; disseminate lessons",
+      "kind": "Vocabulary",
+      "example": "The agency will disseminate findings through workshops.",
+      "exampleZh": "該機構將透過工作坊分享成果。"
+    },
+    {
+      "en": "scalability",
+      "ipa": "/ˌskeɪləˈbɪləti/",
+      "pos": "noun",
+      "zh": "可擴展性",
+      "coll": "improve scalability; emphasis on scalability",
+      "kind": "Vocabulary",
+      "example": "Scalability matters when a solution serves multiple cities.",
+      "exampleZh": "當解決方案服務多個城市時，可擴展性很重要。"
+    },
+    {
+      "en": "beyond individual projects",
+      "ipa": "/biˈjɑːnd ˌɪndɪˈvɪdʒuəl ˈprɑːdʒekts/",
+      "pos": "prepositional phrase",
+      "zh": "超越個別專案；除了個別專案以外",
+      "coll": "benefits beyond individual projects; impact beyond individual projects",
+      "kind": "Prepositional phrase",
+      "example": "The benefits extend beyond individual projects.",
+      "exampleZh": "效益超越個別專案。"
+    }
+  ]
+}
